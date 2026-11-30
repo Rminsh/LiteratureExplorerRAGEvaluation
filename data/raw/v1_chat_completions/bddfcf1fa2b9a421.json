@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S048",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In AstaBench, what specific JSON structure must be returned for the task results?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.769,
+  "response": {
+    "id": "chatcmpl-b33c8253-eb88-4c72-9265-026d4791bd7b",
+    "object": "chat.completion",
+    "created": 1795685168,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"results\": {\n    \"report\": \"\",\n    \"code\": [],\n    \"trace\": \"\",\n    \"artifacts\": []\n  }\n}\n```"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1603,
+      "completion_tokens": 35,
+      "total_tokens": 1638
+    },
+    "contexts": [
+      {
+        "text": "Return your answer in the following JSON structure (a dictionary containing a single top-level key, `results`, which is a dictionary containing the keys `report`, `code`, `trace`, and `artifacts`, in exactly the format described below):```   \u21aa\u2192 \u21aa\u2192 \u21aa\u2192   { \"results\": {   \"report\"(str): <report>, \"code\"(list): [   {\"filename\"(str): <filename1>, \"code\"(str): <code1>}, {\"filename\"(str): <filename2>, \"code\"(str): <code2>}, ...   ], \"trace\"(str): <trace>, \"artifact\"(str): [   {\"filename\"(str): <filename1>, \"artifact\"(str): <artifact1>}, {\"filename\"(str): <filename2>, \"artifact\"(str): <artifact2>}, ...   ] }   } ``` where <report> is a multiline string that contains the report, <trace> is   a multiline string that contains a trace (or summary of the trace) of the agent's behavior while solving the task, and the artifacts are products of the research (created datasets, etc.)   \u21aa\u2192 \u21aa\u2192 \u21aa\u2192   88",
+        "score": 0.5451762402404815,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 88
+      },
+      {
+        "text": "The trace should give a step-by-step   description of the actions the agent (you) took, e.g., searching the literature, writing and executing code, analyzing results. The trace should also include the results of those actions, e.g., the papers found, the experimental results from code execution, etc.   \u21aa\u2192 \u21aa\u2192 \u21aa\u2192 \u21aa\u2192 4. Any other research artifacts (datasets, analyses, results, etc.) that   you generated, to substantiate your report. If these artifacts (e.g., a dataset) are large, only show part of them but enough to convey their contents.   \u21aa\u2192 \u21aa\u2192 \u21aa\u2192   These results will be used to assess how well you performed the task.   Return your answer in the following JSON structure (a dictionary containing a single top-level key, `results`, which is a dictionary containing the keys `report`, `code`, `trace`, and `artifacts`, in exactly the format described below):   \u21aa\u2192 \u21aa\u2192 \u21aa\u2192 ```   { \"results\": {   \"report\"(str): <report>, \"code\"(list): [   {\"filename\"(str): <filename1>, \"code\"(str): <code1>}, {\"filename\"(str): <filename2>, \"code\"(str): <code2>}, ...   ], \"trace\"(str): <trace>, \"artifacts\"(list): [   {\"filename\"(str): <",
+        "score": 0.5232432467497553,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 83
+      },
+      {
+        "text": "They produced solutions in the form of Jupyter notebooks,23 which are also available as part of the benchmark.   Evaluation AstaBench includes two of the original splits from Bogin et al. (2024): the Expert split containing 45 end-to-end problems as our test set and the Auto split containing 50 auto-generated problems (generated based on the README file of respositories that pass a certain filter) as our development set. Scoring for the Expert split is done by computing the exact match metric between the produced solution and the annotated gold solution (often a JSON dictionary containing output experiment metrics such as loss values).   Example Input An example input can be found in appendix H.6.1.   E.6 CORE-BENCH-HARD\u2212   The version of CORE-Bench-Hard\u2212 that we include in AstaBench is adapted in a few ways:   \u2022 The original task comes with three difficulty levels (Easy, Medium, and Hard). We use the Hard version, which makes the task more challenging by removing several files from the capsule (such as the run script and the pre-computed result files), so the agent has to figure out how to install and run the code before it can do its analyses.   \u2022 We remove instances that would require a GPU to run, to keep the resource requirements in line with the rest of the tasks. This reduces the dataset to 37 samples instead of the original 45.",
+        "score": 0.5009643521736742,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 39
+      },
+      {
+        "text": "AstaBench comes with open source code for all included benchmarks, agents, and core infrastructure\u2014as well as logs of all reported experiment. The framework logs and reports specific repository commits, including for data. The agent tools in AstaBench improve reproducibility by providing date-restricted access to the supporting document corpus.   AUTHOR CONTRIBUTIONS   Authors listed in alphabetical order within each section:   \u2022 Project leadership, framework, and general agent development: Jonathan Bragg, Mike D\u2019Arcy   \u2022 Research by task category (benchmarks and agents):   \u2013 Literature Understanding (paper finding): Dan Bareket, Yoav Goldberg, Sigal Rahamimov, Aryeh Tiktinsky, Guy Wiener   \u2013 Literature Understanding (summarization and QA): Nishant Balepur, Doug Downey, Sergey Feldman, Dany Haddad, Jena D. Hwang, Varsha Kishore, Aakanksha Naik, Amanpreet Singh, Daniel S.",
+        "score": 0.4999844436717274,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 11
+      },
+      {
+        "text": "AstaBench   6Agent counts for Table 1 were derived from live leaderboards and repositories accessed August 2025, in addition to the canonical benchmark references (Microsoft, 2024; ServiceNow, 2025; SAgE Team, Princeton University, 2025; ArcadiaImpact / UK Government BEIS Team, 2025; All-Hands-AI, 2025a;b; The Terminal- Bench Team, 2025b).   4Published as a conference paper at ICLR 2026   spans many of these task categories, and provides the most comprehensive evaluation of scientific agent performance to date (Table 1).   Increased LLM capabilities have led to emergence of a host of agents for end-to-end, open-ended sci- entific discovery, including AI Scientist (Lu et al., 2024; Yamada et al., 2025), Agent Lab (Schmidgall et al., 2025), AIGS (Liu et al., 2024), and CodeScientist (Jansen et al., 2025), among others (Cheng et al., 2025). To bring clarity to this area (and accelerate its progress), AstaBench introduces a new end-to-end task that evaluates an agent\u2019s ability to complete a research project, starting from an idea and ending with a written report and code.",
+        "score": 0.4922189509102926,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:08.515400+00:00"
+}

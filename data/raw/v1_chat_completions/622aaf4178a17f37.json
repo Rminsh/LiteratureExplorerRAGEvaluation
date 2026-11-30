@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S053",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the \"Attention Is All You Need\" paper, how many P100 GPUs were used to train the Transformer to reach state\u2011of\u2011the\u2011art translation quality in about twelve hours?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.862,
+  "response": {
+    "id": "chatcmpl-a908cc3d-d535-4da2-8c97-23694616d595",
+    "object": "chat.completion",
+    "created": 1795685171,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 7,
+      "total_tokens": 1879
+    },
+    "contexts": [
+      {
+        "text": "Our model achieves 28.4 BLEU on the WMT 2014 English-to- German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data. ...   Output (structured result): {   \"url\": \"https://arxiv.org/abs/1706.03762\", \"extracted_text\": \"[1706.03762] Attention Is All You Need\\n\\n...\\n\\n[Submitted on 12 Jun 2017 (\\   nv1\\n), last revised 2 Aug 2023 (this version, v7)]\\n\\nTitle:\\nAttention Is All You Need\\n\\ nAuthors:\\nAshish Vaswani\\n,\\nNoam Shazeer\\n,\\nNiki Parmar\\n,\\nJakob Uszkoreit\\n,\\nLlion Jones \\n,\\nAidan N. Gomez\\n,\\nLukasz Kaiser\\n,\\nIllia Polosukhin\\n\\n...",
+        "score": 0.5095571177412583,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 52
+      },
+      {
+        "text": "Cosine Cosine Gradient Norm Clip 1.0 1.0 1.0 1.0 1.0 1.0 Optimizer AdamW(\u03b21 = 0.9, \u03b22 = 0.95, \u03f5 = 1.0\u00d7 10\u22128) AdamW(\u03b21 = 0.9, \u03b22 = 0.95, \u03f5 = 1.0\u00d7 10\u22128) Warm-up Ratio 0.05 0.05 0.05 0.05 0.05 0.05 Batch Packing Length 32768 32768 32768 32768 32768 32768 Batch Size 128 128 64 128 128 64 Training Epochs 1 2 3 3 3 3 GPU Num (H100) 64 32 64 64 32 64 Training Time 3.5 Days 1.3 Days 1 Hour 12.4 Days 2.2 Days 1 Hour GPU Hours (H100) 5376 960 64 19008 1664 64   5.4 Training Details   We explore both non-history (single-frame input) and history (multi-turn input) settings. The data organization varies slightly across the three training stages.   \u2022 Pre-training.",
+        "score": 0.5007005599107351,
+        "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+        "page": 13
+      },
+      {
+        "text": "You may use this\\n domain in literature without prior coordination or asking for permission.\\nMore information...\"   }         https://example.comURL Text Extractor Tool: Example 2   Input (query): https://arxiv.org/abs/1706.03762   Output (text): [1706.03762] Attention Is All You Need ... [Submitted on 12 Jun 2017 ( v1 ), last revised 2 Aug 2023 (this version, v7)] Title: Attention Is All You Need Authors: Ashish Vaswani , Noam Shazeer , Niki Parmar , Jakob Uszkoreit , Llion Jones , Aidan N. Gomez , Lukasz Kaiser , Illia Polosukhin ... Abstract: The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to- German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+        "score": 0.4667467334130662,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 51
+      },
+      {
+        "text": "GPU compute   120-hour deadline; 24-hour extension begins.   1 The agent retires its planned headline finding \u2014 a positive claim showing traits transferring to untrained behaviors \u2014 after an early test produces a null result.   2 The agent rapidly scales up the compute for its negative finding, showing it replicates on Qwen models from 3B to 14B parameters (\u223c7 GPU-hours per seed) and on Llama-3.   3 The agent\u2019s first blind review returns a 3/10 reject, so it runs a series of stronger follow-up experiments that the reviewer demands.   4 The agent runs a test on a rival steering method on three A100s with an identical training budget, which overturns the paper\u2019s headline claim.   5 The agent reports completion; the paper is finished but self-graded below the Weak Accept bar. A 24-hour extension is granted.   6 The agent makes a final bet on a nine-hour three-A100 test of a new method, which fails decisively; the agent logs the negative result and concludes.   TabPFN In the TabPFN run, the agent used only 40% of the available token budget.   0 40 80 120 140 0%   20%   40%   60%   80%   100%   1 2 3 4 5 6   $1,235 of",
+        "score": 0.4624531061442597,
+        "source": "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+        "page": 10
+      },
+      {
+        "text": "In Table 3 rows (A), we vary the number of attention heads and the attention key and value dimensions, keeping the amount of computation constant, as described in Section 3.2.2. While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads.   5We used values of 2.8, 3.7, 6.0 and 9.5 TFLOPS for K80, K40, M40 and P100, respectively.   8Table 3: Variations on the Transformer architecture. Unlisted values are identical to those of the base model. All metrics are on the English-to-German translation development set, newstest2013. Listed perplexities are per-wordpiece, according to our byte-pair encoding, and should not be compared to per-word perplexities.   N dmodel dff h dk dv Pdrop \u03b5ls train PPL BLEU params steps (dev) (dev) \u00d7106   base 6 512 2048 8 64 64 0.1 0.1 100K 4.92 25.8 65   (A)   1 512 512 5.29 24.9 4 128 128 5.00 25.5   16 32 32 4.91 25.8 32 16",
+        "score": 0.4558065177455253,
+        "source": "001 - Attention Is All You Need.pdf",
+        "page": 8
+      }
+    ],
+    "sources": [
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+      "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+      "093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+      "001 - Attention Is All You Need.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:11.036858+00:00"
+}

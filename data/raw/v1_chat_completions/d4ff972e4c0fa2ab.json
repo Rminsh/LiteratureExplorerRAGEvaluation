@@ -1,0 +1,80 @@
+{
+  "tag": "testset:X10",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does the ReAct approach combine, and what is its main idea?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.112,
+  "response": {
+    "id": "chatcmpl-655c4a37-ea81-40ba-8766-2773c293c346",
+    "object": "chat.completion",
+    "created": 1795685181,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ReAct approach combines reasoning and acting. Its main idea is to augment the agent's action space to include both actions and language (thoughts or reasoning traces). This allows the model to perform dynamic reasoning to create, maintain, and adjust high-level plans for acting (reason to act), while also interacting with external environments to incorporate additional information into reasoning (act to reason)."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1624,
+      "completion_tokens": 78,
+      "total_tokens": 1702
+    },
+    "contexts": [
+      {
+        "text": "At time step t, an agent receives an observation ot \u2208 O from the environment and takes an action at \u2208 A following some policy \u03c0(at|ct), where ct = (o1, a1, \u00b7 \u00b7 \u00b7 , ot\u22121, at\u22121, ot) is the context to the agent. Learning a policy is challenging when the mapping ct 7\u2192 at is highly implicit and requires extensive computation. For example, the agent shown in Figure 1(1c) is unable to generate the correct final action (Act 4) to finish the QA task as it requires complex reasoning over the trajectory context (Question, Act 1-3, Obs 1-3). Similarly, the agent shown in Figure 1(2a) fails to comprehend from the context that sinkbasin 1 does not contain peppershaker 1, thus keep producing hallucinating actions.   The idea of ReAct is simple: we augment the agent\u2019s action space to A\u0302 = A \u222a L, where L is the space of language. An action a\u0302t \u2208 L in the language space, which we will refer to as a thought or a reasoning trace, does not affect the external environment, thus leading to no observation feedback. Instead, a thought a\u0302t aims to compose useful information by reasoning over the current context ct, and update the context ct+1 = (ct, a\u0302t) to support future reasoning or acting.",
+        "score": 0.6424557246598191,
+        "source": "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "At time step t, an agent receives an observation ot \u2208 O from the environment and takes an action at \u2208 A following some policy \u03c0(at|ct), where ct = (o1, a1, \u00b7 \u00b7 \u00b7 , ot\u22121, at\u22121, ot) is the context to the agent. Learning a policy is challenging when the mapping ct 7\u2192 at is highly implicit and requires extensive computation. For example, the agent shown in Figure 1(1c) is unable to generate the correct final action (Act 4) to finish the QA task as it requires complex reasoning over the trajectory context (Question, Act 1-3, Obs 1-3). Similarly, the agent shown in Figure 1(2a) fails to comprehend from the context that sinkbasin 1 does not contain peppershaker 1, thus keep producing hallucinating actions.   The idea of ReAct is simple: we augment the agent\u2019s action space to A\u0302 = A \u222a L, where L is the space of language. An action a\u0302t \u2208 L in the language space, which we will refer to as a thought or a reasoning trace, does not affect the external environment, thus leading to no observation feedback. Instead, a thought a\u0302t aims to compose useful information by reasoning over the current context ct, and update the context ct+1 = (ct, a\u0302t) to support future reasoning or acting.",
+        "score": 0.6424557246598191,
+        "source": "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "Beyond such simple embodied tasks to interact with a few blocks, there have not been studies on how reasoning and acting can be combined in a synergistic manner for general task solving, and if such a combination can bring systematic benefits compared to reasoning or acting alone.   In this work, we present ReAct, a general paradigm to combine reasoning and acting with language models for solving diverse language reasoning and decision making tasks (Figure 1). ReAct prompts LLMs to generate both verbal reasoning traces and actions pertaining to a task in an interleaved manner, which allows the model to perform dynamic reasoning to create, maintain, and adjust high-level plans for acting (reason to act), while also interact with the external environments (e.g. Wikipedia) to incorporate additional information into reasoning (act to reason).   2Published as a conference paper at ICLR 2023   We conduct empirical evaluations of ReAct and state-of-the-art baselines on four diverse benchmarks: question answering (HotPotQA, Yang et al., 2018), fact verification (Fever, Thorne et al., 2018), text-based game (ALFWorld, Shridhar et al., 2020b), and webpage navigation (WebShop, Yao et al., 2022).",
+        "score": 0.596629578811683,
+        "source": "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "Beyond such simple embodied tasks to interact with a few blocks, there have not been studies on how reasoning and acting can be combined in a synergistic manner for general task solving, and if such a combination can bring systematic benefits compared to reasoning or acting alone.   In this work, we present ReAct, a general paradigm to combine reasoning and acting with language models for solving diverse language reasoning and decision making tasks (Figure 1). ReAct prompts LLMs to generate both verbal reasoning traces and actions pertaining to a task in an interleaved manner, which allows the model to perform dynamic reasoning to create, maintain, and adjust high-level plans for acting (reason to act), while also interact with the external environments (e.g. Wikipedia) to incorporate additional information into reasoning (act to reason).   2Published as a conference paper at ICLR 2023   We conduct empirical evaluations of ReAct and state-of-the-art baselines on four diverse benchmarks: question answering (HotPotQA, Yang et al., 2018), fact verification (Fever, Thorne et al., 2018), text-based game (ALFWorld, Shridhar et al., 2020b), and webpage navigation (WebShop, Yao et al., 2022).",
+        "score": 0.596629578811683,
+        "source": "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 2
+      },
+      {
+        "text": "<QUERY> Here is the task. You are in the middle of the room ... Your task is to put some soapbottle in toilet.   ReAct   Interleaved Think tag Reasoning Trace / Guidance Example Task / Query Task   Figure 1: An example of ReAct in AlfWorld. We highlight the main components of ReAct, i.e., Interleaved reasoning and acting, the reasoning trace / plan guidance and the example and query task.   Given the seemingly wide spread adoption of ReAct methodology, the brittleness we witnessed calls for a systematic study of the factors contributing to the performance of ReAct-based LLM Agents. Based on the claims of [Yao et al., 2022], we isolate three possible reasons for the claimed performance of ReAct framework: 1) the utility of interleaving reasoning trace during action execution, 2) the utility of providing plan guidance, and, 3) the significance of example prompt provided to the the LLM. However, the brittleness of ReAct becomes apparent when considering the variability in prompt designs. Depending on the domain and task, prompt designers may provide abstract guidance, task-specific instructions within the same domain, analogical examples, or global reasoning traces. ReAct\u2019s inability to robustly adapt to such variations underscores its limitations in handling diverse input prompts, thereby necessitating a closer examination of its design and implementation.",
+        "score": 0.564096596490663,
+        "source": "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:21.990471+00:00"
+}

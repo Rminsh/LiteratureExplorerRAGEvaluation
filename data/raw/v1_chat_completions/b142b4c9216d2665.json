@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S057",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper *On the Theoretical Limitations of Embedding-Based Retrieval*, how do the authors explain the relationship between the embedding dimension and the diversity of top\u2011k document subsets that can be retrieved for different queries?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.112,
+  "response": {
+    "id": "chatcmpl-79a94bee-6451-4270-bd6d-43d9b2a80665",
+    "object": "chat.completion",
+    "created": 1795685173,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The authors explain that the number of top-k subsets of documents capable of being returned as the result of some query is limited by the dimension of the embedding. Specifically, they show that for a fixed embedding dimension, there will be some set of documents such that certain sets are unattainable as top-k sets. This relationship can be modeled empirically with a polynomial function, and they demonstrate this through the creation of the LIMIT dataset, which highlights a fundamental limitation of embedding models."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1624,
+      "completion_tokens": 96,
+      "total_tokens": 1720
+    },
+    "contexts": [
+      {
+        "text": "Published as a conference paper at ICLR 2026   ON THE THEORETICAL LIMITATIONS OF EMBEDDING-BASED RETRIEVAL   Orion Weller1,2 Michael Boratko1 Iftekhar Naim1 Jinhyuk Lee1   1Google DeepMind, 2Johns Hopkins University   oweller@cs.jhu.edu,jinhyuklee@google.com   ABSTRACT   Vector embeddings have been tasked with an ever-increasing set of retrieval tasks over the years, with a nascent rise in using them for reasoning, instruction-following, coding, and more. These new benchmarks push embeddings to work for any query and any notion of relevance that could be given. While prior works have pointed out theoretical limitations of vector embeddings, there is a common assumption that these difficulties are exclusively due to unrealistic queries, and those that are not can be overcome with better training data and larger models. In this work, we demonstrate that we may encounter these theoretical limitations in realistic settings with extremely simple queries. We connect known results in learning theory, showing that the number of top-k subsets of documents capable of being returned as the result of some query is limited by the dimension of the embedding. We empirically show that this holds true even if we directly optimize on the test set with free parameterized embeddings.",
+        "score": 0.6268075217578092,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 1
+      },
+      {
+        "text": "We note that all of these options have various trade-offs and none provide a clear path to solving this problem as-is. We leave it to future work to develop new techniques to mitigate these issues: perhaps through one of these alterative categories or through new ideas around single-vector models that can resolve the underlying issue (potentially through techniques such as hyperencoders (Killingback et al., 2025) or other future work on single vector architectures yet to be developed).   6 CONCLUSION   We introduce the LIMIT dataset, which highlights a fundamental limitation of embedding models. We provide a theoretical connection which shows that, for a fixed embedding dimension there will be some set of documents such that certain sets are unattainable as top-k sets. We show these theoretical results hold empirically, through best case optimization of the vectors themselves, and make a practical connection to existing state-of-the-art models by creating a realistic and simple instantiation of the theory, called LIMIT, that these models cannot solve. Our results imply that the community should reconsider how instruction-based retrieval will impact future retrievers.   LIMITATIONS   Although our experiments provide theoretical insight for the most common type of embedding model (single vector) they do not hold necessarily for other architectures, such as multi-vector models. Although we showed initial empirical results with non-single vector models, we leave it to future work to extend our theoretical connections to these settings.",
+        "score": 0.5669679473763733,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 10
+      },
+      {
+        "text": "\u2026 Le sl ie   Figure 1: A depiction of the LIMIT dataset creation process, based on theoretical limitations. We test all combinations of relevance for N documents (i.e. in the figure, all combinations of relevance for three documents with two relevant documents per query) and instantiate it using a simple mapping.   vector representations in geometric space, there exist well-studied fields of mathematical research (Papadimitriou & Sipser, 1982) that could be used to analyze these representations.   Our work aims to bridge this gap, connecting known theoretical results in linear algebra with modern advancements in neural information retrieval. We draw upon research in high-dimensional geometry to provide a lower bound on the embedding dimension needed to represent a given combination of relevant documents and queries. Specifically, we show that for a given embedding dimension d there exist top-k combinations of documents that cannot be returned\u2014no matter the query\u2014 highlighting a theoretical and fundamental limit to embedding models.   To show that this theoretical limit is true for any retrieval model or training dataset, we test a setting where the vectors themselves are directly optimized with the test data. This allows us to empirically show how the embedding dimension enables the solving of retrieval tasks. We find that there exists a crucial point for each embedding dimension (d) where the number of documents is too large for the embedding dimension to encode all combinations.",
+        "score": 0.5590896909347192,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 2
+      },
+      {
+        "text": "We find that there exists a crucial point for each embedding dimension (d) where the number of documents is too large for the embedding dimension to encode all combinations. We then gather these crucial points for a variety of d and show that this relationship can be modeled empirically with a polynomial function.   We also go one step further and construct a realistic but simple dataset based on these theoretical limitations (called LIMIT).1 Despite the simplicity of the task (e.g., who likes Apples? and Jon likes Apples, ...), we find it is very difficult for even state-of-the-art embedding models (Lee et al., 2025; Zhang et al., 2025) on MTEB (Enevoldsen et al., 2025), and practically impossible for models with small embedding dimensions using standard optimization techniques.   Overall, our work contributes: (1) a theoretical basis for the fundamental limitations of embedding models, (2) a best-case empirical analysis showing that this proof holds for any dataset instantiation (by free embedding optimization), and (3) a simple real-world natural language instantiation called LIMIT that even state-of-the-art embedding models cannot solve.   These results imply interesting findings for the community: on one hand we see neural embedding models becoming immensely successful. However, academic benchmarks test only a small amount of the queries that could be issued (and these queries are often overfitted to), hiding these limitations.",
+        "score": 0.5580981250745765,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 2
+      },
+      {
+        "text": "However, academic benchmarks test only a small amount of the queries that could be issued (and these queries are often overfitted to), hiding these limitations. Our work shows that as the tasks given to embedding models require returning ever-increasing combinations of top-k relevant documents (e.g., through instructions connecting previously unrelated documents with logical operators), we will reach a limit of combinations they can represent.   Thus, the community should be aware of these limitations, both when creating evals and also by using alternate architectures\u2014such as cross-encoders / multi-vector / more expressive similarity functions \u2014when trying to handle the full range of instruction queries, i.e. any query and relevance definition.   1Data and code are available at https://github.com/google-deepmind/limit   2         https://github.com/google-deepmind/limitPublished as a conference paper at ICLR 2026   2 RELATED WORK   2.1 NEURAL EMBEDDING MODELS   There has been immense progress on embedding models in recent years (Lee et al., 2019; Craswell et al., 2020; BehnamGhader et al., 2024), moving from simple web search (text-only) to advanced instruction-following and multi-modal representations.",
+        "score": 0.5579690520564754,
+        "source": "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+      "027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:13.073083+00:00"
+}

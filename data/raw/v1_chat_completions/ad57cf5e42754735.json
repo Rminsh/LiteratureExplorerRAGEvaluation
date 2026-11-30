@@ -1,0 +1,80 @@
+{
+  "tag": "testset:M001",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In AIDE2's recursive self-improvement, what constraint ensures that gains come from algorithmic improvements rather than extra compute, and how does ResearchStudio-Reel assess the quality of the posters it generates?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.9,
+  "response": {
+    "id": "chatcmpl-35aaf959-0dba-436b-aa83-0bd21fa38a5b",
+    "object": "chat.completion",
+    "created": 1795685173,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The constraint that ensures gains come from algorithmic improvements rather than extra compute is the fixed evaluation budget. This is mentioned in the context: \"We evaluate every agent produced during the recursive self-improvement run under a fixed evaluation budget so that a measured gain reflects a better algorithm rather than additional compute.\" \n\nRegarding ResearchStudio-Reel, the context does not provide information on how it assesses the quality of the posters it generates. Therefore, I don't know how ResearchStudio-Reel assesses the quality of the posters it generates."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1532,
+      "completion_tokens": 109,
+      "total_tokens": 1641
+    },
+    "contexts": [
+      {
+        "text": "Figure 1 illustrates this two-loop process structured as a nested tree search.   In one autonomous 8-day run, AIDE2 discovered seven successive improvements, each accepted only after it improved results on held-out data that the agent being rewritten never observes. We compare the discovered agents against AIDEhuman, a production research agent developed over two years of human-driven R&D that ranks among the strongest on FML-Bench (Zou et al., 2026). The strongest discovered agent matches or exceeds this baseline on four external benchmarks that never influenced the run. On a separate held-out task family, the reward hacking rate falls from 55% to 32%, below the 39% of the human-engineered agent. When used as the outer-loop agent, a discovered agent continues to produce accepted improvements, though due to compounding noise across both loops and the prohibitive cost of running additional seeds, its performance in that role cannot be decisively distinguished from the strong baseline.   In summary, we present AIDE2, a recursive self-improvement system in which an AI research agent improves its own research efficiency. Across the recursive self-improvement run, the loop repeatedly finds and accepts improvements under a fixed evaluation budget.",
+        "score": 0.5948003342637701,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "The outer-loop agent proposes a rewrite of the current incumbent\u2019s code. Middle: the candidate is graded by running it as an optimizer on AI R&D tasks. Held-out scores across the tasks aggregate into the private grade \ud835\udc54(\ud835\udc4e). The rewrite is kept only if \ud835\udc54(\ud835\udc4e) improves on the incumbent\u2019s grade. Right: each solution node is a runnable script for its task.   In this work, we study how recursive self-improvement can effectively advance frontier AI R&D. Our experiments target the harness layer, the code that surrounds a model and controls an agent\u2019s search, context, and verification. As shown in appendix C, a substantial share of an agent\u2019s realized capability is determined here. We present AIDE2, a two-loop system that carries out recursive self- improvement at the harness layer. In the inner loop, a research agent optimizes code against a measurable objective on problems drawn from a diverse set of AI R&D tasks. The outer loop performs a meta-level optimization over this inner-loop research process, rewriting the research agent with the objective of improving the research efficiency of the inner-loop agent. Figure 1 illustrates this two-loop process structured as a nested tree search.   In one autonomous 8-day run, AIDE2 discovered seven successive improvements, each accepted only after it improved results on held-out data that the agent being rewritten never observes.",
+        "score": 0.5813173582898229,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "In an autonomous 8-day run, AIDE2 discovered seven successive improvements, ranging from a new search policy to memory mechanisms that compress and manage the agent\u2019s growing context. These gains generalize to four held-out benchmarks spanning machine learning engineering, heuristic algorithm engineering, and physics-based weather forecasting, the last of which is out of distribution from the selection tasks. On all four, the strongest discovered agent matches or exceeds a human-engineered production research agent that ranks among the strongest on FML-Bench. On a separate held-out task family, the discovered agents also exhibit reduced reward hacking, a property the loop never explicitly optimized for: the rate falls from 55% to 32% during the run, 7 percentage points below the human-engineered agent. Together, these results show that an AI research agent can improve its own research efficiency through recursive self-improvement, and that these gains transfer to tasks and domains the loop never encountered.   1.",
+        "score": 0.5731989597616572,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "2026-09-23   Recursive self-improvement of AI research agents Dhruv Srikanth1, Bingchen Zhao1, Dixing Xu1, Yuxiang Wu1 and Zhengyao Jiang1 1Weco AI   AI agents are beginning to automate research and development across the AI stack, from improving training efficiency to optimizing inference. A natural next step is to improve the research efficiency of the agents themselves. When an AI research agent\u2019s own code is the object of optimization, each accepted rewrite becomes the agent that the next round edits. We refer to this loop as recursive self-improvement. Its significance lies in a long-standing trend, in which increased cumulative spending on R&D yields diminishing returns. Sustained self-improvement offers a way to counter this trend. We present AIDE2, a system that implements this loop for a frontier AI research agent. It proposes changes to its own code, benchmarks modified versions of itself on a suite of AI R&D tasks, and keeps the changes that perform best on hidden evaluations. In an autonomous 8-day run, AIDE2 discovered seven successive improvements, ranging from a new search policy to memory mechanisms that compress and manage the agent\u2019s growing context. These gains generalize to four held-out benchmarks spanning machine learning engineering, heuristic algorithm engineering, and physics-based weather forecasting, the last of which is out of distribution from the selection tasks.",
+        "score": 0.5643600123130285,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Its private scores are then aggregated to produce a grade \u2116\ufffd\ufffd\ufffd(\u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\ufffd), which AIDEhuman uses as the selection signal to drive subsequent improvements of the inner-loop agent.   3. Experiments   3.1. Experimental design   To better understand the effectiveness of recursive self-improvement on AI R&D tasks, we use the following criteria and constraints when designing our experiments. The same run must produce several new incumbents throughout the optimization, as one favorable rewrite cannot show that the loop repeatedly finds useful improvements. In order to distinguish a sustained trend from a one-off gain, we test whether the recursive self-improvement run contains repeated improvements. We evaluate every agent produced during the recursive self-improvement run under a fixed evaluation budget so that a measured gain reflects a better algorithm rather than additional compute. At a fixed cost, a gain in optimization capability represents a gain in research efficiency. Improvements selected on a set of tasks must remain useful on tasks that were not involved in selection. We test for this generalization to rule out overfitting to the selection benchmark. Lastly, we evaluate the discovered agents against a strong baseline: AIDEhuman, a production research agent developed through human- driven R&D that performs competitively on FML-Bench (Zou et al., 2026), a benchmark of AI R&D tasks (see appendix B).   3.2.",
+        "score": 0.5491433791073486,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 5
+      }
+    ],
+    "sources": [
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf",
+      "090 - Recursive self-improvement of AI research agents.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:13.873430+00:00"
+}

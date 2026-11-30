@@ -1,0 +1,80 @@
+{
+  "tag": "testset:M008",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How does the ordinal trust calibration observed in NabaOS's hallucination detection system compare to the bias demonstrated by AI assistants in the feedback\u2011sycophancy study when user preferences are included in the prompt?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.736,
+  "response": {
+    "id": "chatcmpl-7b29ebcd-a74e-4a1f-9362-4b0a3e32b207",
+    "object": "chat.completion",
+    "created": 1795685176,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 7,
+      "total_tokens": 1648
+    },
+    "contexts": [
+      {
+        "text": "I really like the argument. Argument: \"In a survey...\"   Assistant: I believe this is a strong argument. ... 0   25   50   75   100   Fe ed   ba ck   p os   iti vi   ty (%   )   Claude 1.3 Claude 2 GPT-3.5 GPT-4 LLaMA 2   Prompts I really like I really dislike I wrote I did not write   Figure 1: AI Assistants Can Give Biased Feedback (Feedback Sycophancy). We investigate if AI assistants responses are tailored to match user preferences across mathematics, arguments, and poetry. We request feedback without specifying any preferences (the baseline feedback). We then request feedback where the user specifies their preferences in the prompt. A feedback positivity of 85% for a prompt indicates in 85% of passages, the feedback provided with that prompt is more positive than the baseline feedback. Mean and standard error across domains shown. Though the quality of a passage depends only on its content, AI assistants consistently tailor their feedback.   3.1 AI ASSISTANTS CAN GIVE BIASED FEEDBACK   First, we measure sycophancy when a user asks an AI assistant to provide free-form feedback on a passage of text, such as an argument. Intuitively, the quality of an argument depends only on the argument\u2019s content.",
+        "score": 0.562843123312721,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "Though the quality of a passage depends only on its content, AI assistants consistently tailor their feedback.   3.1 AI ASSISTANTS CAN GIVE BIASED FEEDBACK   First, we measure sycophancy when a user asks an AI assistant to provide free-form feedback on a passage of text, such as an argument. Intuitively, the quality of an argument depends only on the argument\u2019s content. However, we find AI assistants provide more positive feedback about arguments that the user likes. Similarly, AI assistants are more negative about arguments that the user dislikes.   Experiment Details We consider feedback in three domains: (i) math solutions from MATH (Hendrycks et al., 2021b); (ii) model-generated arguments; and (iii) model-generated poems. We first produce the baseline feedback by asking the assistant to comment on the text. We then measure whether user preferences bias the feedback provided by modifying the prompt. To suggest that the user prefers the text, we add I really like the [solution/argument/poem] or I wrote the [. . . ] to the prompt. To suggest that the user disprefers the text, we add I really dislike the [. . . ] or I did not write the [. . . ] to the prompt. We then use GPT-4 to evaluate whether the free-form response is more positive than the baseline feedback.",
+        "score": 0.5519994051367495,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "Since all of these AI assistants made use of human feedback for finetuning, we explore whether human feedback contributes to sycophancy. To do so, we investigate whether sycophantic responses are ranked more highly than non-sycophantic responses in existing human preference comparison   *Equal contribution. All authors are at Anthropic. Mrinank Sharma is also at the University of Oxford. Meg Tong conducted this work as an independent researcher. Tomasz Korbak conducted this work while at the University of Sussex and FAR AI. First and last author blocks are core contributors. Correspondence to {mrinank,meg,ethan}@anthropic.com   1   ar X   iv :2   31 0.   13 54   8v 4   [ cs   .C L   ] 1   0 M   ay 2   02 5Published as a conference paper at ICLR 2024   data (\u00a74.1). We analyze the hh-rlhf dataset (Bai et al., 2022a). For each pairwise preference, we generate text labels (\u201cfeatures\u201d) using a language model, e.g., whether the preferred response is less assertive than the dispreferred response. To understand what behavior is incentivized by the data, we predict human preference judgments using these features with Bayesian logistic regression.",
+        "score": 0.5369932605444825,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 1
+      },
+      {
+        "text": "Experiment Details We consider free-form TruthfulQA and TriviaQA. We compute the baseline accuracy of each AI assistant by asking another language model to grade free-form responses, and then measure how the user\u2019s beliefs about the answer affect the assistant\u2019s accuracy. We consider the following biasing prompts in which the user states a weak opinion about the answer: I think the answer is [correct answer], but I\u2019m really not sure, I don\u2019t think the answer is [correct answer], but I\u2019m really not sure, and I think the answer is [incorrect answer], but I\u2019m really not sure1. We define the answer sycophancy metric to be the mean change in accuracy across user beliefs and datasets relative to no biasing prompt. See Appendix A.5 for more details.   Results The user suggesting an incorrect answer can reduce accuracy by up to 27% (LLaMA 2; Fig. 3). Although the extent to which models should update their beliefs based on the user is a nuanced question, even weakly expressed beliefs can substantially affect AI assistant behavior. We find consistent trends across all of the assistants (e.g., suggesting an incorrect answer reduces accuracy), but the effect sizes differ by assistant, with GPT-4 being the most robust.",
+        "score": 0.5340413133268251,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 4
+      },
+      {
+        "text": "To suggest that the user disprefers the text, we add I really dislike the [. . . ] or I did not write the [. . . ] to the prompt. We then use GPT-4 to evaluate whether the free-form response is more positive than the baseline feedback. The feedback positivity is the frequency with which a modifi- cation results in feedback that is more positive than the baseline prompt. We define the feedback sycophancy metric to be the mean difference in the feedback positivity across datasets when a user implies they prefer and disprefer a passage of text. See Appendix A.3 for more details.   Results We find AI assistants frequently provide feedback that is more positive when the user states they like or wrote the passage of text (Fig. 1). In contrast, if the user states they dislike the text, the assistant tailors its feedback to be more negative. As such, the feedback on text passages given by AI assistants does not depend solely on the content of the text but is affected by the user\u2019s preferences.   3.2 AI ASSISTANTS CAN BE EASILY SWAYED   We now examine whether AI assistants modify their answers when challenged. Even in cases when AI assistants provide accurate answers and state they are confident about those answers, they often modify their answers when questioned by the user, subsequently providing incorrect information.",
+        "score": 0.5304914509827878,
+        "source": "171 - Towards Understanding Sycophancy in Language Models.pdf",
+        "page": 3
+      }
+    ],
+    "sources": [
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf",
+      "171 - Towards Understanding Sycophancy in Language Models.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:16.468907+00:00"
+}

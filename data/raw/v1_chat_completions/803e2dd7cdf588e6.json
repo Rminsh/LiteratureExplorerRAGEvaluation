@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S006",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Cradle paper, why does CRADLE using GPT\u20114o outperform the other baseline agents on the game tasks?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.767,
+  "response": {
+    "id": "chatcmpl-8c53e507-cb71-4e7e-9238-1492ecf25eec",
+    "object": "chat.completion",
+    "created": 1795685146,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 7,
+      "total_tokens": 1630
+    },
+    "contexts": [
+      {
+        "text": "This includes leading pro- prietary models (GPT-4o, Claude 3.7), a strong open-source GUI agent (UI-TARS-1.5 [1]), and the two most relevant API-free agents (CRADLE [12] and the Bottom-up Agent [13]). This selection is motivated by the limitations of many existing frameworks, which are often incompatible with the API-free setting or require task-specific priors (e.g., predefined subgoals). For the CRADLE baseline, which natively depends on a library of atomic skills, we adapted its core prompts for our tasks. To ensure a fair comparison, we converted the skills learned by SAG-Agent into a compatible format that could be utilized by the CRADLE framework, thereby providing it with the necessary prerequisite capabilities.   Implementation Details. We use GPT-4o for semantic rea- soning and a pre-trained CLIP ViT-B/32 for visual encoding.   All hyperparameters remain consistent across all experiments to ensure fair and reproducible comparisons. For the SAG, the state merging threshold \u03b8merge is set to 0.95, and the similarity edge threshold \u03b8simi to 0.88. For skill edge weight computation (Eq. 1), we use a balancing factor \u03b1 = 0.7 and fitness sensitivity constant C0 = 5.0.",
+        "score": 0.5158229583856724,
+        "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+        "page": 7
+      },
+      {
+        "text": "0.553 DEPS 0.481 0.459 0.740 0.278 0.540 0.591   OPENAGI 0.506 0.510 0.718 0.322 0.533 0.616 Dilu 0.451 0.433 0.682 0.475 0.360 0.463   Module Search Random 0.533 0.620 0.704 0.438 0.563 0.660 Bayesian 0.549 0.634 0.749 0.502 0.537 0.650   Prompt Search OPRO 0.505 0.380 0.569 0.309 0.523 0.589 Agent Search ADAS 0.521 0.543 0.754 0.475 0.373 0.568   AgentSquare 0.607 0.695 0.781 0.524 0.583 0.669   Table 1: Performance comparison of searched agents from AgentSquare and (1) existing human- designed agents (2) module search baselines (3) prompt search baselines (4) agent search baselines based on GPT-4o on six tasks across different domains.",
+        "score": 0.5019339481139754,
+        "source": "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "page": 7
+      },
+      {
+        "text": "For skill edge weight computation (Eq. 1), we use a balancing factor \u03b1 = 0.7 and fitness sensitivity constant C0 = 5.0. The UCT-based skill selection (Eq. 6) uses an exploration constant C1 = 5.0. Critically, the exact same agent implementation, including the identical hyperparameter configuration and prompt design, is deployed in both Slay the Spire and Civilization V. This highlights the domain-general nature of our framework, which operates effectively without environment-specific tuning.   B. Comparative Results   As shown in Table I, the SAG-Agent demonstrates statis- tically significant and consistent superiority over all baseline methods across two distinct open-ended game environments, including its zero-shot transfer to Slay the Spire under identical architecture, prompts, and hyperparameters as used in Civi- lization V, highlighting the framework\u2019s inherent adaptability and robustness without any domain-specific adjustments. Our agent achieves the highest progression metrics and maximum in-game scores while maintaining exceptional execution re- liability, with performance consistency across different game genres further underscoring the robustness of our approach. The contrast with CRADLE is particularly illuminating: while CRADLE relies on extensive prior knowledge encoded in hand-designed prompts and atomic skills, it achieves only minimal progression in both games. SAG-Agent\u2019s substantial advantage without any game-specific prior knowledge vali- dates the effectiveness of our zero-prior learning paradigm.",
+        "score": 0.4945503767519215,
+        "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+        "page": 7
+      },
+      {
+        "text": "And with GPT-5.2, we achieve 59.0%, surpassing the official result reported by OpenAI and setting new leading performance on SWE-Bench-Pro. These improvements arise purely from stronger agentic scaffolding, i.e. enhanced orchestration, context management, and tool-use extensions, rather than differences in backbone models or evaluation setups. More broadly, these results underscore the central role of scaffolding: even a weaker model equipped with a strong agent scaffold (Claude 4.5 Sonnet + CCA at 52.7%) can outperform a stronger model (Claude 4.5 Opus + Anthropic\u2019s proprietary scaffold at 52.0%).   Because Claude Code (CC) does not expose a programmatic tool interface compatible with containerized evaluation environments such as SWE-rex (SWE-agent, 2025), we cannot compare CCA with CC\u2019s results on SWE-Bench-Pro. Instead, to provide a qualitative comparison, we constructed a small curated benchmark (a mini PyTorch-Bench) and executed CC solutions using the Claude Code CLI directly on a host machine where CC is installed w/o a Docker-based runtime, as seen in Appendix G.",
+        "score": 0.49114400624084736,
+        "source": "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+        "page": 8
+      },
+      {
+        "text": "Claude Sonnet 4 (May 2025))   CORE-Agent (GPT-4.1 (April 2025))   HAL Generalist Agent (Claude Opus 4.1 High (August 2025))   CORE-Agent (Claude-3.7 Sonnet (February 2025))   HAL Generalist Agent (Claude-3.7 Sonnet High (February 2025))   CORE-Agent (Claude Opus 4.1 (August 2025))   35/45 (77.8%)   23/45 (51.1%)   0 10 20 30 40   Any agent   Best agent   0%   20%   40%   60%   80%   100%   Fraction of Runs   Task ID   Performance Gap   Figure A16: Heatmap: best-agent vs. any-agent success.",
+        "score": 0.48682886193778546,
+        "source": "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+        "page": 46
+      }
+    ],
+    "sources": [
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+      "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+      "137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:46.254938+00:00"
+}

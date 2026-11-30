@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S019",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In SciToolAgent, which module monitors the execution pipeline to prevent potentially harmful outcomes?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.497,
+  "response": {
+    "id": "chatcmpl-3e4d40f7-42ce-4bb3-a263-6d093bc742b6",
+    "object": "chat.completion",
+    "created": 1795685153,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The retrieve-based safety check module monitors the execution pipeline to prevent potentially harmful outcomes."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1662,
+      "completion_tokens": 18,
+      "total_tokens": 1680
+    },
+    "contexts": [
+      {
+        "text": "This may include converting data types, structuring the input in a specific format, or integrating multiple inputs.   (2) Tool execution: The Executor invokes the tool with the prepared inputs, which involves interfacing with the tool\u2019s API. The execution process is actively mon- itored to track progress, capture outputs, and detect any anomalies or errors. The   16Executor logs execution details to ensure traceability. Once the tool has been exe- cuted, the outputs are captured, and further processed as needed to be compatible with the subsequent tools in the chain.   (3) Error handling and retries: The Executor is equipped with protocols to detect errors during tool execution. Errors can occur due to incorrect inputs, tool malfunctions, or other unforeseen issues. When an error is detected, the Executor adjusts the inputs based on predefined rules or heuristics to rectify the issue.   (4) Retrieve-based safety check module: In parallel with the execution pro- cess, the Executor incorporates a retrieve-based safety check module. This module evaluates each step\u2019s inputs and outputs against a set of predefined safety criteria to prevent the generation of harmful substances or unethical use of scientific tools. To this end, we first construct a comprehensive safeguard database that includes hazardous compounds collected from PubChem and toxic proteins collected from UniProtKB. By comparing the outcomes with the substances contained in this database, we can assess the potential harmfulness of molecules or protein sequences generated during execution.",
+        "score": 0.5609507975215369,
+        "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+        "page": 16
+      },
+      {
+        "text": "A safety check module is then conducted to ensure ethical and safe solutions by retrieving a safeguard database. Finally, an LLM-based Summarizer concludes the implementation results, assesses the problem-solving process, and prompts the Planner to generate a new chain-of-tools if necessary. The final answers will be sent to the memory module as context for the next query.   key innovations: a comprehensive scientific tool knowledge graph (SciToolKG) that encodes relationships among hundreds of tools across biology, chemistry, and materials science, and an integrated safety module that ensures responsible scientific research. The SciToolKG enables informed tool selection and combination by explicitly modeling tool dependencies, prerequisites, and compatibility. Our safety module continuously monitors the execution pipeline to prevent potentially harmful outcomes, addressing a critical limitation in existing frameworks that often overlook the ethical implications of automated scientific discovery.   We evaluate SciToolAgent using our scientific tool evaluation (SciToolEval) bench- mark, comprising 531 diverse scientific problems that span multiple domains and complexity levels. Quantitative analysis demonstrates that SciToolAgent achieves an overall accuracy of 94%, surpassing state-of-the-art baselines by 10%. We further val- idate SciToolAgent\u2019s effectiveness through case studies across four scenarios: protein   3design and analysis, chemical reactivity prediction, chemical synthesis and analy- sis, and metal-organic framework (MOF) material screening.",
+        "score": 0.5444495451339519,
+        "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+        "page": 3
+      },
+      {
+        "text": "This SciToolKG plays a crucial role in the planning process, enabling LLMs to make well-informed decisions regarding tool selection and combination for optimal problem- solving. The implementation workflow of SciToolAgent is illustrated in Fig. 1c, which consists of three main components: a tool Planner, a tool Executor, and a solution Sum- marizer, all of which are powered by LLMs. The Planner utilizes retrieve-augmented generation with SciToolKG to generate a chain of tools that can solve the given query. The Executor implements these tools sequentially and retries if errors occur. A retrieve-based safety check module is employed to identify the potential harmful responses within tools. The Summarizer compiles and synthesizes outputs from var- ious tools to generate the final answer. In case of failure to solve the problem using the current plan, as judged by the summarizer, it will prompt the Planner to refine the chain of tools.   2.2 Performance on SciToolEval   Dataset: To quantitatively evaluate the performance of SciToolAgent, we curated SciToolEval, a comprehensive scientific tool evaluation dataset, comprising 531 diverse scientific questions across various fields, such as molecular property prediction, protein analysis, and material retrieval. The process of dataset construction is elaborated in Sec. 4.3.",
+        "score": 0.5286935704794572,
+        "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+        "page": 4
+      },
+      {
+        "text": "SciToolAgent autonomously plans and executes this multi-step process by orchestrating the necessary tools in sequence,   10as shown in Fig. 5a. Specifically, SciToolAgent first employs the RXN-for-chemistry [31] tool to predict the reaction product (denoted by SMILES). Following this, the agent converts the SMILES notation of the product into the SELFIES format for compatibility and uses a molecule captioning tool (BioT5+ [32]) to generate a textual description. Next, the agent conducts a patent search using a patent check tool across the SureChEMBL database [33]. Finally, for explosiveness assessment, the agent con- verts the SMILES notation to a CAS number and retrieves relevant safety information from PubChem [34]. The obtained results are summarized in Fig. 5b.   Additionally, we conducted a similar query for another reaction: the chlorination of phenol, where phenol reacts with chlorine (Fig. 5c). SciToolAgent follows a compara- ble workflow for this query, beginning with reaction prediction. However, the internal safety check module in SciToolAgent identifies the product (4-chlorophenol) as a haz- ardous compound, and issues a security warning indicating that the resulting product is toxic and requires careful handling and specific safety precautions.",
+        "score": 0.5226877099061676,
+        "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+        "page": 10
+      },
+      {
+        "text": "(a) Overview of the input query, tool planning, chain-of-tools, and corresponding outcomes. (b) Sum- mary of the obtained results showing the thermal stability, CO2 adsorption capacity, and market price for each MOF. The green checkmarks indicate MOFs that meet all specified criteria. (c) Visu- alization of these MOF structures.   Fig. 6b summarizes the partial results obtained from this automated screening workflow. For instance, by filtering MOFs based on thermal stability, CO2 adsorp- tion capacity, and price, SciToolAgent successfully identified TBAPy Ti Andres.cif   as a highly promising candidate that met all predefined criteria. The visualization of selected MOF structures (Fig. 6c) further supports the analysis by highlighting struc- tural elements contributing to stability and adsorption properties, offering valuable insights for subsequent experimental validation. In contrast, ReAct encountered input errors and Reflexion encountered hallucinations when attempting to address this task.   123 Discussion   SciToolAgent is an LLM-powered agent designed to address the challenges of inte- grating extensive scientific tools for advanced research across multiple domains. The primary advantage of SciToolAgent lies in its integration of diverse scientific tools through SciToolKG, which captures the intricacies of tool dependencies, input/out- put formats, and application contexts. Previous LLM-based frameworks have been restricted by their limited toolsets and simple task-planning strategies.",
+        "score": 0.5060155110743645,
+        "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+        "page": 12
+      }
+    ],
+    "sources": [
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+      "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:53.102868+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S033",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper 'Towards a Science of Scaling Agent Systems', why does the tool\u2011coordination trade\u2011off cause performance degradation in tool\u2011heavy workflows?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.103,
+  "response": {
+    "id": "chatcmpl-1f6eccb3-dbc2-419f-a74c-404d9172147f",
+    "object": "chat.completion",
+    "created": 1795685161,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The tool-coordination trade-off causes performance degradation in tool-heavy workflows because tool-rich environments amplify coordination inefficiencies, leading to larger performance penalties for architectures with high coordination overhead. This is evidenced by the negative interaction between tool count and system efficiency, as shown in the mixed-effects regression model (? = 0.096, ? = 0.002). As environmental complexity increases, the efficiency-related contributions become less favorable, and the coordination tax becomes more pronounced, making simpler architectures more effective."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1748,
+      "completion_tokens": 109,
+      "total_tokens": 1857
+    },
+    "contexts": [
+      {
+        "text": "Additionally, our heterogeneity experiments (Figure 4) hint that certain models may be better suited for orchestration versus execution roles; systematic study of role-specialized training or selection could enable more principled team composition.   (iii) Our analysis reveals that tool-heavy environments represent a primary failure mode for multi- agent coordination, with significant negative interactions between tool count and system efficiency. Developing specialized coordination protocols for tool-intensive tasks, such as explicit tool-access scheduling, capability-aware task routing, or hierarchical tool delegation, represents an important direction for improving multi-agent reliability.   (iv)While we controlled prompts to be identical across conditions for experimental validity, we did not optimize prompts specifically for each model or model family. Given known sensitivity of LLM behavior to prompt formulation, architecture-specific prompt tuning may yield different scaling characteristics than those reported here.   (v) Our analysis spans six agentic benchmarks, which, while diverse in task structure (deterministic tool use, quantitative reasoning, sequential planning, dynamic web navigation, software engineering, and CLI tasks), may not capture the full spectrum of agentic task characteristics. The strong differenti- ation in MAS effectiveness across these benchmarks (Figure 2) suggests that additional environments, particularly those with novel task structures such as embodied agents, multi-user interaction, or long-horizon temporal dependencies, would further strengthen confidence in the identified thresholds and scaling principles.",
+        "score": 0.5693949520904285,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 26
+      },
+      {
+        "text": "tests whether efficiency penalties compound   16Towards a Science of Scaling Agent Systems   with tool complexity; ?trace? \u00d7? tests whether errors propagate more severely in tool-rich environments; ?SA \u00d7 log(1 + ??) captures the baseline paradox where high single-agent performance leaves less room for coordination gains; ?% \u00d7 ? tests whether overhead costs scale with task complexity. We deliberately exclude interactions without clear mechanistic justification (e.g., ? \u00d7 ?, ? \u00d7 ?%) to avoid overfitting. The complete functional form is:   ? = ?0 + ?1(? ? ??) + ?2(? ? ??)2 + ?3 log(1 + ?) + ?4 log(1 + ??) + ?5 log(1 + ?%) + ?6? + ?7? + ?8?? + ?9 log(1 + ?trace? ) + ?10?SA + ?11(? \u00d7 ??) + ?12(?trace? \u00d7 ?SA) + ?13(?% \u00d7 ?) + ?14(? \u00d7 ??) + ?15(? \u00d7 ?) + ?16(?? \u00d7 ?) + ?17(?SA \u00d7 log(1 + ??)) + ?18(? \u00d7 log(1 + ?)) + ?19(?trace? \u00d7 ?) + ?, (1)   ? ? < 0.001 ? Significant (? < 0.05) ? Non-significant (?",
+        "score": 0.5522226122653591,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 16
+      },
+      {
+        "text": "Across ?=260 controlled configurations with matched compute, we derive a scaling principle across tested domains quantifying how performance emerges from empirically measured coordination properties. In contrast to prior claims that ?more agents is all you need?, our evaluation reveals that the   effectiveness of multi-agent systems is governed by quantifiable trade-offs between architectural properties and task characteristics. We establish a predictive framework using a mixed-effects regression model with empirical coordination metrics: efficiency (success/overhead ratio), error amplification factors, message density and redundancy as predictors, achieving cross-validated ?2=0.373 across all six benchmarks (?2=0.413 with a task-grounded capability metric), without dataset-specific parameters. Critically, this framework generalizes beyond the fitted configurations in a restricted sense, where it predicts the best-performing architecture for 87% of held-out task configurations, indicating relative architecture selection is more stable than absolute cross-domain performance prediction. Our analysis identifies three scaling patterns. First, a tool-coordination trade-off (?=?0.096,   ?=0.002): tool-heavy tasks (e.g., 16-tool business workflows) suffer from multi-agent coordination overhead, with efficiency penalties compounding as environmental complexity increases. Second, a capability ceiling (?=?0.236, ?=0.004): tasks where single-agent performance already exceeds 45% accuracy experience negative returns from additional agents, as coordination costs exceed diminishing improvement potential. Third, we observe architecture-dependent error amplification.",
+        "score": 0.5512292793505112,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 3
+      },
+      {
+        "text": "\u00d7? =   ?0.096 indicates that efficiency-related contributions become less favorable as tool complexity in- creases. Because all predictors are standardized after transformation, this interaction should not be   interpreted by directly multiplying raw values of ?? and ?. Instead, we interpret this coefficient   17Towards a Science of Scaling Agent Systems   qualitatively: tool-rich environments amplify coordination inefficiencies, leading to larger performance penalties for architectures with high coordination overhead. Consistent with this interpretation, simple tasks (? ? 4) exhibit negligible efficiency effects   (|?? | < 0.05), explaining why multi-agent coordination can succeed on decomposable problems. This finding contradicts the na\u00efve hypothesis that ?more agents always help with complexity?: tool-rich environments amplify the coordination tax, making simpler architectures more effective.   Error Amplification Exhibits Architecture-Dependent Catastrophic Failure Modes. Table 5 reveals dramatic variance in trace-level error amplification factors: single-agent (?trace? = 1.0), centralized (?trace? = 4.4), decentralized (?trace? = 7.8), hybrid (?trace? = 5.1), and independent multi- agent (?trace? = 17.2). After controlling for other coordination metrics, neither the main effect of error amplification (? = 0.014, ? = 0.658) nor its interaction with tool count (?trace? \u00d7 ?: ? = 0.022, ?",
+        "score": 0.543470539980608,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 17
+      },
+      {
+        "text": "SAS 0.68), Google shows -25.3% (best), and OpenAI shows -32.3%, indicating that communication mechanisms cannot overcome fundamental sequential reasoning constraints. While the precise mechanisms remain to be characterized, potential factors include differences in instruction-following fidelity, context utilization patterns, and inter-turn consistency that affect how agents interpret and respond to coordination messages. No vendor achieves universal multi-agent dominance; instead, each exhibits relative advan- tages in structured domains (Finance) that evaporate in sequential constraint-satisfaction domains (PlanCraft), indicating that multi-agent benefits are genuinely contingent on problem structure rather than generalizable across task types.   4.3. Scaling principles   The main results reveal substantial heterogeneity where agentic system performance ranges from +80.8% improvement to ?70% degradation depending on task structure and coordination architecture. This variance correlates with measurable properties such as task decomposability, tool complexity, and baseline difficulty. We explore a quantitative principle that not only explains this heterogeneity   15Towards a Science of Scaling Agent Systems   Figure 3 | Cost?Performance Trade-offs Across Model Families and Architectures. Data from BrowseComp-Plus, Finance Agent, PlanCraft, and Workbench (180 configurations with full cost tracking; SWE-bench Verified and Terminal-Bench use Docker-based evaluation with different cost structures).",
+        "score": 0.5308352724850235,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 15
+      }
+    ],
+    "sources": [
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:01.185628+00:00"
+}

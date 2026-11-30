@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S054",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How does MemoryLLM update its memory without backpropagation, and what mechanism does it employ to remove outdated entries?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.663,
+  "response": {
+    "id": "chatcmpl-8747ec03-3f9f-49b0-8a39-0c5ef0e2f110",
+    "object": "chat.completion",
+    "created": 1795685171,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1677,
+      "completion_tokens": 7,
+      "total_tokens": 1684
+    },
+    "contexts": [
+      {
+        "text": "LLM-based Management   LLM-based management uses the model itself to judge memory importance, consistency, and redundancy. Compared with fixed rules, it can make more task-aware decisions about whether to add, update, merge, or delete memory entries. This improves the relevance and compactness of the memory store, but the additional LLM calls also increase latency and monetary cost. Existing methods can be broadly categorized by their decision form: selecting from a discrete set of operations versus generating open-ended updates. A common formulation is operation selection, where the model picks an action from a predefined   set, such as ADD, DELETE, or UPDATE, and applies it to retrieved memories. Both Memory-R1 [190] and Mem0 [15] update an external memory by retrieving similar entries and choosing among ADD, UPDATE, DELETE, NOOP. Memory-R1 learns the choice via reinforcement learning, while Mem0 lets an LLM select the operation after vector-based retrieval. RMM [142] follows the same retrieve-then-update pattern: for each newly extracted topic memory, it retrieves the top-k most similar entries from the memory bank and prompts an LLM to decide whether to merge or add. Separately, ExpeL [230] maintains an insights list through direct list editing, applying operations such as ADD, EDIT, UPVOTE, and DOWNVOTE to correct or gradually suppress erroneous and outdated insights.",
+        "score": 0.5629648649282573,
+        "source": "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+        "page": 15
+      },
+      {
+        "text": "Separately, ExpeL [230] maintains an insights list through direct list editing, applying operations such as ADD, EDIT, UPVOTE, and DOWNVOTE to correct or gradually suppress erroneous and outdated insights. A different formulation casts memory management as open-ended generation, where the model produces   the update itself and implicitly performs the update operation rather than picking from a fixed action set. A-MEM [185] uses generative updates: it retrieves top-k similar notes with a fixed encoder, then an LLM creates links and rewrites related notes via memory evolution.   LLM-based Management \u2022 Pros: Makes semantic, task-aware decisions about what to write, merge, summarize, or forget, often producing cleaner and more useful memory than fixed rules.   \u2022 Cons: Adds LLM calls during memory management, increasing latency, monetary cost, and potential error propagation from imperfect judgments.   \u2022 Suitable situations: Useful when memory quality matters more than update speed, especially for open-ended tasks where importance cannot be captured by simple heuristics.   \u2022 Trade-offs: Improves relevance and compression quality at the cost of higher online computation.   153.2.3. Hybrid Management   Hybrid management aims to obtain the efficiency of rules and the semantic awareness of LLM-based updates.",
+        "score": 0.5315615224243075,
+        "source": "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+        "page": 15
+      },
+      {
+        "text": "To incorporate similar information, people have developed various methods for integrating new and previous records. For instance, in [16], the successful action sequences related to the same sub- goal are stored in a list. Once the size of the list reaches N(=5), all the sequences in it are condensed into a unified plan solution using LLMs. The origi- nal sequences in the memory are replaced with the newly generated one. Augmented LLM [42] aggre- gates duplicate information via count accumulation, avoiding redundant storage. (2) Memory Overflow. In order to write information into the memory when it is full, people design different methods to delete existing information to continue the memorizing process. For example, in ChatDB [40], memories can be explicitly deleted based on user commands. RET-LLM [41] uses a fixed-size buffer for memory, overwriting the oldest entries in a first-in-first-out (FIFO) manner.   \u2022 Memory Reflection. Memory reflection emu- lates humans\u2019 ability to witness and evaluate their own cognitive, emotional, and behavioral processes. When adapted to agents, the objective is to pro- vide agents with the capability to independently   summarize and infer more abstract, complex and high-level information. More specifically, in Gen- erative Agent [20], the agent has the capability to summarize its past experiences stored in memory into broader and more abstract insights.",
+        "score": 0.5305504685130082,
+        "source": "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+        "page": 9
+      },
+      {
+        "text": "Memory management therefore controls the lifecycle of memory through operations such as updating, merging, deleting, consolidating, and archiving. We group management strategies by the cost and adaptivity of their decision process. Rule-based   management uses lightweight signals such as recency, frequency, capacity, or explicit feedback. LLM-based management makes more semantic decisions about what should be stored or revised, but incurs additional model calls. Hybrid management combines the two, using cheap rules for routine maintenance and invoking LLMs only when semantic judgment is likely to improve memory quality.   3.2.1. Rule-based Management   Rule-based management applies predefined policies to update, remove, or merge memories. Its main appeal is efficiency: decisions can be made without extra LLM calls, so memory size and retrieval cost remain bounded even during long interactions. The limitation is that such rules are usually only indirect proxies for usefulness, which means they may discard semantically important but infrequent information. MemoryBank [234] introduces an Ebbinghaus-inspired memory update rule that decays memories over   time while reinforcing important ones. Building on this idea, H-MEM [139] retains forgetting-curve-based decay and further adds feedback-driven regulation to dynamically adjust memory according to user feedback. Experimental results in A-MEM [185] suggest that forgetting-curve-based memory management effectively controls memory size and reduces retrieval time. However, it also leads to a substantial drop in task performance.",
+        "score": 0.521019433429949,
+        "source": "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+        "page": 14
+      },
+      {
+        "text": "Experimental results in A-MEM [185] suggest that forgetting-curve-based memory management effectively controls memory size and reduces retrieval time. However, it also leads to a substantial drop in task performance. Apart from forgetting-curve-based policies, a common rule-based strategy is trigger-driven memory   maintenance, such as evicting or migrating items when a fixed-size buffer reaches capacity (e.g., FIFO   14replacement) [106, 59]. In practice, these simple rules are often intertwined with LLM-based management, where the model summarizes or saves key information before items are removed or moved; more details are discussed in Section 3.2.3.   Rule-based Management \u2022 Pros: Fast, predictable, and inexpensive because updates, pruning, and merging follow predefined rules without extra LLM calls.   \u2022 Cons: Static rules are often task-agnostic, so they may remove rare but critical memories or retain frequent but low-value ones.   \u2022 Suitable situations: Works well when memory importance can be approximated by simple signals such as recency, frequency, capacity, or explicit user feedback.   \u2022 Trade-offs: Minimizes management overhead but gives up semantic adaptivity.   3.2.2. LLM-based Management   LLM-based management uses the model itself to judge memory importance, consistency, and redundancy. Compared with fixed rules, it can make more task-aware decisions about whether to add, update, merge, or delete memory entries.",
+        "score": 0.4985839115399842,
+        "source": "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+        "page": 14
+      }
+    ],
+    "sources": [
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+      "011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:11.127655+00:00"
+}

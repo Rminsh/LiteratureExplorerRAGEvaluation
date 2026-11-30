@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S055r",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the ReAct approach, which external source is queried to mitigate hallucination when answering HotpotQA questions?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.912,
+  "response": {
+    "id": "chatcmpl-940ca1d7-8bb2-41d2-82be-1152f7f8aef0",
+    "object": "chat.completion",
+    "created": 1795685171,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "In the ReAct approach, a Wikipedia API is queried to mitigate hallucination when answering HotpotQA questions."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1686,
+      "completion_tokens": 22,
+      "total_tokens": 1708
+    },
+    "contexts": [
+      {
+        "text": "On the other hand, 3 shows a ReAct-only agent converging at a hallucination rate of 22% with no signs of long-term recovery.   4.2 Reasoning: HotpotQA   HotPotQA [28] is a Wikipedia-based dataset with 113k question-and-answer pairs that challenge agents to parse content and reason over several supporting documents. To test improvement in reasoning only ability, we implement Reflexion + Chain-of-Thought (CoT) [26] for step-by-step Q\u2192 A and Q, Cgt \u2192 A implementations, where Q is the question, Cgt is the ground truth context from the dataset, and A is the final answer. Since CoT is not a multi-step decision-making technique, we give Cgt to the agent so that we can isolate the reasoning behavior over large sections of the provided text. To test holistic question and answering ability, which requires reasoning and action choice, we implement a Reflexion + ReAct [30] agent that can retrieve relevant context using a Wikipedia API and infer answers using step-by-step explicit thinking. For CoT implementations, we use 6-shot prompting; for ReAct, we use 2-shot prompting, and for self-reflection, we use 2-shot prompting. All examples can be found in the appendix.   Robustly evaluating natural language answers is a long-standing problem in NLP.",
+        "score": 0.5522405529799803,
+        "source": "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+        "page": 6
+      },
+      {
+        "text": "Fever claims for SUPPORTS/REFUTES might only differ by a slight amount (see Appendix D.1), so acting to retrieve accurate and up-to-date knowledge is vital. To better understand the behavioral difference between ReAct and CoT on HotpotQA, we randomly sampled 50 trajectories with correct and incorrect answers (judged by EM) from ReAct and CoT respectively (thus 200 examples in total), and manually labeled their success and failure modes in Table 2. Some key observations are as follows:   A) Hallucination is a serious problem for CoT, resulting in much higher false positive rate than ReAct (14% vs. 6%) in success mode, and make up its major failure mode (56%). In contrast, the problem solving trajectory of ReActis more grounded, fact-driven, and trustworthy, thanks to the access of an external knowledge base.   B) While interleaving reasoning, action and observation steps improves ReAct\u2019s grounded- ness and trustworthiness, such a structural constraint also reduces its flexibility in formulating reasoning steps, leading to more reasoning error rate than CoT. we note that there is one frequent error pattern specific to ReAct, in which the model repetitively generates the previous thoughts and actions, and we categorize it as part of \u201creasoning error\u201d as the model fails to reason about what the proper next action to take and jump out of the loop4.",
+        "score": 0.5165666681558654,
+        "source": "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 6
+      },
+      {
+        "text": "Various methods have been developed to mitigate hallucinations151. Using RAG methods, LLMs can reference accurate source contexts and up-to-date information, which can reduce hallucinations152.   Knowledge graphs can also provide some relief to reduce hallucinations64. A self-RAGmethod can also reduce hallucinations, where the LLMs generate and verify the reference contexts, and outputs are also verified by the LLMs themselves148,153 proposes an even simpler solution: create answers for the same query multiple times and vote for the final answer. This method can significantly improve the accuracy of outputs. Repetition from prompt variation and reiteration can also detect hallucinations\u2013by finding contradictions154. By repeatedly generating the same context, LLMsmay sometimes generate contradictory content, which can be fixed by the LLMs themselves iteratively.   Anothermethod tomitigate hallucinations is through self-verification. This often involves decomposing the generated content into multiple fact checkpoints. For example, the Chain-of-Verification method uses separate LLM agents to verify them individually and update the original answer155. Such a verification process can also adopt RAG methods for greater reliability156.   An important origin of hallucinations is the auto-regressive generation process of mainstream LLMs, where errors may accumulate during generation146.",
+        "score": 0.5054044625100123,
+        "source": "105 - Exploring the role of large language models in the scienti\ufb01c method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "Such a verification process can also adopt RAG methods for greater reliability156.   An important origin of hallucinations is the auto-regressive generation process of mainstream LLMs, where errors may accumulate during generation146. Hence, as discussed above, a general way to mitigate hallu- cinations is to decompose the end-to-end generation process using chain- of-thoughts, the RAG method, multiple agents, feedback, and iteration loops.   https://doi.org/10.1038/s44387-025-00019-5 Perspective   npj Artificial Intelligence | (2025) 1:14 7         www.nature.com/npjAIWhile significant research efforts target the challenge of how to control or limit hallucinations,wemay ask towhat extent hallucinations are a bugor a feature. For example, could hallucination provide a gateway to creativity in that it could represent a steady stream of novel conjectures? An LLM could thenbe used tofilter such a string of hallucinatedhypotheses and rank them to recommend which ones to test. This remains unexplored territory, as far as we can tell.   Another approach to treating hallucinations is to move beyond a binary perspective of trust versus distrust. Instead, similar to statistical confidence, we may quantify the extent to which research conducted by LLM agents can be trusted. Current studies primarily focus on confidence measurements at the foundation model level157\u2013159 and the output level160.",
+        "score": 0.4980488563102574,
+        "source": "105 - Exploring the role of large language models in the scienti\ufb01c method from hypothesis to discovery.pdf",
+        "page": 7
+      },
+      {
+        "text": "We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines in addition to improved human interpretability and trustworthiness. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes prevalent issues of hallucination and error propagation in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generating human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. Furthermore, on two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples.   1 INTRODUCTION   A unique feature of human intelligence is the ability to seamlessly combine task-oriented actions with verbal reasoning (or inner speech, Alderson-Day & Fernyhough, 2015), which has been theorized to play an important role in human cognition for enabling self-regulation or strategization (Vygotsky, 1987; Luria, 1965; Fernyhough, 2010) and maintaining a working memory (Baddeley, 1992). Con- sider the example of cooking up a dish in the kitchen.",
+        "score": 0.49491030961275306,
+        "source": "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+      "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+      "105 - Exploring the role of large language models in the scienti\ufb01c method from hypothesis to discovery.pdf",
+      "105 - Exploring the role of large language models in the scienti\ufb01c method from hypothesis to discovery.pdf",
+      "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:11.954814+00:00"
+}

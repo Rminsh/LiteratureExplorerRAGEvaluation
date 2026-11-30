@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S030r",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "How do the Contextual Architecture Orchestration (CAO) and Multi\u2011Trial Assessment Synthesis (MTAS) components enable RAAS to achieve both higher accuracy and lower query cost?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 2.039,
+  "response": {
+    "id": "chatcmpl-4b377d62-83be-405b-87f5-c8095dc3e738",
+    "object": "chat.completion",
+    "created": 1795685160,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Contextual Architecture Orchestration (CAO) and Multi-Trial Assessment Synthesis (MTAS) components enable RAAS to achieve both higher accuracy and lower query cost through the following mechanisms:\n\n1. **Contextual Architecture Orchestration (CAO)**:\n   - **Context-aware Fairness**: CAO evaluates cohorts of candidate architectures on the same query, allowing for a fair comparison by deriving context-aware merit signals through peer-group comparison. This helps disentangle quality from task difficulty, ensuring that the evaluation is not biased by the inherent difficulty of the query.\n   - **Robust Capability Estimates**: By comparing the performance of different architectures within a cohort, CAO provides more reliable and stable evaluation signals, reducing the impact of transient artifacts and execution variance.\n\n2. **Multi-Trial Assessment Synthesis (MTAS)**:\n   - **Statistical Robustness**: MTAS aggregates performance across multiple independent trials, which filters out execution randomness and reveals the stable potential of each architecture. This aggregation process produces statistically robust capability estimates, making the evaluation more reliable.\n   - **Reduced Execution Volatility**: By considering multiple trials, MTAS reduces the impact of execution volatility, leading to more consistent and accurate performance measurements.\n\nTogether, CAO and MTAS provide more reliable signals for architecture discovery, leading to higher accuracy. Additionally, the systematic evaluation approach allows for better cost management, as evidenced by the 6% reduction in cost per query while achieving an 8.8% improvement in accuracy over the MaAS baseline."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1594,
+      "completion_tokens": 305,
+      "total_tokens": 1899
+    },
+    "contexts": [
+      {
+        "text": "We systematically analyze the contribution of CAO and MTAS modules by comparing: (1) MaAS baseline, (2) MaAS with entropy regularization only, (3) RAAS with CAO only (no MTAS multi-trial synthesis), and (4) full RAAS (CAO + MTAS). The results demonstrate that both contextual orchestration and multi-trial synthesis contribute synergistically to performance gains, with their combination achieving the best results across all benchmarks.   Figure 6. Cost-performance trade-off analysis across different methods. 4.5. Effectiveness (Q4)   Figure 5 quantifies module contributions. Removing CAO drops performance near MaAS, confirming the need for contextual baselines. Disabling MTAS reintroduces execu- tion volatility and reduces final accuracy. Moderate cohort sizes (N \u2208 [4, 8]) balance signal quality and cost; K=3 is often sufficient, with diminishing returns beyond K>5. Full RAAS (CAO+MTAS) yields the best results across benchmarks.   4.6. Cost Analysis (Q5)   Beyond accuracy, we compare performance-cost trade-offs on MATH, as visualized in Figure 6.   RAAS achieves 60.87% accuracy with $0.31 per query, improving accuracy by 8.8 points over MaAS while reduc- ing cost by 6%.",
+        "score": 0.6856463238875601,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 8
+      },
+      {
+        "text": "Statistical Stabilization (MTAS): Rather than judging from single execution, we quantify Gi\u2019s consistent capabil- ity across multiple trials. This aggregation filters execution randomness, revealing stable potential.   Figure 2 shows our workflow: the system samples ar- chitectures, executes each through multiple trials (MTAS), aggregates outcomes, constructs peer baselines (CAO), de- rives contextual merit signals, and performs merit-weighted adaptation.   3.3. Contextual Architecture Orchestration (CAO) The CAOmodule establishes context-aware fairness through peer-group comparison, operating in two coordinated phases. Cohort Sampling Phase: For each query q, the system samples a cohort of N distinct agentic workflows Cq = {G1,G2, . . . ,GN} from the supernet distribution. This cohort forms a peer group that will be assessed under iden- tical task conditions. Contextual Baseline Construction Phase: All workflows process the same query, with their outcomes synthesized by the MTAS module (detailed in the next subsection) to obtain robust capability estimates R\u0302(Gi, q).",
+        "score": 0.563688410685919,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 5
+      },
+      {
+        "text": "In the following sections, we will systematically elabo- rate on how RAAS adheres to these foundational principles, achieving a robust and efficient search through the princi- pled application of Contextual Architecture Orchestration and Multi-Trial Assessment Synthesis.   3. Method   In this section we introduce RAAS, a framework for dis- covering effective agentic workflows within the supernet paradigm. Unlike traditional methods that evaluate each candidate architecture through single-execution absolute scoring, RAAS establishes stable, fair assessment through two synergistic mechanisms: (1) Contextual Architecture Orchestration (CAO) evaluates cohorts of designs on the same query to derive context-aware relative merit, and (2) Multi-Trial Assessment Synthesis (MTAS) aggregates mul- tiple independent executions to produce statistically robust capability estimates.   34472Figure 2. RAAS framework overview. CAO performs cohort-based peer comparison for contextual fairness, while MTAS aggregates multi-trial executions for statistical robustness, together producing stable evaluation signals for architecture discovery.   3.1. Agentic Supernet Foundation Following the established supernet framework [39], we for- malize the search space as an Agentic Supernet A = {\u03c0,O}, which encompasses all feasible multi-agent archi- tectures through a probabilistic composition of operators.",
+        "score": 0.5588711753735289,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 3
+      },
+      {
+        "text": "Contextual Architecture Orchestration (CAO) dis- entangles quality from task difficulty by evaluating cohorts of candidate architectures on identical queries, deriving context-aware merit signals through peer-group compari- son. Multi-Trial Assessment Synthesis (MTAS) reduces execution variance by aggregating performance across mul- tiple independent trials, producing statistically robust capa- bility estimates. Together, these mechanisms provide more reliable signals for architecture discovery. Experiments on six benchmarks spanning mathematical reasoning, code generation, and one multi-step tool-use benchmark show that RAAS consistently improves over strong baselines, im- proving HumanEval pass@1 from 92.23% to 96.31% and MATH accuracy from 52.08% to 60.87%, while maintain- ing practical efficiency. These results suggest that robust evaluation is a useful ingredient for agentic architecture search in the studied settings.   1. Introduction The advent of Large Language Models (LLMs) [25, 26]has unlocked new frontiers in complex problem-solving through agentic systems, where collaborative agents tackle tasks beyond the scope of any single model [2, 20, 28].   Figure 1. An illustration of the core problem and our proposed solution. (A) Problem: Evaluation Instabilities. Easy queries inflate weak architectures while hard queries depress strong ones (task-difficulty entanglement), and single-execution assessments capture transient artifacts rather than true capability (execution variance).",
+        "score": 0.5459195326205417,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 1
+      },
+      {
+        "text": "(A) Problem: Evaluation Instabilities. Easy queries inflate weak architectures while hard queries depress strong ones (task-difficulty entanglement), and single-execution assessments capture transient artifacts rather than true capability (execution variance). (B) RAAS: Stable Evaluation through Synergistic Design. RAAS evaluates cohorts of architectures on the same query through multiple independent trials. CAO derives contex- tual merit signals via peer comparison, while MTAS synthesizes multi-trial outcomes for statistical robustness, together enabling more reliable architecture discovery.   These systems have demonstrated remarkable capabilities across diverse domains [11], from mathematical reason- ing [8] and code generation [18, 32] to multi-step plan- ning [42] and tool use[7]. Frameworks like AutoGen [36] MetaGPT [12] and CAMEL [15] provide the foundational scaffolding for building such systems, enabling structured   This CVPR paper is the Open Access version, provided by the Computer Vision Foundation. Except for this watermark, it is identical to the accepted version;   the final published version of the proceedings is available on IEEE Xplore.   34470         https://github.com/ridlog/raascommunication and coordination among agents[22].",
+        "score": 0.5299883225272116,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:00.397888+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S002",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the systematic review \"When combinations of humans and AI are useful\", what is the maximum number of distinct images a study evaluated to estimate overall accuracy?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 2.716,
+  "response": {
+    "id": "chatcmpl-3a5c5254-b8bc-4e7a-a731-0860b499956a",
+    "object": "chat.completion",
+    "created": 1795685144,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sorry, I don't have information about the maximum number of distinct images a study evaluated to estimate overall accuracy in the systematic review \"When combinations of humans and AI are useful\"."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1601,
+      "completion_tokens": 37,
+      "total_tokens": 1638
+    },
+    "contexts": [
+      {
+        "text": "Nature Human Behaviour | Volume 8 | December 2024 | 2293\u20132303 2293   nature human behaviour   https://doi.org/10.1038/s41562-024-02024-1Article   When combinations of humans and AI are useful: A systematic review and meta-analysis   Michelle Vaccaro\u2009 \u200a\u20091,2, Abdullah Almaatouq\u2009 \u200a\u20091 & Thomas Malone\u2009 \u200a\u20091\u2009   Inspired by the increasing use of artificial intelligence (AI) to augment humans, researchers have studied human\u2013AI systems involving different tasks, systems and populations. Despite such a large body of work, we lack a broad conceptual understanding of when combinations of humans and AI are better than either alone. Here we addressed this question by conducting a preregistered systematic review and meta-analysis of 106 experimental studies reporting 370 effect sizes. We searched an interdisciplinary set of databases (the Association for Computing Machinery Digital Library, the Web of Science and the Association for Information Systems eLibrary) for studies published between 1 January 2020 and 30 June 2023. Each study was required to include an original human-participants experiment that evaluated the performance of humans alone, AI alone and human\u2013AI combinations.",
+        "score": 0.5283360280947577,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 1
+      },
+      {
+        "text": "Each study was required to include an original human-participants experiment that evaluated the performance of humans alone, AI alone and human\u2013AI combinations. First, we found that, on average, human\u2013AI combinations performed significantly worse than the best of humans or AI alone (Hedges\u2019 g\u2009=\u2009\u22120.23; 95% confidence interval, \u22120.39 to \u22120.07). Second, we found performance losses in tasks that involved making decisions and significantly greater gains in tasks that involved creating content. Finally, when humans outperformed AI alone, we found performance gains in the combination, but when AI outperformed humans alone, we found losses. Limitations of the evidence assessed here include possible publication bias and variations in the study designs analysed. Overall, these findings highlight the heterogeneity of the effects of human\u2013AI collaboration and point to promising avenues for improving human\u2013AI systems.   People increasingly work with artificial intelligence (AI) tools in fields including medicine, finance and law, as well as in daily activi- ties such as travelling, shopping and communicating. These human\u2013 AI systems have tremendous potential given the complementary nature of humans and AI\u2014the general intelligence of humans allows us to reason about diverse problems, and the computational power of AI systems allows them to accomplish specific tasks that people find difficult.",
+        "score": 0.4921690190558514,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 1
+      },
+      {
+        "text": "It would thus facilitate the replica- tion, extension and synthesis of research in the field. For example, by applying advanced machine learning techniques on such a dataset, we could develop predictive models to guide the design of human\u2013AI systems optimized for specific constraints and contexts. Additionally, it would provide a means to track progress in finding greater areas of human\u2013AI synergy.   In conclusion, our results demonstrate that human\u2013AI systems often perform worse than humans alone or AI alone. But our analysis also suggests promising directions for the future development of more effective human\u2013AI systems. We hope that this work will help guide progress in developing such systems and using them to solve some of our most important problems in business, science and society.   Methods We conducted this meta-analysis in accord with the guidelines from Kitchenham55 on systematic reviews, and we followed the standards set forth by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses56.   Literature review Eligibility criteria. Per our preregistration (https://osf.io/wrq7c/?view_ only=b9e1e86079c048b4bfb03bee6966e560), we applied the fol- lowing criteria to select studies that fit our research questions. First, the paper needed to present an original experiment that evaluated some instance in which a human and an AI system worked together to perform a task.",
+        "score": 0.4858398208152448,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 6
+      },
+      {
+        "text": "These human\u2013 AI systems have tremendous potential given the complementary nature of humans and AI\u2014the general intelligence of humans allows us to reason about diverse problems, and the computational power of AI systems allows them to accomplish specific tasks that people find difficult.   A large body of work suggests that integrating human creativity, intuition and contextual understanding with AI\u2019s speed, scalability and analytical power can lead to innovative solutions and improved decision-making in areas such as health care1, customer service2 and scientific research3. However, a growing number of studies reveal that human\u2013AI systems do not necessarily achieve better results than the best of humans or AI alone. Challenges such as communication barriers, trust issues, ethical concerns and the need for effective   Received: 6 April 2023   Accepted: 23 September 2024   Published online: 28 October 2024   Check for updates   1MIT Center for Collective Intelligence, Sloan School of Management, Massachusetts Institute of Technology, Cambridge, MA, USA. 2Institute for Data, Systems, and Society, Schwarzman College of Computing, Massachusetts Institute of Technology, Cambridge, MA, USA. \u2009",
+        "score": 0.4739311826997148,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 1
+      },
+      {
+        "text": "On average, we found evidence of   a bHuman\u2013AI synergy   The human\u2013AI group underperforms the better of the human or AI alone (n = 213, 58%)   The human\u2013AI group outperforms the better   of the human or AI alone (n = 157, 42%)   Average: g = \u20130.23 (\u20130.39 to \u20130.07) Average: g = 0.64 (0.53 to 0.74)   630\u20133\u20136630   E\ufffdect sizes (Hedges\u2019 g) with 95% confidence intervals E\ufffdect sizes (Hedges\u2019 g) with 95% confidence intervals \u20133\u20136   The human\u2013AI group outperforms the   human alone (n = 314, 85%)   The human\u2013AI group underperforms the human alone (n = 56, 15%)   Human\u2013AI system versus max(human, AI) Human augmentation   Human\u2013AI system versus human alone   Fig. 1 | Forest plots of all effect sizes (k\u2009=\u2009370) included in the meta-analysis. a,b, The positions of the points on the x axes represent the values of the effect sizes, and the bars indicate the 95% CIs for the effect sizes.",
+        "score": 0.47328318783337375,
+        "source": "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+      "020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:44.237040+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S004",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper *A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics*, which agent type is defined as a physical human that assumes the responsibilities of a software agent?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.299,
+  "response": {
+    "id": "chatcmpl-7673ace9-a24d-4253-a9b7-9457479929aa",
+    "object": "chat.completion",
+    "created": 1795685145,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The paper does not explicitly define a specific agent type as a physical human assuming the responsibilities of a software agent. However, it does discuss human agents and software agents, with human agents demonstrating stronger awareness, persistence, adaptability, and autonomy compared to software agents. The paper focuses on the design space for intelligent agents in mixed-initiative visual analytics systems, where human and artificial intelligence (AI) agents collaborate as equal partners during analysis."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1631,
+      "completion_tokens": 87,
+      "total_tokens": 1718
+    },
+    "contexts": [
+      {
+        "text": "Then we construct the design space based on initial discussions among all authors and three iterations of paper coding, additional discussions among the authors, and design space refinements.A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics 5   3.1 Scope and Definitions   In the absence of an established unified definition for an intelligent agent, and acknowledging the challenge of precisely   defining the terms \u2019agent\u2019 and \u2019intelligence\u2019 [118], we first provide several perspectives of other works on this concept.   In the domain of Reinforcement Learning, Abel et al. [1] state that the term \"agent\" frequently refers to a collection   of mathematical functions that delineate the behavior of the agent. Moreover, they note that agents are capable of   modifying their internal parameters, enabling them to learn and adapt in response to past observations and actions.   Research in the broader field of AI by Russell and Norvig [86] defines an agent as an entity \u201cthat receive percepts from the   environment and perform actions.\u201d In their understanding, the internal unit of the agent is mapping percepts to specific   actions, enabling the agent to act upon different scenarios. Rousseau and Moulin [85] extend this concept by defining   software agents as computer systems that utilize their own knowledge bases, possess distinct goals and capabilities,   execute actions, and engage with other agents as well as with humans.",
+        "score": 0.716923709159201,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 4
+      },
+      {
+        "text": ")   (a)   Fig. 12. Correlations between the Model Types and other design space categories: (a) Autonomy, (b) Adaptation, (c) Persistence, (d) Data Awareness, (e) Agent Awareness, (f) Goal Awareness, (g) Communication Type Outgoing, (h) Status Sharing. (i) Shows the correlation of Agent Interplay and Internal Sharing.A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics 23   Findings in Infrastructure Dimension. While almost all modules are always initialized at the start of each system   session (in case of no communication, this module is not initialized), there is only one system that adapts a subpart of   modules dynamically [133]. We did not observe any systems that make use of fully dynamical modules.   Summary. Comparing human agents and software agents in general, human agents demonstrate stronger awareness,   persistence, adaptability, and autonomy than software agents, which at the moment makes human agents the dominant   force in mixed-initiative VA systems, holding more power and responsibility. Software agents\u2019 contributions are more   structured and less flexible, but they hold substantial potential for growth \u2013 particularly through reinforcement learning,   semi-supervised learning, and generative AI methods.",
+        "score": 0.6905652028686673,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 22
+      },
+      {
+        "text": "Focusing on the agent, the design space characterizes how agents interact with the environment and other agents, given the five dimensions of the agent (Dim 1\u20135) \u2013 Configuration and Logic, World Model, Observations, Communication, and Actions \u2013 and the description of the Infrastructure (Dim 6).   Mixed-initiative visual analytics (VA) systems, where human and artificial intelligence (AI) agents collaborate as equal partners during   analysis, represented a paradigm shift in human-computer interaction. With recent advances in AI, these systems have seen an increase   in sophisticated software agents that have improved task planning, reasoning, and completion capabilities. However, while existing   work characterizes agent interplay and communication strategies, there is a limited understanding of the overarching design principles   for intelligent agents. Through a systematic review of 90 systems (and 207 unique agents), we propose a design space of intelligent   agents comprising six dimensions that collectively characterize an agent\u2019s perception, environmental understanding, action capability,   and communication strategies. We contribute a novel framework for researchers and designers to explore various design choices for   new systems and to situate a system in the current landscape. We conclude with future research opportunities for intelligent agents in   mixed-initiative VA systems.   CCS Concepts: \u2022 Human-centered computing\u2192 Interactive systems and tools.",
+        "score": 0.6844074973495715,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 1
+      },
+      {
+        "text": "However, some codes exclusively apply   to either human or software agents, and some attributes are automatically assigned to human agents (e.g., Model Type).A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics 9   Configuration and Logic Agent\u2019s Thinking and Decision Making   (44.4%) Human   (46.9%) Analyzer   (28.0%) Interactor   (16.9%) Visualizer   (15.9%) Judge   (20.3%) Recommender   (17.4%) Generator   (5.8%) Explorer   (11.1%) Summarizer   (12.1%) Instructor   (2.4%) Ranker   (10.6%) Labeler   (2.4%) Wizard   (53.1%) Software   (1.4%) Reinforcement Learning   (44.4%) Internal Adaptation   (61.4%) External Observations   (30.9%) External Communication   (32.9%) None   (7.7%) Semi-Supervised   (15.5%) Supervised   (11.6%) Generative AI   (46.4%) Human Brain   (12.1%) Rule-Based   (6.8%) Unsupervised   (57.7%) Internal Deliberate   (1.9%) Internal Spontaneous   (48.8%) External   Type Model Type Autonomy AdaptationRole   Fig. 3.",
+        "score": 0.6602079638149148,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 8
+      },
+      {
+        "text": "We further emphasize that systems could benefit from incorporating mechanisms   for sharing agent availability information, for example, by allowing a human agent to convey their availability to a   software agent, in order to reduce their cognitive load.   In summary, our work contributes a unified design space that describes and reconciles the design diversity of   intelligent agents in mixed-initiative VA systems. Beyond our survey contribution, we distill current best practicesA Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics 3   and research gaps, thus encouraging a broader discussion of future opportunities. An interactive overview of our   design space, along with the categorization results of the reviewed systems and individual agents, is available at:   https://dsagentmi.github.io/?p=AgentDSCHI26.   2 Background and Related Work   In this section, we review foundational works on intelligent agents in mixed-initiative VA systems. Additionally, we   provide background information on the frameworks that underpin our design space.   2.1 Mixed-Initiative in VA Systems   The concept of human and software agents jointly contributing to tasks, i.e., mixed-initiative interactions, is deeply   rooted in HCI. Horvitz\u2019s work [48] laid out initial principles for designing mixed-initiative interfaces, emphasizing   bidirectional collaboration between the user (human) and the (software) agent.",
+        "score": 0.647287215892913,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:45.541496+00:00"
+}

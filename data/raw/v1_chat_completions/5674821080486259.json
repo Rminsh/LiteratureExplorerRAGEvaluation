@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S029",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Self-Compacting Language Model Agents (SELFCOMPACT) paper, how many tokens does Qwen3-Coder-Next average per problem on the SWE-rebench dataset?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.232,
+  "response": {
+    "id": "chatcmpl-8cf3116f-c92f-42e3-b1c0-6c87f6b255dc",
+    "object": "chat.completion",
+    "created": 1795685158,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1671,
+      "completion_tokens": 7,
+      "total_tokens": 1678
+    },
+    "contexts": [
+      {
+        "text": "The Qwen runs are served locally with vLLM, so cost collapses to a wall-clock trade-off rather than a dollar one. We report the per-question budget tag [Xk] in Table 1: the average sum of generated tokens (rounds \u00d7 num_tokens) plus refinement tokens across the n = 16 samples. FIXED-INTERVAL SUMMARY\u2019s budget is matched to SELFCOMPACT within \u00b13k tokens so all four rows in each model block compete at identical compute.   21D Trajectory token consumption   Token lifecycle. A trajectory under SELFCOMPACT looks like Q\u2192 A1 \u2192 A2 \u2192 \u00b7 \u00b7 \u00b7 \u2192 Ak \u2192 S \u2192 A\u2032   1 \u2192 A\u2032 2 \u2192 \u00b7 \u00b7 \u00b7 , where Q is the original question (plus system prompt), each At is one   assistant turn (model output for tool call or final answer), and S is a summary the model emits when the rubric fires COMPRESS. Each token a model produces is billed three different ways over its lifetime:   \u2022 Output \u2014 when the model first emits the tokens (one charge). \u2022 Prefill (uncached input) \u2014 on the immediately next LLM call, when the tokens are appended to the   prefix and seen by the provider for the first time (one charge). \u2022 Cached input \u2014 on every subsequent LLM call until the prefix is reset (one charge per reuse).",
+        "score": 0.5168131059430123,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 21
+      },
+      {
+        "text": "Together, they elicit effective adaptive compaction without any fine-tuning or external supervision. We present empirical results on six benchmarks (competitive math and agentic search) and seven models. Our results show that SELFCOMPACT matches or exceeds fixed-interval summa- rization at a fraction of the token cost, improving over a no-summarization baseline by up to 18.1 points on math and 5\u20139 points on agentic search at 30\u201370% lower per-question cost. Our results expose a meta-cognitive gap: although unprompted models cannot reliably tell when their own context is rotting, a lightweight rubric closes this gap, reframing when to compact as a capability that scaffolds can supply without training1.   1 Introduction   We are chasing after harder problems over longer horizons [METR, 2026], and consequently, the trajectories LMs generate to solve them keep growing. Reasoning models are now able to spend tens of thousands of tokens deliberating on a single competition math question: Qwen3.5 produces 81k tokens [Qwen Team, 2026], Kimi-K2.5 produces 96k [Kimi Team et al., 2026].",
+        "score": 0.5118868687529446,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "We evaluate 4 models of different sizes in the Qwen family \u2014 2 instruct models Qwen3-4B-Instruct-2507 and Qwen3-30B-A3B-Instruct-2507, and 2 Qwen3.5 [Qwen Team, 2026]: Qwen3.5-4B and Qwen3.5-9B, on 3 benchmarks: IMO-Answerbench [Luong et al., 2025], HMMT Nov 2025 and HMMT Feb 2026 [Balunovic\u0301 et al., 2025]. We generate 16 responses for each question in parallel and report the mean across samples. We use vLLM [Kwon et al., 2023] for inference and the math_verify package for parsing and evaluation.   We compare SELFCOMPACT against fixed interval summary, where summarization is always trig- gered for every 16k tokens, we keep making the model compact until it uses a similar amount of tokens compared to SELFCOMPACT for a fair comparison. We use the same scaffold as Reasoning- Cache [Wu et al., 2026a], prompting the model to continue generating based on an existing trajectory or a summary of it. Detailed summarization and continuation prompts can be found in Appendix A.   Results. Table 1 shows the results across three competition math benchmarks and four model configurations.",
+        "score": 0.5118703453409933,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "Self-Compacting Language Model Agents   Tianjian Li\u2660 Jingyu Zhang\u2660 William Jurayj\u2660 Xi Wang\u2660 Chuanyang Jin\u2660   Mehrdad Farajtabar\u2661 Eric Nalisnick\u2660 Daniel Khashabi\u2660   \u2660Johns Hopkins University \u2661Apple {tli104, danielk}@jhu.edu   Abstract   Long agent traces composed of chains of thought and tool calls accumulate stale content that anchor subsequent generations, and eventually outgrow the context window. Existing scaffolds mitigate it with fixed-interval compaction triggered at a token threshold. Such triggers pay no heed to trajectory structure, risking discard of partial results mid-derivation or mid-search. We propose SELFCOMPACT, a scaffold that allows the model itself to decide when and how to compact. Specifi- cally, it pairs two inference-time elements: (i) a compaction tool the model invokes to summarize the accumulated context, and (ii) a lightweight rubric specifying when to fire (a sub-task has resolved, or the trajectory is converging) and when to suppress (mid-derivation, or when stuck). Both are needed. The tool alone is unevenly used across open-weight models, often invoked at unhelpful moments or not at all; the rubric alone cannot act. Together, they elicit effective adaptive compaction without any fine-tuning or external supervision.",
+        "score": 0.50405111938497,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "Compaction 23.8M 1.19M 22.6M 6.8k $0.35 Fixed-interval 13.8M 1.10M 12.7M 7.0k $0.24 SELFCOMPACT 15.8M 1.26M 14.5M 7.2k $0.27   BrowseComp No Compaction 26.8M 1.34M 25.5M 6.8k $0.39 Fixed-interval 13.8M 1.10M 12.7M 7.0k $0.24 SELFCOMPACT 10.8M 0.86M 9.94M 7.2k $0.19   DeepSearchQA No Compaction 24.8M 1.24M 23.6M 6.8k $0.36 Fixed-interval 13.8M 1.10M 12.7M 7.0k $0.24 SELFCOMPACT 12.8M 1.02M 11.8M 7.2k $0.22   Table 10: Per-question token consumption for the math benchmarks (IMO-Answerbench / HMMT Nov 25 / HMMT Feb 26 averaged).",
+        "score": 0.4999791094448733,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 23
+      }
+    ],
+    "sources": [
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:58.350814+00:00"
+}

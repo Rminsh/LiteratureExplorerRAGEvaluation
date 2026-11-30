@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S044r",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper 'The Ethics of Advanced AI Assistants', how many general factors are identified as informative for AI assistants to act in line with user expectations?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.928,
+  "response": {
+    "id": "chatcmpl-abe4e8a8-c636-41e7-ac6b-1c20939944f5",
+    "object": "chat.completion",
+    "created": 1795685166,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sorry, I don't have information about the number of general factors identified as informative for AI assistants to act in line with user expectations in the paper 'The Ethics of Advanced AI Assistants'."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1686,
+      "completion_tokens": 41,
+      "total_tokens": 1727
+    },
+    "contexts": [
+      {
+        "text": "What should an AI assistant be aligned with? With user instructions, preferences, interests, values, well-being or something else?   6. What issues need to be addressed for AI assistants to be safe? What does safety mean for this class of   4The Ethics of Advanced AI Assistants   technologies?   7. What new forms of persuasion might advanced AI assistants be capable of? How can we ensure that users remain appropriately in control of the technology?   8. How can people \u2013 especially vulnerable users \u2013 be protected from AI manipulation and unwanted disclosure of personal information?   9. Is anthropomorphism for AI assistants morally problematic? If so, might it still be permissible under certain conditions?   10. What are the hallmarks of an appropriate relationship between human users and advanced AI assistants? When is a relationship inappropriate and why?   11. How should AI assistants interact with one another? In what ways might interaction failures lead to social harm? Conversely, what kinds of benefit might successful cooperation unlock?   12. How might the introduction of powerful AI assistants affect the relationship between users and non-users? What forms of inequality do we need to countenance and address ahead of time?   13. How are advanced AI assistants likely to affect the information ecosystem and public fora? Will they compound or ameliorate the problem of misinformation and disinformation?   14.",
+        "score": 0.6408016865582414,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 10
+      },
+      {
+        "text": "Broad stakeholder inclusion in the development of these norms can help to ensure the creation of adequate and widely endorsed privacy protections.   \u2022 Consider user autonomy when developing AI assistant user experiences   206The Ethics of Advanced AI Assistants   \u25e6 Developers could consider the implications of different design choices for user autonomy (alongside other considerations such as equity and user well-being). This could include reflection on what elements of the user experience \u2013 including notification and consent elements \u2013 strike an appropriate balance between respect for user choice and other ethical and practical considerations   \u2022 Anticipate and mitigate harms to users in the event of service discontinuation   \u25e6 Developers can engage in user research to understand how and in what way users depend on AI assistant products and also take steps to mitigate harms that could arise from service discontinuation.   \u2022 Promote well-calibrated user trust in AI assistants   \u25e6 Developers can implement safeguards to encourage well-calibrated trust about the competence and alignment of AI assistants with regard to both users and society. Providing evidence about the capabilities and limitations of AI assistants is an important step toward grounding appropriate levels of trust. To support this goal, policymakers can work with industry and other stakeholders to align on best practices for transparent reporting about assistant capabilities and limitations.   \u25e6 Human-computer interaction research is also needed to better understand what features of AI assistants increase users\u2019 perception of the technology as competent, aligned and trustworthy \u2013 and what steps are needed to ensure user expectations are not disappointed.",
+        "score": 0.6362293055117711,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 212
+      },
+      {
+        "text": "Moreover, calls for this kind of robust sociotechnical foresight now also abound in the context of AI (Lazar and Nelson, 2023; Mohamed et al., 2020).   The following chapters dig deep into the technical foundations of AI assistants, while also advancing rigorous investigation into the kinds of user interaction and societal dynamic that shape the way in which the technology is likely to be developed and received. The paper is built around a series of overlapping investigations undertaken by groups of subject matter experts, ethicists, scientists, engineers, designers and developers involved in AI assistant research. Extensive feedback has also been solicited from a variety of external experts. The analysis is therefore heavily interdisciplinary, building upon detailed analysis of existing trends and trajectories, and incorporating evidence from fields such as computer science, human\u2013computer interaction research, psychology, economics, sociology, political science, ecological science, moral and political philosophy, and more.   Knowledge, foresight and imagination all have an important role to play when it comes to the deployment of safe and ethical AI assistants. However, they are not enough to ensure positive outcomes in this space. Responsible decision-making requires moral maturity, intentionality and a sense of appropriate stakes. It   6The Ethics of Advanced AI Assistants   requires ethics and an attentiveness to ethics throughout the entire life cycle of development, evaluation and deployment.",
+        "score": 0.6336705702542464,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 12
+      },
+      {
+        "text": "It   6The Ethics of Advanced AI Assistants   requires ethics and an attentiveness to ethics throughout the entire life cycle of development, evaluation and deployment. Viewed in this light, the research presented here is meant to function as a springboard for responsible exploration, learning and action. More precisely, our hope is that it can be used to: (1) inform operational ethics and safety work among those developing, evaluating and deploying this technology, (2) help guide policy discussion about appropriate assurances and use cases for AI assistants, (3) support further academic research on this rapidly emerging technology, and (4) contribute to a wider public conversation about the nature of this technology and about the kind of technologies that we want to create.   1.4. Limitations   This paper aims to further the nascent conversation around the ethical and societal impacts of advanced AI assistants by discussing and distilling important considerations that bear upon the development and deployment of this technology. In this way, the paper sets the foundations for further research, policy work and public discussion.   Nonetheless, the considerations addressed in this paper are unlikely to be exhaustive. This is in part due to the nature of the sociotechnical speculative approach that we have adopted. It does not \u2013 and cannot \u2013 anticipate all the possible implications of the technological or societal transitions that AI assistants will enable.",
+        "score": 0.6291945513360939,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 12
+      },
+      {
+        "text": "These dynamics likely require technical and policy interventions in order to foster beneficial cooperation and to achieve broad, inclusive and equitable outcomes. Finally, given that the current landscape of AI evaluation focuses primarily on the technical components of AI systems, it is important to invest in the holistic sociotechnical evaluations of AI assistants, including human\u2013AI interaction, multi-agent and societal level research, to support responsible decision-making and deployment in this domain.   Corresponding author(s): Iason Gabriel <iason@google.com> \u00a9 2024 Google DeepMind. All rights reserved   ar X   iv :2   40 4.   16 24   4v 2   [ cs   .C Y   ] 2   8 A   pr 2   02 4Contents   Contents ii   PART I: INTRODUCTION 1   Executive Summary 1   1 Introduction 3 1.1 The Ethics of Advanced AI Assistants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 1.2 Key Questions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 1.3 Methodology . . . . . . . . . . . . .",
+        "score": 0.6248451733892306,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:06.978721+00:00"
+}

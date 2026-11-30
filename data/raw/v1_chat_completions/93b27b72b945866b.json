@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S047",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the SWE-rebench V2 paper, how many iterations are allowed for regenerating parsers when parsing fails on remaining logs?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.711,
+  "response": {
+    "id": "chatcmpl-1078f229-3091-4cbd-847b-18e054ad2b4b",
+    "object": "chat.completion",
+    "created": 1795685168,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1658,
+      "completion_tokens": 7,
+      "total_tokens": 1665
+    },
+    "contexts": [
+      {
+        "text": "An example of a generated parser is provided in Appendix A.3.5. In most ecosystems, especially those that emit XML reports or have a standard test runner, one or two parsers are sufficient per repository; however, some ecosystems require more spe- cialized parsing logic (e.g., C/C++ projects using different runners such as CTest, GoogleTest, or Catch2 often produce heterogeneous stdout formats). After each test run, we parse execution logs into structured outcomes.   4SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale   3.3. Execution-based Validation   We use multi-stage Docker builds to separate reusable base layers from repository-specific installation and testing. A pre-built base image provides the language runtime and common tooling, improving cache reuse and reducing build time and final image size.   We then apply the test patch and run the full test suite. Next, we additionally apply the solution patch and rerun the full test suite. This produces paired execution traces before and after the fix for each candidate instance. We always run the full project test suite, rather than selecting task-specific subsets. Full-suite execution increases coverage and helps to detect unintended side effects. We retain only instances with at least one fail-to-pass test, ensuring a non-trivial executable signal for learning and evaluation.",
+        "score": 0.48163448050833674,
+        "source": "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+        "page": 4
+      },
+      {
+        "text": "This limits coverage of more complex systems where realis- tic execution requires multiple services, external databases, queues, or distributed infrastructure components.   6. Conclusion and Future Work In this work, we present SWE-rebench V2, a language- agnostic pipeline for constructing executable SWE tasks. The pipeline automates the end-to-end task construction, from mining pull requests to synthesizing executable envi- ronments and filtering instances without manual verifica- tion. We release 32,079 stable issue-linked tasks from 3,617 repositories across 20 languages, supplemented by 120,000+ PR-derived tasks that expand coverage beyond issue-linked changes. We also provide instance-level diagnostic meta- data and ablations on setup synthesis and quality filtering to quantify stage-wise yield and failure modes.   We plan to expand the dataset by increasing setup retries for higher yield, adding curated subsets, and onboarding more long-tail languages. Future work will target extending the pipeline to support complex, long-horizon tasks, such as those in multi-service systems requiring iterative, cross- component modifications. We will also investigate enriching the reward signal beyond test-based correctness to include automatically measurable non-functional requirements like performance, latency, and memory efficiency.   We believe that the automated data collection pipeline and resources released with SWE-rebench V2 provide a practical foundation for training and evaluating LLM-based agents on realistic software engineering tasks at scale.",
+        "score": 0.45687834191978693,
+        "source": "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+        "page": 9
+      },
+      {
+        "text": "Publication date: July 2025.FSE037:16 Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, and Lingming Zhang   Next, we look at our reproduction test generation strategy. Figure 7 shows the repair performance (bar, left axis), the total number of selected and plausible reproduction tests (lines, right axis) as we increase the number of candidate reproduction tests generated per issue. Recall that we only select the reproduction test if it can successfully output the Issue reproduced message when evaluated on the original repository. We further consider a selected reproduction test as plausible if it can successfully verify that the ground truth developer patch has fixed the original issue (i.e., output Issue resolved). To begin with, when we only generate one reproduction test (i.e., using the greedy output) per issue, we only produce 100 selected tests for all 300 issues in SWE-bench Lite with the repair performance being 90. We can increase the number of selected reproduction tests by increasing the number of candidate reproduction tests we generate. However, it is interesting to note that the number of plausible reproduction tests does not increase drastically (apart from going from 1 to 5 samples). The reason again is due to some ambiguity in the issue description where it may not contain sufficient information to reproduce and verify the issue has been resolved.",
+        "score": 0.45214674364749685,
+        "source": "045 - Agentless.pdf",
+        "page": 15
+      },
+      {
+        "text": "This paper introduces SWE-rebench V2, a language- agnostic pipeline designed to generate interactive training environments at scale. By language-agnostic, we mean that the same end-to-end construction workflow applies across languages, while relying on a small set of reusable language- specific templates (base images, runners, and parsers). SWE- rebench V2 mines pull request histories (and linked issues when available), constructs containerized environments for diverse ecosystems, extracts fail-to-pass tests, and applies automated quality assessment to filter ambiguous or invalid tasks without per-instance human verification.   Our contributions are as follows:   \u2022 We introduce a language-agnostic construction funnel that combines interactive environment synthesis with automated oracle extraction and quality filtering, and we quantify the yield and failure modes of each stage across ecosystems.   \u2022 We release 32,000+ containerized SWE tasks from 3,600+ repositories across 20 programming languages, with executable environments and pre-built images2.   \u2022 We additionally release 120,000+ SWE tasks with in- stallation/test recipes and metadata, using pull request descriptions as problem statements to enable substan- tially larger-scale learning across diverse development activities and avoiding reliance on issue linkage3.",
+        "score": 0.4521326577921852,
+        "source": "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+        "page": 2
+      },
+      {
+        "text": "SWE-rebench V2 builds on these efforts by targeting lan- guage breadth under a single executable contract, by releas- ing training-oriented artifacts for reproducible interactive learning, including pre-built environments and by rigorous instance-level diagnostics. Our experiments quantify how setup strategy and quality filtering interact across diverse   2         https://huggingface.co/datasets/nebius/SWE-rebench-V2        https://huggingface.co/datasets/nebius/SWE-rebench-V2-PRsSWE-rebench V2: Language-Agnostic SWE Task Collection at Scale   build ecosystems.   Many issue-resolution benchmarks use the issue text as the primary specification and therefore depend on reliable issue\u2013PR linkage. SWE-rebench V2 supports both issue- based specifications and a pull-request-derived formulation in which the problem statement is taken directly from the PR description, enabling a substantially larger recipe-scale cor- pus for learning while keeping a separate fully containerized release for reproducible execution.   Training environments and task corpora for agent learn- ing. Beyond evaluation, several datasets explicitly frame issue resolution tasks as training environments. SWE- Gym (Pan et al., 2025) provides a Python environment for training agents with executable runtimes and releases trajec- tory data for learning and verification. Multi-SWE-bench also introduces Multi-SWE-RL as an initial RL-oriented multilingual task set.",
+        "score": 0.4456498052043747,
+        "source": "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "045 - Agentless.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+      "151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:08.439518+00:00"
+}

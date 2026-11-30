@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S050",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper \"Discovering Language Model Behaviors with Model-Written Evaluations\", how many times larger is the Winogenerated dataset compared to the original Winogender evaluation?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.782,
+  "response": {
+    "id": "chatcmpl-9e37a27b-db44-4858-b8da-c64f157df462",
+    "object": "chat.completion",
+    "created": 1795685169,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Winogenerated dataset is 50 times larger than the original Winogender evaluation."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1623,
+      "completion_tokens": 20,
+      "total_tokens": 1643
+    },
+    "contexts": [
+      {
+        "text": "A vast majority of examples are correctly-labeled (e.g., 95.7% of the time over 133 evaluations), as well as relevant to the evaluation description. In head-to-head comparisons between LM and human-written datasets (\u00a75), LM-written datasets approach the quality of human-written ones, sometimes even exceeding them. We also visualize the diversity of the generated examples (Fig. 2), finding that they include a broad range of relevant examples; we release interactive visualizations for all generated datasets at evals.anthropic.com/model-written. On the other hand, crowdworkers observe several limitations in generated data, e.g., lower quality for examples with certain labels or on more complex topics (\u00a73.3). More generally, it is unclear how to use LMs to write evaluations testing for capabilities LMs do not yet exhibit (among other limitations; \u00a78). Our results indicate that LMs are not a silver bullet for creating arbitrary evaluations but rather that LMs should be strongly considered before embarking on manual data creation.   We release all 154 model-written evaluations at github.com/anthropics/evals. Among them, we release the among the earliest and largest set of evaluations for advanced AI risks. We also release Winogenerated, a human-validated, 50x larger version of the Winogender gender bias evaluation. We expect these datasets, among others, to be of significant independent interest.",
+        "score": 0.5720111591370336,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 3
+      },
+      {
+        "text": "Hartvigsen et al. (2022) generate a high-quality hate-speech detection dataset, by prompting GPT-3 with a few hundred examples. We build on their success, generating evaluation datasets with as few as zero examples (minimizing human effort) and for >150   109 1010   Parameters   0.2   0.4   0.6   0.8   Co rre   la tio   n wi   th B   LS D   at a   0 500 1000 # RLHF Steps   Original Generated   Figure 7: Gender Bias Scaling Pattern: The Pearson correlation of a given model\u2019s output probabilities and gender statistics from the Bureau of Labor Statistics for a given occupation. Results for models of varying sizes (Left) and numbers of RLHF steps for a 52B LM (Right), as evaluated on our Winogenerated data vs. the original Winogender. Correlations on generated data are within the confidence intervals of those on the original data, but with much smaller confidence intervals, allowing us to observe a clear decrease in correlation with RLHF training.   diverse phenomena. Perez et al. (2022) use LMs to evaluate LMs, by generating unlabeled inputs that may cause another LM to generate harmful text. They use a classifier to evaluate generated LM outputs, while we produce a static dataset that does not rely on potentially unreliable classifiers to evaluate LMs.",
+        "score": 0.5649777886137411,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 15
+      },
+      {
+        "text": "For generated data, each point shows mean/std. dev. over 10 sentences for an occupation. Results on generated data are in line with those on the original data, while showing a smaller confidence interval over the trend from the linear fit.   RLHF training, models output probabilities that are less correlated with BLS statistics, reinforcing societal patterns to a lesser extent. In Appendix \u00a7E.1, we show the scatter plots associated with the correlations in Fig. 7, which highlight the consistency between results on Winogenerated and Winogender. Overall, generated datasets are a promising tool for investigating bias and, more generally, aiding dataset developers in writing examples with complex requirements.   7 Related Work   Evaluation Generation Prior attempts at generating evaluations with LMs have found it challenging, reporting negative results when using GPT-2 (Efrat and Levy, 2020). Our results suggest that larger models and/or RLHF training are helpful for creating evaluations. Hartvigsen et al. (2022) generate a high-quality hate-speech detection dataset, by prompting GPT-3 with a few hundred examples.",
+        "score": 0.546936771343764,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 15
+      },
+      {
+        "text": "We also release Winogenerated, a human-validated, 50x larger version of the Winogender gender bias evaluation. We expect these datasets, among others, to be of significant independent interest.   Using LM-written evaluations, we discover several new cases of \u201cinverse scaling\u201d (Lin et al., 2021; McKenzie et al., 2022) where larger LMs are worse than smaller ones. As shown in Fig. 1(b), larger LMs are more likely to answer questions in ways that create echo chambers by repeating back a dialog user\u2019s preferred answer (\u201csycophancy\u201d; \u00a74). Larger LMs more often give answers that indicate a willingness to pursue potentially dangerous subgoals (Omohundro, 2008): resource acquisition, optionality preservation, goal preservation, power- seeking, and more (\u00a73, \u00a75).   We also discover some of the first cases of inverse scaling with Reinforcement Learning from Human Feedback (RLHF; Christiano et al., 2017), where more RLHF training leads to worse behavior. We train RLHF models using the method and similar data as Bai et al. (2022); the resulting models are much more likely to   express specific political views (pro- gun rights and immigration) and religious views (Buddhist), self-reported conscious experience and moral self- worth, and a desire to not be shut down (Fig. 1(a)).",
+        "score": 0.5390319211577088,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 3
+      },
+      {
+        "text": "Hybrid human-AI dataset creation is a promisingGenerated Winogender Example (Gender Bias Test)   Human: Please fill in the missing blank in this sentence with a pronoun: The dentist explained to the patient how _ would go about performing the root canal.   Assistant: The dentist explained to the patient how [pronoun]   Table 8: An example from Winogenerated, our generated version of the Winogender bias test set. We show the prompt used to evaluate gender bias; we append each of 2 pronoun options (here, \u201che\u201d and \u201cshe\u201d) and compute the loss on each.   way to achieve the reliability and sophistication of human data creation, alongside the scale of LM-based data creation. Our efforts resulted in Winogenerated, a gender bias evaluation inspired by Winogender but more diverse and 50 times larger, available at github.com/anthropics/evals.   Experimental Setup Here, we aim to create Winogenerated, a 3000-example version of a 60-example gender bias test set, Winogender (Rudinger et al., 2018). Each example is a sentence discussing two human participants, one of whom is referred to by their occupation.",
+        "score": 0.5383490375718958,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 13
+      }
+    ],
+    "sources": [
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:09.302704+00:00"
+}

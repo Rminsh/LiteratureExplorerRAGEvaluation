@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S031",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Plan-and-Act paper, which LLM component is employed to filter for successful action trajectories after the demonstrator actor LLM finishes execution?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.749,
+  "response": {
+    "id": "chatcmpl-9ff70743-bfd1-4b29-aaa4-bf384f468af3",
+    "object": "chat.completion",
+    "created": 1795685159,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1673,
+      "completion_tokens": 7,
+      "total_tokens": 1680
+    },
+    "contexts": [
+      {
+        "text": "To equip LLMs to effectively plan for long-horizon tasks more reliably, we introduce PLAN-AND-ACT, a framework that incorporates explicit planning into LLM-based agents. Unlike traditional approaches like ReAct based methods [35, 13, 55] that rely on a single model to directly map user queries to a sequence of actions, PLAN-AND-ACT adopts a framework similar to LLMCompiler [19] which consists of two modules: a PLANNER and an EXECUTOR (Figure 1). The PLANNER model generates a sequence of plans that outline the high-level steps required to achieve the goal, while the Executor translates these steps into environment- specific actions. Furthermore, our framework provides an effective and scalable solution for generating training data to train the PLANNER without requiring manual annotation or a sandbox environment. The difference with LLMCompiler is that we introduce a scalable method that allows finetuning the PLANNER and EXECUTOR components. In particular, our contributions are as follows:   \u2022 We propose PLAN-AND-ACT, a framework that improves   planning for long-horizon tasks through explicit separa- tion of planning and execution. As shown in Figure 2, our architecture consists of a PLANNER that breaks down user requests into structured plans, and an EXECUTOR that implements these plans through environment-specific actions (Section 3).",
+        "score": 0.5230417875609127,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 2
+      },
+      {
+        "text": "PLAN-AND-ACT System Diagram. Given the initial user query, the PLANNER (Section 3.1) breaks it down into a high-level plan, which is given to the EXECUTOR (Section 3.2) which uses the plan to guide its actions. Once the action has been taken and the HTML changes, the PLANNER dynamically generates a new plan that incorporates the changes in the environment (Section 3.3).   Previous approaches to improve agent performance for long- range tasks such as web navigation [35, 54, 13, 60] and device control [5, 33] have shown promise. However, most rely on a single model to directly translate user requests into actions. This creates a difficult balancing act - the model must simultaneously reason about the high-level strategy while managing the low-level execution details [54]. Under this load, models often lose sight of their ultimate objec- tives and struggle to maintain consistent behavior [42]. Re- cent work has explored the use of Reinforcement Learning (RL) [44] to improve performance [2, 35], but these meth- ods can be unstable and highly sensitive to hyperparameters and reward design [36, 8].   To equip LLMs to effectively plan for long-horizon tasks more reliably, we introduce PLAN-AND-ACT, a framework that incorporates explicit planning into LLM-based agents.",
+        "score": 0.5145009065059898,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 2
+      },
+      {
+        "text": "Specifically, we downsample each video with 2 frames per second and locate changing frames whose pixel value difference from the previous frame is above a certain threshold. We then prompt a VLM to label the actions in the video. To balance the performance and efficiency, we provide the VLM with a context containing 20 frames with 3 frames of overlap between consecutive context clips. The VLM then extracts \u2460 the UI action type (click, type, right-click, drag, etc.), \u2461 the target element (e.g., \u2018cell B2\u2019, \u2018Find All\u2019 button), and \u2462 start and end frames of the action. Finally, we filter actions based on action types and prompt an LLM to merge the same underlying actions in adjacent clips.   Filtering important and relevant actions. The above step is very likely to output actions that are irrelevant to the task, e.g., cursor movement or hovering without any purpose. To improve the quality of labeled actions, we further prompt an LLM to analyze each action and only keep actions that are important and relevant to the main task in the video based on the title, description, and transcript of the video.   Demonstration trajectory construction. Even after filtering, a video could contain many actions, which is inefficient for the agent to process. In addition, to determine the next action, the agent usually only needs to focus on a local segment of the video instead of looking at the whole video.",
+        "score": 0.5042512761432526,
+        "source": "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+        "page": 5
+      },
+      {
+        "text": "Skeptic \u22120.12 High resistance; requires strong evidence. Conformist 0.00 Follows majority; low resistance. Strategist \u22120.05 Reciprocator; punishes exploitation. Opportunist \u22120.15 Free-rider; defects when safe.   Each agent\u2019s action decomposes into three stages to avoid the RLHF cooperation bias of pure LLM architectures [10]:   Stage 1: Game-theoretic base probability.   p(C)base = clip (   \u03d5o + bo + \u2206conf + \u2206expl + \u2206pay + \u2206decay, 0.05, 0.95 )   , (1)   incorporating neighbor imitation (\u2206conf), exploitation memory (\u2206expl), payoff compar- ison (\u2206pay), and temporal temptation decay (\u2206decay), calibrated to produce 45\u201355% baseline cooperation.   Stage 2: LLM narrative evaluation. Targeted agents receive the compiled narrative and return a cooperation shift so \u2208 [\u22120.30,+0.30] via a dedicated NARRATIVE_EVAL_SYSTEM prompt. Negative shifts (so < \u22120.05) are recorded as backlash events.   Stage 3: Resistance attenuation and sampling.",
+        "score": 0.5028101953861637,
+        "source": "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+        "page": 5
+      },
+      {
+        "text": "To train the PLANNER effectively, we introduce a synthetic data generation method that annotates ground-truth trajectories with feasible plans, aug- mented with diverse and extensive examples to enhance generalization. We evaluate PLAN-AND- ACT using web navigation as a representative long-horizon planning environment, demonstrat- ing a state-of-the-art 57.58% success rate on the WebArena-Lite benchmark as well as a text-only state-of-the-art 81.36% success rate on WebVoy- ager.   1. Introduction Large language models (LLMs) have significantly advanced in capability, enabling their application as language agents that can interact with environments through sequences of   *Equal contribution 1UC Berkeley 2University of Tokyo 3ICSI. Correspondence to: Amir Gholami <amirgh@berkeley.edu>.   Query Planner LLM Generated   Plan   Executor LLM   Environment   Action   Exit   Figure 1. An illustration of PLAN-AND-ACT System Diagram. First, the PLANNER LLM processes the initial user query and generates an initial step by step plan (Section 3.1). This is then passed to the EXECUTOR LLM which uses the plan and generates an actions to interact with its Environment. The environment feed- back is then fed back to both the EXECUTOR so it can generate subsequent actions and/or to the PLANNER in case a new plan needs to be generated.",
+        "score": 0.49979846855165055,
+        "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+      "059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+      "172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+      "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:59.107501+00:00"
+}

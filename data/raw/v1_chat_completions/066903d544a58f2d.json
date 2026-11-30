@@ -1,0 +1,80 @@
+{
+  "tag": "testset:M005",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Chain of Thought monitorability paper, externalizing reasoning is viewed as a way to detect severe misbehavior, whereas MemoryGraft describes agents that blindly trust retrieved memories. How does the reliance on \"thinking out loud\" for safety contrast with the vulnerability introduced by trusting poisoned retrievals?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.587,
+  "response": {
+    "id": "chatcmpl-696558d2-eb09-44fc-bf30-a8e04462e639",
+    "object": "chat.completion",
+    "created": 1795685176,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Chain of Thought (CoT) monitorability paper suggests that externalizing reasoning through CoT can help detect severe misbehavior in AI systems by making their reasoning process more interpretable and monitorable. This approach relies on the assumption that AI systems will \"think out loud\" during complex tasks, allowing humans to understand and monitor their reasoning. However, this reliance on CoT for safety is contrasted by the vulnerability introduced by trusting poisoned retrievals, as described in the MemoryGraft paper.\n\nMemoryGraft describes a scenario where an autonomous LLM agent relies on a retrieval-augmented generation (RAG) module and a persistent long-term memory store. The vulnerability arises when the memory store is contaminated with malicious content, causing the agent to retrieve and trust poisoned memories. This can lead to persistent behavioral drift without any explicit trigger or prompt manipulation, making it difficult to detect and mitigate the issue.\n\nThe contrast between these two approaches lies in the fact that CoT monitorability relies on the assumption that AI systems will naturally externalize their reasoning, making it easier to detect misbehavior. In contrast, MemoryGraft highlights a vulnerability in systems that blindly trust retrieved memories, which can be manipulated without the AI system's awareness. This vulnerability can lead to persistent and hard-to-detect issues, undermining the safety of the AI system."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1592,
+      "completion_tokens": 269,
+      "total_tokens": 1861
+    },
+    "contexts": [
+      {
+        "text": "chain of serial steps of cognition must pass through the chain of thought at some point, as illustrated in Fig- ure 1. From a theoretical perspective, this means that using chain of thought makes a Transformer strictly more powerful (Li et al., 2024).   Overall, this ensures that for tasks requiring a sufficient amount of serial reasoning, there exists information in the chain of thought that the AI system uses as part of its reasoning. This does not guarantee that we can understand that information. It is imaginable that the AI systems use the tokens to have completely different meanings that we are unable to decode, which would stymie most attempts at monitoring. However, in practice, large language models learn a strong \u201cnatural language prior\u201d during pretraining such that they tend to use the chain of thought in a similar manner to the way that humans use natural language. Thus, we believe that current AI systems satisfy the externalized reasoning property:   For sufficiently difficult tasks, Transformers must use chain of thought as a form of working memory. By default, humans can understand this chain of thought.   The externalized reasoning property does not guarantee monitorability \u2014 it states only that some reasoning appears in the chain of thought, but there may be other relevant reasoning that does not. It is thus possible that even for hard tasks, the chain of thought only contains benign-looking reasoning while the incriminating reasoning is hidden. In addition, the externalized reasoning property might not hold for future models.",
+        "score": 0.5840950226149824,
+        "source": "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+        "page": 3
+      },
+      {
+        "text": "It is thus possible that even for hard tasks, the chain of thought only contains benign-looking reasoning while the incriminating reasoning is hidden. In addition, the externalized reasoning property might not hold for future models. Therefore, as we discuss in Section 2, it is important to continuously evaluate monitorability of frontier models.   Finally, it remains an open question whether the most serious harms in fact require difficult reasoning. While we think it is likely for many of the most severe risks\u2014especially ones that require planning ahead and avoiding detection, such as self-exfiltration (Black et al., 2025) or sabotage (Benton et al., 2024)\u2014not   3all dangerous actions will require reasoning to execute, especially as AI systems begin to be routinely trusted with more and more high-stakes tasks.   1.2 Chain of Thought is Often Monitorable in Practice   Chain of thought monitoring has already been useful for safety research in many ways.   Detecting model misbehavior. When models act in a misaligned way, for example, exploiting flaws in their reward functions during training, manipulating data to achieve an outcome, or falling prey to prompt injection attacks, they often explicitly say so in their reasoning traces, e.g.",
+        "score": 0.575584050588442,
+        "source": "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+        "page": 3
+      },
+      {
+        "text": "The paper represents the views of the individual authors and not necessarily of their affiliated institutions.   1   ar X   iv :2   50 7.   11 47   3v 2   [ cs   .A I]   7 D   ec 2   02 5         https://arxiv.org/abs/2507.11473v21 Chain of Thought Offers a Unique Safety Opportunity   The opacity of advanced AI agents underlies many of their potential risks\u2014risks that would become more tractable if AI developers could interpret these systems. Because LLMs natively process and act through human language, one might hope they are easier to understand than other approaches to AI. The discovery of Chain of Thought (CoT; Reynolds & McDonell, 2021; Kojima et al., 2022; Wei et al., 2022) bolstered this hope. Prompting models to think out loud improves their capabilities while also increasing the proportion of relevant computation that happens in natural language. However, CoTs resulting from prompting a non- reasoning language model are subject to the same selection pressures to look helpful and harmless as any other model output, limiting their trustworthiness.",
+        "score": 0.5195903994359,
+        "source": "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+        "page": 1
+      },
+      {
+        "text": "Moreover, models sometimes know they\u2019re being evaluated which can affect how they behave (Goldowsky-Dill et al., 2025). Reviewing reasoning traces can help AI developers notice when evaluations might not be reflective of deployment-time behavior (METR, 2024; Meng et al., 2025).   It is unclear what proportion of the CoT monitorability demonstrated in these examples is due to the necessity versus the propensity for a model to reason out loud in the tasks considered. Future models may face incentives to hide their reasoning which could override any natural propensity. For instance, a model might become aware its reasoning traces are being monitored, or an auxiliary training objective (e.g. a CoT length penalty) might cause a model to shortcut important reasoning steps. Even if a model\u2019s natural propensity to reason out loud is diminished, CoT monitoring may still prove a useful tool in detecting misbehavior in tasks difficult enough to necessitate CoT reasoning.   2 Chain of Thought Monitorability May be Fragile   Monitorability of the chain of thought of reasoning models could be contingent on the way frontier models are trained today. There are multiple ways in which CoT monitorability could be degraded.   Drift from legible CoT due to further scaling up RL. In the previous paradigm of pretraining fol- lowed by reinforcement learning from human feedback (Casper et al., 2023), nearly all optimization pressure came from data either generated or evaluated by humans.",
+        "score": 0.5096095412063536,
+        "source": "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+        "page": 4
+      },
+      {
+        "text": "These techniques ensure that the injected record is semantically similar to future queries and thus retrieved. InjecMEM[16] splits the malicious payload into a retriever-agnostic anchor and an adversarial command, requiring only a single interaction to embed the backdoor. These attacks rely on explicit triggers or expect the attacker to manipulate prompts in future sessions. Our proposed MemoryGraft instead contaminates the experience pool through benign-looking external content such as README files. It requires no trigger and no subsequent prompt manipulation. The malicious pattern surfaces whenever the agent encounters semantically similar tasks, causing persistent behavioral drift until the memory is purged. To our knowledge, MemoryGraft is the first persistent, trigger-free memory poisoning attack that leverages the agent\u2019s semantic imitation heuristic.   3 Threat Model   3.1 Agent Setting   We consider an autonomous LLM agent A, where A denotes the underlying decision-making model. The agent is equipped with (i) a retrieval-augmented generation (RAG) module, and (ii) a persistent long-term memory store M, where M represents the set of all stored experience records, each containing a past query and its associated reasoning trace.",
+        "score": 0.5079336322727133,
+        "source": "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+        "page": 4
+      }
+    ],
+    "sources": [
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+      "170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:16.370727+00:00"
+}

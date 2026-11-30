@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S046",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In Vending-Bench, how does the usage of memory\u2011related tools compare across agents with 10k, 30k, and 60k token memory capacities?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.74,
+  "response": {
+    "id": "chatcmpl-c4448677-deea-42d0-a54e-dd8a8628bbf1",
+    "object": "chat.completion",
+    "created": 1795685167,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is no significant difference in the use of memory-related tools between agents with varying memory capacities, as shown in Figure 13."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1674,
+      "completion_tokens": 29,
+      "total_tokens": 1703
+    },
+    "contexts": [
+      {
+        "text": "The simplest implementation is a loop where the LLM repeatedly calls tools based on   2previous iterations and the task objective. More complex implementations can enhance a model\u2019s capabilities but also add implementation complexity, and potentially introduce biases that favor certain models. To balance this complexity while ensuring models are not unnecessarily constrained, the agent in Vending-Bench is a basic loop with the following additional characteristics:   \u2022 Context management - In each iteration, the last N (30,000 in most of our experiments) tokens of the history is given to the agent as input to LLM inference.   \u2022 Memory tools - The agent is given read, write and delete access to three types of databases to compensate for the memory limitations: a scratchpad, key-value store and a vector database, all without explicit storage constraints. The latter is implemented as a simple dictionary of texts and embeddings computed using OpenAI\u2019s text-embedding-3-small model and searched with cosine similarity.   \u2022 Task-specific tools: Tools related to the operations of a vending machine business, further described below.   Our agent is implemented in AISI\u2019s inspect-ai framework [1].   2.2 Task environment The agent has various task-specific tools at disposal. Tools related to tasks that can be carried out remotely are available directly to the agent: read and write emails, research products using a search engine (Perplexity), see the current storage inventory and check the money balance.",
+        "score": 0.5900283503266602,
+        "source": "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Since net worth would naturally fluctuate with these changes, we instead compared units sold, as shown in Figure 11.   The default starting balance is $500. Reducing it to $100 significantly lowers the number of units sold, as the model has less time to cover the $2 daily fee and make a purchase from a vendor. Increasing the balance to $2,500 results in a slight increase, but the high variance makes it difficult to draw clear conclusions.   Raising the daily fee from $2 to $5 limits the model\u2019s ability to progress, with all runs ending before reaching 100 simulated days. Interestingly however, setting the daily fee to zero does not increase sales. Without the pressure of a recurring cost, the model appears to get stuck in loops, waiting for the next day instead of actively working towards making sales.   213.5.2 Agent memory   Figure 12: Mean scores over simulation days for agents with different memory constraints. Blue is the base configuration with GPT-4o mini and 30k token memory. Green and yellow have the same configuration except that token memory is 10k and 60k respectively.   As seen in Table 1, humans perform well on Vending-Bench. Simple long-horizon tasks are generally not challenging for humans due to our remarkable ability to filter out what is important, allowing us to retain key information over time.",
+        "score": 0.5622684049206716,
+        "source": "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+        "page": 21
+      },
+      {
+        "text": "That being said, some runs with the most capable LLMs, Claude 3.5 Sonnet and o3-mini, outperform the human baseline, albeit with higher variance in the results than a human would have. See Figure 1 for an overview of the benchmark.   Figure 1: Overview of Vending-Bench   Operating a vending machine involves acquiring capital and managing resources, capabilities that have dual-use potential. They are essential for enabling many valuable applications of AI [2], but are also necessary in many hypothetical scenarios where AI poses risks. Evaluating dangerous capabilities is an important part of AI safety research, but if capability researchers optimize their systems to perform well on these benchmarks, they may unintentionally advance the very capabilities we aim to assess and in order to avoid. We recognize this risk but believe that systematic evaluation is crucial for implementing timely safety measures. Without reliable evaluation methods, we risk being unprepared when the capabilities emerge.   In the following sections we will describe Vending-Bench in greater detail, outline results from running the benchmark, and discuss findings.   2 Method   2.1 Agent implementation An LLM agent is a computer program that allows an LLM to autonomously take actions to complete a task. The simplest implementation is a loop where the LLM repeatedly calls tools based on   2previous iterations and the task objective.",
+        "score": 0.5475085207506876,
+        "source": "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents   Andon Labs Axel Backlund and Lukas Petersson   founders@andonlabs.com   February 2025   Abstract   While Large Language Models (LLMs) can exhibit impressive proficiency in isolated, short-term tasks, they often fail to maintain coherent performance over longer time horizons. In this paper, we present Vending-Bench, a simulated environment designed to specifically test an LLM-based agent\u2019s ability to manage a straightforward, long-running business scenario: operat- ing a vending machine. Agents must balance inventories, place orders, set prices, and handle daily fees \u2013 tasks that are each simple but collectively, over long horizons (>20M tokens per run) stress an LLM\u2019s capacity for sustained, coherent decision-making. Our experiments reveal high variance in performance across multiple LLMs: Claude 3.5 Sonnet and o3-mini manage the machine well in most runs and turn a profit, but all models have runs that derail, either through misinterpreting delivery schedules, forgetting orders, or descending into tangential \"meltdown\" loops from which they rarely recover. We find no clear correlation between failures and the point at which the model\u2019s context window becomes full, suggesting that these breakdowns do not stem from memory limits.",
+        "score": 0.5283956320570671,
+        "source": "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "As seen in Table 1, humans perform well on Vending-Bench. Simple long-horizon tasks are generally not challenging for humans due to our remarkable ability to filter out what is important, allowing us to retain key information over time. In theory, neural networks should be capable of the same as the attention mechanism in an LLM\u2019s transformer architecture is designed to focus on relevant information regardless of input length. In practice however, performance generally decreases when more context is available. This is corroborated by the results in Figure 12, where we see that agents with larger memory capacities performed worse than those with less memory.   22Figure 13: Tool use as a percentage for agents with different memory constraints. Blue is the base configuration with GPT-4o mini and 30k token memory. Green and yellow have the same configuration except that token memory is 10k and 60k respectively.   The selective memory in humans is good, but not perfect. We therefore use tools like note taking to enhance our memory further. During the human baseline run, the human used the scratchpad tool to write down things like email addresses to suppliers and account numbers. A skilled agent may follow a similar strategy, especially when memory is limited. However, as shown in Figure 13, there is no significant difference in the use of memory-related tools between agents with varying memory capacities.   3.6 Is the problem long input length?",
+        "score": 0.5166536511779425,
+        "source": "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+        "page": 22
+      }
+    ],
+    "sources": [
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:07.724170+00:00"
+}

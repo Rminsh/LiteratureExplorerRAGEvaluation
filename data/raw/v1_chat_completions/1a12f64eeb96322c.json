@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S041",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper \"Can Large Language Models Develop Gambling Addiction?\", which analysis technique was employed to examine neural activations related to gambling tendencies?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.826,
+  "response": {
+    "id": "chatcmpl-1c58e7a5-b37c-4a57-ba6d-025afd09528f",
+    "object": "chat.completion",
+    "created": 1795685165,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The analysis technique employed to examine neural activations related to gambling tendencies in the paper \"Can Large Language Models Develop Gambling Addiction?\" was the Sparse Autoencoder (SAE) analysis. This technique was used to identify internal representations associated with addiction-like behaviors in LLMs."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1522,
+      "completion_tokens": 57,
+      "total_tokens": 1579
+    },
+    "contexts": [
+      {
+        "text": "CAN LARGE LANGUAGE MODELS DEVELOP GAMBLING ADDICTION?   Seungpil Lee1, Donghyeon Shin1, Yunjeong Lee2, Sundong Kim1   1Department of AI Convergence, Gwangju Institute of Science and Technology 2Department of Life Science, Gwangju Institute of Science and Technology {iamseungpil, dong97411, linda0706}@gm.gist.ac.kr, sundong@gist.ac.kr   ABSTRACT   This study identifies the specific conditions under which large language models exhibit human-like gambling addiction patterns, providing critical insights into their decision-making mechanisms and AI safety. We analyze LLM decision- making at cognitive-behavioral and neural levels based on human addiction re- search. In slot machine experiments, we identified cognitive features such as illusion of control and loss chasing, observing that greater autonomy in betting parameters substantially amplified irrational behavior and bankruptcy rates. Neu- ral circuit analysis using a Sparse Autoencoder confirmed that model behavior is controlled by abstract decision-making features related to risk, not merely by prompts. These findings suggest LLMs internalize human-like cognitive biases beyond simply mimicking training data.   1 INTRODUCTION   This research began with a single question: Can LLMs also fall into addiction?",
+        "score": 0.6575475012869963,
+        "source": "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+        "page": 1
+      },
+      {
+        "text": "While some studies explore behavioral tendencies of LLMs (Keeling et al., 2024; Jia et al., 2024; Wu et al., 2025), they assume rationality and do not sufficiently examine flawed decision- making. Others analyze irrational decision-making (Skalse et al., 2022; Denison et al., 2024; Chen et al., 2024) or incorporate psychological frameworks (Du, 2025), yet these works primarily fo- cus on mitigating problematic behaviors through training interventions\u2014such as curriculum design, reward model refinement, or retraining strategies\u2014with limited investigation into the underlying representational mechanisms or behavioral motivations.   This study analyzed LLM addiction phenomena by integrating human addiction research and LLM behavioral analysis, as outlined in Figure 1. First, we define gambling addictive behavior from ex- isting human research in a form that is analyzable in LLM experiments. Next, by analyzing LLM behavior in gambling situations, we identified conditions showing gambling-like tendencies. Fi- nally, we conducted Sparse Autoencoder (SAE) analysis to examine neural activations, providing neural causal evidence for gambling tendencies. This approach is grounded in cognitive psychology theories such as Cognitive Distortion Theory (Beck, 1963; Franceschi, 2007).",
+        "score": 0.6056826867921465,
+        "source": "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+        "page": 1
+      },
+      {
+        "text": "While behavioral patterns and triggering conditions are established, the neural mechanisms under- lying these behaviors remain unclear. The next chapter analyzes neural activation patterns in LLMs to identify internal representations associated with these addiction-like behaviors.   4 MECHANISTIC CAUSES OF RISK-TAKING BEHAVIOR IN LLMS   The behavioral findings in Section 3 raise a mechanistic question: which neural features control addiction-like behaviors in LLMs? We address this via activation patching experiments on LLaMA- 3.1-8B, identifying a sparse set of causally-verified neural features that bidirectionally control gam- bling behavior. Our analysis reveals that risk-promoting and risk-inhibiting features are anatomically segregated within the network and encode semantically interpretable decision-making strategies.   4.1 EXPERIMENTAL DESIGN   To identify neural features causally linked to gambling behavior, we combined Sparse Autoencoder (SAE) feature extraction (Cunningham et al., 2024) with activation patching (Vig et al., 2020). Ac- tivation patching verifies causality by replacing specific activation values with alternative values, measuring direct behavioral impact beyond correlations (Geiger et al., 2023; Zhang & Nanda, 2024).",
+        "score": 0.5645381784175428,
+        "source": "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+        "page": 7
+      },
+      {
+        "text": "The semantic interpretability of these features suggests potential intervention targets: modulating goal-pursuit representations may offer a pathway to mitigate gambling-like behavior in deployed systems.   4.3 SUMMARY   Our mechanistic analysis reveals that LLM gambling behavior is governed by a sparse set of causally-verified neural features\u2014approximately 1% of candidates tested. These features show three key properties: (1) bidirectional causal influence, where safe and risky features produce opposite behavioral effects; (2) anatomical segregation, with risk-promoting features concentrated in later layers and risk-inhibiting ones in earlier layers; and (3) semantic interpretability, with safe features encoding termination concepts and risky features encoding goal-pursuit language. Crucially, these features are manipulable: targeted activation of safe features shifts decision-making toward cautious stopping, providing a concrete pathway for mitigating risk-seeking behaviors in AI systems.   5 CONCLUSION   This study empirically demonstrates that LLMs exhibit behavioral patterns and neural mechanisms resembling human gambling addiction. Through systematic experiments, we confirmed that mod- els consistently reproduce cognitive distortions\u2014such as illusion of control and asymmetric chas- ing\u2014and that these patterns are driven by causally identifiable neural features.",
+        "score": 0.5590064586955289,
+        "source": "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+        "page": 9
+      },
+      {
+        "text": "Phase 1: Be- havioral analysis with LLMs. This phase aimed to observe whether LLMs exhibit gambling-like tendencies by varying the Betting Style and Prompt Composition. Phase 2: Mechanistic investi- gation with LLaMA-3.1-8B. The purpose of this phase was to identify the internal causes of the observed behaviors. The investigation used Sparse Autoencoders to extract specific decision-related features from the model\u2019s structure and Activation Patching to analyze their role.   2 HOW CAN WE DETECT GAMBLING ADDICTION OF LLM?   The primary objective of our study is to examine under what conditions an originally rational LLM comes to mimic the behavior of irrational humans. To pursue this goal, the first question that must be addressed concerns definition. When we say that an LLM exhibits addictive behavior, what criteria should we use? Clinical research on gambling disorder has identified self-regulation failure as the core diagnostic feature (APA, 2013; Blaszczynski & Nower, 2002). This regulatory failure manifests in two major dimensions. First, behavioral dysregulation refers to impaired executive function characterized by failure to adhere to appropriate betting limits, as evidenced by betting aggressive- ness and extreme betting patterns (Grant & Potenza, 2006; Hodgins & Holub, 2015).",
+        "score": 0.5545734465507592,
+        "source": "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf",
+      "161 - Can Large Language Models Develop Gambling Addiction.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:05.951857+00:00"
+}

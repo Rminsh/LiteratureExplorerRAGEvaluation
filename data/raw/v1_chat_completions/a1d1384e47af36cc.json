@@ -1,0 +1,80 @@
+{
+  "tag": "testset:M002",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the SELFCOMPACT work, what metric demonstrates that its rubric\u2011guided adaptive summarization reduces resource consumption, and in the RAAS paper, what metric shows that it outperforms the other agentic systems on the GAIA benchmark?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.051,
+  "response": {
+    "id": "chatcmpl-e1268111-217c-47be-9a6a-3ce70c949a60",
+    "object": "chat.completion",
+    "created": 1795685174,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "In the SELFCOMPACT work, the metric that demonstrates that its rubric-guided adaptive summarization reduces resource consumption is the per-question cost, which is 30\u201370% lower compared to fixed-interval summarization. In the RAAS paper, the metric that shows it outperforms the other agentic systems on the GAIA benchmark is the performance level, which RAAS reaches with fewer optimization steps and smoother search trajectories."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1679,
+      "completion_tokens": 91,
+      "total_tokens": 1770
+    },
+    "contexts": [
+      {
+        "text": "RAAS demonstrates faster and more stable convergence compared to baseline methods across all four evaluation domains. The red line (RAAS) consistently reaches higher performance levels with fewer optimization steps, while maintaining smoother search trajectories with reduced performance fluctuation (shown by confidence bands).   Figure 4. Impact of cohort size N and trial count K on MATH accuracy. The heatmap shows accuracy (in %) as a function of the number of architectures sampled per query (N ) and independent executions per architecture (K).   Most benchmarks in our evaluation are single-turn reason- ing or coding tasks, while GAIA provides evidence in a multi-step tool-use setting. We follow standard data splits and evaluation protocols consistent with prior work [39] to ensure fair comparison. Baselines. We compare against: (i) single-agent methods such as Chain-of-Thought (CoT) [35] and Self-Consistency (SC) [34]; (ii) hand-crafted multi-agent systems (LLM- Debate [8], AgentVerse [5]); and (iii) automated agen- tic systems including GPTSwarm [44], AgentSquare [29], AFlow [40], and the strong baseline MaAS [39]. Im- plementation Details. Following the MaAS experimental setup, we utilize the same multi-domain dataset arrange- ment covering math, reasoning, coding, and knowledge Q&A to optimize the agentic supernet parameters.",
+        "score": 0.5391729995459333,
+        "source": "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+        "page": 7
+      },
+      {
+        "text": "Both the rubric judge and summarizer is the same model: no external verifier, no fine-tuning.   2https://huggingface.co/MiniMaxAI/MiniMax-M2.5   2         https://huggingface.co/MiniMaxAI/MiniMax-M2.5Both elements are needed. Across seven open-weight models, four Qwen models on competition math and three deployed search agents (MiniMax-M2.5, GLM-4.7-Flash, MiMo-V2-Flash), ablating the rubric exposes uneven tool use: some models call the tool at unhelpful moments, others not at all. With the rubric in place, SELFCOMPACT elicits effective adaptive compaction without any fine-tuning, matching or exceeding fixed-interval summarization at a fraction of the token cost: on competition math (IMO-Answerbench, HMMT Nov 25 / Feb 26), it improves over a no-compaction baseline by up to 18.1 points; on agentic search (BrowseComp, BrowseComp-Plus, DeepSearch QA), it adds 5\u20139 points at 30\u201370% lower per-question cost.   To sum up, our contribution is three-fold:   \u2022 We propose SELFCOMPACT, a novel scaffold that exposes summarization as an inline tool paired with a lightweight rubric that tells the model when to invoke it. No fine-tuning required.",
+        "score": 0.5259102688323889,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "We only evaluated open-weight models; frontier systems (GPT-5.5 [OpenAI, 2026], Claude Opus 4.7 [Anthropic, 2026], Gemini 3 Pro [Google, 2026]) report stronger metacogni- tion [Lindsey, 2025] and may detect context rot without a rubric. SELFCOMPACT is complementary: a training-free scaffold that layers onto any model and closes the gap precisely where it exists in deployed open-weight agents.   No reinforcement learning. We scope this work to training-free interventions to isolate the rubric\u2019s contribution. Prior work [Kontonis et al., 2026, Zhu et al., 2026b] shows RL can teach a model both when and what to compact. We view RL as a natural extension: the rubric supplies a behavioral target that RL can distill into the policy.   7 Conclusion   We introduced SELFCOMPACT, a rubric-gated summarization scaffold that compacts agent trajectories at closed reasoning units rather than on fixed intervals. Across six benchmarks and seven models, it matches or exceeds fixed-interval summarization at 30\u201370% lower cost, reframing when to compact as a capability that a lightweight rubric can supply without training.   Acknowledgments   This work was supported in part by Apple and Defense Advance Research Projects Agency (DARPA) under Contract No.",
+        "score": 0.5253965538914263,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 10
+      },
+      {
+        "text": "Together, they elicit effective adaptive compaction without any fine-tuning or external supervision. We present empirical results on six benchmarks (competitive math and agentic search) and seven models. Our results show that SELFCOMPACT matches or exceeds fixed-interval summa- rization at a fraction of the token cost, improving over a no-summarization baseline by up to 18.1 points on math and 5\u20139 points on agentic search at 30\u201370% lower per-question cost. Our results expose a meta-cognitive gap: although unprompted models cannot reliably tell when their own context is rotting, a lightweight rubric closes this gap, reframing when to compact as a capability that scaffolds can supply without training1.   1 Introduction   We are chasing after harder problems over longer horizons [METR, 2026], and consequently, the trajectories LMs generate to solve them keep growing. Reasoning models are now able to spend tens of thousands of tokens deliberating on a single competition math question: Qwen3.5 produces 81k tokens [Qwen Team, 2026], Kimi-K2.5 produces 96k [Kimi Team et al., 2026].",
+        "score": 0.5248930540651657,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 1
+      },
+      {
+        "text": ".   \u2022 Delete-all: All the past trajectory is discarded when 30% of the max context window is consumed.   6\u2022 Keep-last-N: The last 3 turns are saved and the rest is discarded when 30% of the max context window is consumed.   Main Results. Table 4 shows the results of the three deployed agents (GLM-4.7-Flash, MiniMax-M2.5, MiMo-V2-Flash) on agentic search. SELFCOMPACT is the strongest method for all three models, improving over the no-compaction baseline by +8.5 (GLM-4.7-Flash), +9.2 (MiniMax-M2.5), and +5.3 (Mimo-V2-Flash) absolute points on BrowseComp-Plus.   The accuracy ordering is consistent across all three models: baseline < fixed-interval \u2264 SELFCOM- PACT. Fixed-interval summarization recovers most of the baseline\u2019s lost ground; SELFCOMPACT\u2019s autonomous trigger adds up to +6.3 points by avoiding poorly-timed compressions the rubric con- centrates that distribution at meaningful stopping points.   On the cost axis, SELFCOMPACT is cheaper than the baseline despite issuing an extra LLM call at each probe.",
+        "score": 0.5217398389310308,
+        "source": "042 - Self-Compacting Language Model Agents.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf",
+      "042 - Self-Compacting Language Model Agents.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:14.129384+00:00"
+}

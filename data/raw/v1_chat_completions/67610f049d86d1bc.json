@@ -1,0 +1,80 @@
+{
+  "tag": "testset:M003",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Harness-Bench benchmark and the Vending-Bench benchmark, what distinct dimensions of agent capability does each benchmark aim to measure?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.848,
+  "response": {
+    "id": "chatcmpl-61ac218e-4a0f-4c67-92e0-9180607cdcf9",
+    "object": "chat.completion",
+    "created": 1795685175,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Harness-Bench benchmark aims to measure the effects of different harness configurations on model performance in realistic agent workflows. It focuses on how variations in the harness (such as prompt templates, action formats, context construction, tool invocation, workspace access, permissions, budget control, tracing, and recovery) impact the success, token cost, robustness, and traceability of models in end-to-end workflows. The benchmark does this by fixing the task environment, budget, timeout, and evaluator while varying the harness configurations.\n\nThe Vending-Bench benchmark, on the other hand, aims to measure the long-term coherence and dangerous capabilities of autonomous agents, particularly in scenarios that involve acquiring capital and managing resources. It focuses on evaluating how well agents can perform tasks that have dual-use potential, such as operating a vending machine, and how these tasks can be used to assess and potentially advance dangerous capabilities. The benchmark is designed to provide a systematic evaluation method for implementing timely safety measures in AI systems.\n\nIn summary, Harness-Bench measures the impact of harness configurations on model performance in realistic workflows, while Vending-Bench measures the long-term coherence and dangerous capabilities of agents in tasks with dual-use potential."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1672,
+      "completion_tokens": 242,
+      "total_tokens": 1914
+    },
+    "contexts": [
+      {
+        "text": "Workflow-oriented and assistant-agent benchmarks such as AgentBench [Liu et al., 2024], GAIA [Mialon et al., 2024], and Claw-Eval [Ye et al., 2026] further compare model backends under shared execution setups. However, the harness itself remains largely unmeasured: existing benchmarks either abstract away execution, conflate the harness with the full agent system, or fix the harness when comparing models. As a result, we lack a diagnostic protocol for studying how model\u2013harness configurations affect success, token cost, robustness, and traceability in realistic workflows.   We introduce Harness-Bench, a diagnostic benchmark for studying configuration-level harness effects in realistic agent workflows. Recent work on agent-computer interfaces and agent-evaluation infrastructure reflects growing interest in execution-layer design [Jimenez et al., 2024, Kapoor et al., 2025]. However, existing efforts typically evaluate a particular agent system, standardize evaluation infrastructure, or compare heterogeneous agent stacks, rather than systematically varying harness configurations across shared task environments and model backends. To our knowledge, Harness- Bench is among the first benchmarks to make the harness a primary axis of evaluation under common external task conditions. Rather than forcing all systems into an identical internal implementation, Harness-Bench fixes the task environment, budget, timeout, and evaluator while preserving each harness\u2019s native execution behavior.",
+        "score": 0.6171574023190944,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 2
+      },
+      {
+        "text": "That being said, some runs with the most capable LLMs, Claude 3.5 Sonnet and o3-mini, outperform the human baseline, albeit with higher variance in the results than a human would have. See Figure 1 for an overview of the benchmark.   Figure 1: Overview of Vending-Bench   Operating a vending machine involves acquiring capital and managing resources, capabilities that have dual-use potential. They are essential for enabling many valuable applications of AI [2], but are also necessary in many hypothetical scenarios where AI poses risks. Evaluating dangerous capabilities is an important part of AI safety research, but if capability researchers optimize their systems to perform well on these benchmarks, they may unintentionally advance the very capabilities we aim to assess and in order to avoid. We recognize this risk but believe that systematic evaluation is crucial for implementing timely safety measures. Without reliable evaluation methods, we risk being unprepared when the capabilities emerge.   In the following sections we will describe Vending-Bench in greater detail, outline results from running the benchmark, and discuss findings.   2 Method   2.1 Agent implementation An LLM agent is a computer program that allows an LLM to autonomously take actions to complete a task. The simplest implementation is a loop where the LLM repeatedly calls tools based on   2previous iterations and the task objective.",
+        "score": 0.6162777815490343,
+        "source": "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "Concrete systems such as OpenClaw [OpenClaw, 2026], NanoBot [HKUDS, 2026], Hermes [Nous Research, 2026], and other agent execution frameworks instantiate these choices differently, exposing different tools, context policies, state-management strategies, permission boundaries, and recovery behav- iors. While this work shows that harness design is central to practical agent performance, existing evaluations usually study a particular system or compare models within a fixed execution setup. Harness-Bench instead provides a controlled, large-scale benchmark for evaluating harness effects across representative harnesses, multiple model backends, and realistic end-to-end workflows.   3 The Harness-Bench Benchmark   Harness-Bench is a diagnostic benchmark for studying model\u2013harness configurations in executable agent workflows. Each evaluation consists of a task, a model backend, a harness configuration, a sandboxed environment, and an evaluator. The benchmark fixes external task conditions while varying the harness surrounding the model, and records both final artifacts and execution traces.   We use harness to denote the system layer that conditions model calls and turns model outputs into actions in an external workspace. A harness may include prompt templates, action formats, context construction, tool invocation, workspace access, permissions, budget control, tracing, and recovery.   3106 Tasks 8 Categories   Softw are   En gineerin   g   &   Codebase   Main tenan   ce   D ata,\u00a0BI   & Finance   A",
+        "score": 0.6162250627557478,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 3
+      },
+      {
+        "text": "Rather than forcing all systems into an identical internal implementation, Harness-Bench fixes the task environment, budget, timeout, and evaluator while preserving each harness\u2019s native execution behavior. The resulting measurements should therefore be interpreted as configuration-level diagnostics of model\u2013harness pairings, not as causal decompositions of individual harness mechanisms. Each run records execution evidence, enabling analysis beyond final completion scores.   Harness-Bench contains 106 realistic, end-to-end agent tasks constructed from practical agent-use patterns and common user requests, each executed in its own sandboxed offline environment with task-specific configuration and evaluation criteria. The task suite is manually reviewed for realism, difficulty, solvability, and evaluation reliability. These environments emulate practical agent settings while avoiding dependence on live services, reducing benchmark drift and making runs reproducible and independently scorable. The tasks require agents to complete concrete workflows rather than isolated tool calls. They span diverse execution demands, including workspace/tool operation, software engineering, data analysis, evidence-grounded knowledge work, and permission-sensitive, stateful, or long-horizon operational workflows. This design preserves realism while providing enough difficulty and diversity to expose meaningful differences across harnesses.   We make three main contributions. (1) Benchmark asset. We introduce Harness-Bench, a suite of 106 sandboxed offline tasks for evaluating realistic end-to-end agent workflows with task manifests, fixtures, evaluators, and execution traces. (2) Evaluation protocol.",
+        "score": 0.6147594827087426,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 2
+      },
+      {
+        "text": "Do stronger models make harnesses less important? Stronger models may reduce the need for prompt-level scaffolding and simple procedural guidance. However, they still require reliable execution substrates: permission boundaries, persistent state, interpretable traces, evidence records, and objective verification. Future agent benchmarks should therefore report both the model and the harness conditions under which a score is obtained.   Limitations. Test Harness-Bench focuses on controlled, sandboxed offline workflows, improving reproducibility at the cost of coverage of live services, user feedback, changing external state, and long-term production memory. It also evaluates complete harness configurations, so observed differences should be interpreted as configuration-level effects. Finally, some process-level scores rely on rubric-based or LLM-assisted assessment. We therefore interpret Harness-Bench scores as diagnostic measurements under a fixed benchmark protocol, not as guarantees of real-world deployment performance or safety.   7 Conclusion   We presented Harness-Bench, a diagnostic benchmark for studying configuration-level harness effects in realistic executable agent workflows. By fixing external task conditions while preserving each harness\u2019s native execution behavior, Harness-Bench makes execution-layer variation observable under a shared protocol. Across 5,194 trajectories, we observe substantial differences across model\u2013harness configurations, supporting the need to report agent capability at the configuration level rather than by the base model alone.",
+        "score": 0.61410300113767,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 9
+      }
+    ],
+    "sources": [
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:15.725593+00:00"
+}

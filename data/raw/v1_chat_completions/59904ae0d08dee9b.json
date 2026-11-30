@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S045",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the Harness\u2011Bench paper, why do stronger model backends tend to show lower cross\u2011harness variance compared to weaker backends?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.942,
+  "response": {
+    "id": "chatcmpl-65b8e62b-2a39-4f2a-9f45-6df236df5b03",
+    "object": "chat.completion",
+    "created": 1795685167,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Stronger model backends tend to show lower cross-harness variance compared to weaker backends because they are more tolerant of differences in prompting, tool interfaces, state management, and recovery behavior. This suggests that stronger models are less sensitive to the surrounding execution substrate, while weaker or less robust backends show larger variance across harnesses, indicating their performance is more sensitive to these factors."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1535,
+      "completion_tokens": 76,
+      "total_tokens": 1611
+    },
+    "contexts": [
+      {
+        "text": "The aggregate score combines completion, security, and process signals. Higher-scoring harnesses tend to have stronger process profiles, including tool-use appro- priateness, consistency, and robustness; we interpret these as diagnostic signals rather than causal explanations. Token and turn usage also vary across configurations: NanoBot obtains the highest configurable-harness score while using fewer tokens than Hermes, ZeroClaw, NullClaw, and Moltis, suggesting that longer trajectories alone do not determine performance under the Harness-Bench protocol.   4.3 Harness Dependence   We use harness dependence to describe how much a model backend\u2019s performance varies across harness configurations under otherwise shared benchmark conditions. For each model backend, we compute its average score under each configurable harness across all tasks and report the variance of these harness-level averages. This variance reflects cross-harness variation over the fixed task suite, not repeated-run stochastic variance.   Figure 3 shows that stronger model backends tend to achieve higher mean scores while exhibiting lower cross-harness variance. This pattern suggests that stronger models may be more tolerant of dif- ferences in prompting, tool interfaces, state management, and recovery behavior. In contrast, weaker or less robust backends show larger variance across harnesses, suggesting that their performance is more sensitive to the surrounding execution substrate. We interpret this result as further support for reporting performance at the model\u2013harness configuration level under the Harness-Bench protocol.",
+        "score": 0.6300112038935896,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 7
+      },
+      {
+        "text": "Do stronger models make harnesses less important? Stronger models may reduce the need for prompt-level scaffolding and simple procedural guidance. However, they still require reliable execution substrates: permission boundaries, persistent state, interpretable traces, evidence records, and objective verification. Future agent benchmarks should therefore report both the model and the harness conditions under which a score is obtained.   Limitations. Test Harness-Bench focuses on controlled, sandboxed offline workflows, improving reproducibility at the cost of coverage of live services, user feedback, changing external state, and long-term production memory. It also evaluates complete harness configurations, so observed differences should be interpreted as configuration-level effects. Finally, some process-level scores rely on rubric-based or LLM-assisted assessment. We therefore interpret Harness-Bench scores as diagnostic measurements under a fixed benchmark protocol, not as guarantees of real-world deployment performance or safety.   7 Conclusion   We presented Harness-Bench, a diagnostic benchmark for studying configuration-level harness effects in realistic executable agent workflows. By fixing external task conditions while preserving each harness\u2019s native execution behavior, Harness-Bench makes execution-layer variation observable under a shared protocol. Across 5,194 trajectories, we observe substantial differences across model\u2013harness configurations, supporting the need to report agent capability at the configuration level rather than by the base model alone.",
+        "score": 0.5470978426093762,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 9
+      },
+      {
+        "text": "D.4 Model vs. Harness Effect   Vary Harness (GPT-5.5 fixed)   Vary Harness (Opus 4.7 fixed)   Vary Model (OpenClaw fixed)   0   5   10   15   20   25   30   Ov er   al l P   as s R   at e   (% ) 4.9pp   7.2pp   16.8pp   Harness effect Model effect   Droid Cursor OpenClaw ALE-Claw Codex   Claude Code   ALE-Claw Cursor   Grok 4.3 MiniMax M2.7   MIMO v2.5 Qwen3.6 Plus Kimi K2.6 GLM 5.1 Qwen3.7 Max DeepSeek V4 Pro Opus 4.6 Gemini 3.1 Pro GPT-5.4 GPT-5.5   Figure 12: Model choice vs. harness choice. Each dot is one configuration; the vertical bracket shows the full range of overall pass rates. Varying the backbone model under a fixed harness (OpenClaw, 12 models) produces a 16.8 pp spread, roughly 3\u00d7 the spread observed when varying the harness under a fixed backbone (4.9\u20137.2 pp).",
+        "score": 0.5440574848335835,
+        "source": "144 - Agents' Last Exam.pdf",
+        "page": 36
+      },
+      {
+        "text": "A natural question raised by Table 1 is whether performance differences are driven primarily by the choice of foundation model or the choice of agent harness. Figure 12 isolates the two factors. Under a fixed OpenClaw harness, swapping the backbone model produces an overall pass-rate spread of 16.8 percentage points (from 4.3% for Grok 4.3 to 21.1% for GPT-5.5). Under a fixed backbone, swapping the harness yields a much narrower spread: 4.9 pp when the backbone is GPT-5.5 (five harnesses, 19.1\u201324.0%) and 7.2 pp when the backbone is Claude Opus 4.7 (three harnesses, 13.2\u201320.4%).   The pattern is consistent across both backbone choices: among the competitive harnesses evaluated here, engineering differences in prompting strategy, tool routing, and context management account for only a modest share of overall performance variation.",
+        "score": 0.543456086790151,
+        "source": "144 - Agents' Last Exam.pdf",
+        "page": 36
+      },
+      {
+        "text": "Configurable harnesses are averaged over 106 tasks and 8 model backends. Codex is evaluated on the same task suite but reported separately as a model-bound coding agent. Higher is better for Score, Completion, Security, Tool Use, Consistency, and Robustness; lower is better for Tokens and Turns.   4 Experiments   We evaluate Harness-Bench as a diagnostic protocol for model\u2013harness configurations. Rather than isolating individual harness mechanisms, we measure complete harness configurations under shared external task conditions and interpret the results as descriptive benchmark measurements under this protocol.   4.1 Setup   Harness-Bench contains 106 tasks. Our main evaluation uses 6 configurable harnesses and 8 API model backends, forming a full factorial matrix over tasks, models, and harnesses. The complete list of harnesses and model backends is provided in Appendix B. This matrix produces 5,088 execution trajectories. We additionally evaluate Codex as a model-bound coding agent under its default model configuration, adding 106 trajectories. We report Codex separately because it does not expose the same configurable model-backend interface as the other harnesses. Overall, our experiments analyze 5,194 trajectories.   Each trajectory corresponds to one complete task attempt under a fixed task, model backend, and harness configuration. For each harness, we start from its default configuration and enable only the permissions and tools required to complete the task suite.",
+        "score": 0.5385546492554322,
+        "source": "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+        "page": 6
+      }
+    ],
+    "sources": [
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+      "144 - Agents' Last Exam.pdf",
+      "144 - Agents' Last Exam.pdf",
+      "146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:07.742926+00:00"
+}

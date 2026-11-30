@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S056",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper \"Sufficient Context: A New Lens on Retrieval Augmented Generation Systems\", by how many percentage points does the selective generation method improve the fraction of correct answers among times the model responds for Gemini, GPT, and Gemma?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.841,
+  "response": {
+    "id": "chatcmpl-7c024d26-a947-4bc4-8ec5-61cd2cb03e57",
+    "object": "chat.completion",
+    "created": 1795685171,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The selective generation method improves the fraction of correct answers by up to 2\u201310% for Gemini, GPT, and Gemma."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1586,
+      "completion_tokens": 29,
+      "total_tokens": 1615
+    },
+    "contexts": [
+      {
+        "text": "Context   0 20 40 60 80 100 Coverage (%)   60   70   80   90   100 GPT 4o - Musique P(Correct) P(Correct) + Suff. Context   0 20 40 60 80 100 Coverage (%)   0   20   40   60   80   100 Gemma 27B - Musique P(True) P(True) + Suff. Context   Figure 4: Selective Generation: Coverage vs. Selective Accuracy. For selective generation, we use a linear combination of sufficient context and self-rated confidence (purple) or confidence alone (gray). The x-axis shows coverage (% of questions answered); the y-axis shows accuracy at each coverage (# correct / # answered). The combined approach matches or outperforms the baseline confidence-only method, especially on HotpotQA, where our method improves accuracy for most coverages. For Gemma 27B on Musique, the methods are identical (coeff. for stuff. context is 0).   inputs could encourage the model to abstain instead of hallucinating. We also consider multiple models (Llama 3.1 8B and Mixtral 3 7B) and multiple settings, such as only changing the answers when the example has insufficient context. We present full details in Appendix B.1.",
+        "score": 0.6761396738192997,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 10
+      },
+      {
+        "text": "At inference time, we use the logistic regression model scores to threshold the outputs, abstaining when the score is below a chosen threshold as in Joren et al. (2024). We measure the added value for selective accuracy of the sufficient context signal (purple line in Figure 4) by comparing it with the model self-rated confidence alone (gray line).   Results. We find that our approach leads to a better selective accuracy-coverage trade-off compared to using model confidence alone. In particular, see gains of over 10% for Gemma 27B on HotpotQA in the highest accuracy regions, and gains of over 5% for Gemini 1.5 Pro on the same dataset near the 70% coverage region. These gains are less pronounced on datasets with lower overall accuracy, such as when using Gemma 27B on Musique. In this scenario, the low overall performance (18.4%) likely means that most of the predictive gains are seen by using the self-rated confidence to predict errors for the majority of samples. As a result, there is no added benefit from the sufficient context signal.   Discussion. As expected, we see a downward trend in which higher coverage leads to lower selective accuracy for both methods. We conclude that the selective generation mechanism with sufficient context has an added benefit for accuracy-coverage trade-offs compared to self-rated confidence alone.",
+        "score": 0.6402703534142281,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 9
+      },
+      {
+        "text": "As expected, we see a downward trend in which higher coverage leads to lower selective accuracy for both methods. We conclude that the selective generation mechanism with sufficient context has an added benefit for accuracy-coverage trade-offs compared to self-rated confidence alone. As a prerequisite for our method, models should have a non-trivial accuracy on sufficient and insufficient context instances. Then, intuitively, we can prioritize answering questions the model is likely to get right before those the model struggles with. While ordering examples is impossible in real settings, we can estimate a coverage level and use a threshold to choose when to answer.   5.2 FINE-TUNING   We also consider fine-tuning models to increase their ability to abstain instead of outputting an incorrect answer. To do so, we train the models with some examples that contain \u201cI don\u2019t know\u201d instead of their original ground truth answer. The intuition here is that training explicitly on such   9Published as a conference paper at ICLR 2025   0 20 40 60 80 100 Coverage (%)   60   70   80   90   100   Se le   ct iv   e Ac   cu ra   cy (%   )   Gemini 1.5 Pro - HotpotQA P(Correct) P(Correct) + Suff.",
+        "score": 0.6166098976577469,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 9
+      },
+      {
+        "text": "To summarize, our main contributions are   1. We define the notion of sufficient context, unifying existing work on relevance for RAG systems. Then, we design a sufficient context autorater (achieving 93% accuracy), enabling us to label instances scalably and to analyze model responses with or without sufficient context.   2. Our analysis leads to several new findings about retrieval-augmented model performance. One takeaway is that SOTA LLMs output correct responses 35\u201362% of the time with insufficient context. Hence, intervention strategies to increase accuracy should not solely rely on sufficiency.   3. Building on our findings above, we develop an efficient and general method for selective generation, using both confidence and sufficient context signals. Our method improves the fraction of correct answers (among total model responses) by up to 2\u201310% for Gemini, GPT, and Gemma.   2 RELATED WORK   Many papers have shown that reaping the benefits of RAG (e.g., better factuality) will require a deeper understanding of how LLMs respond to variations in the queries and provided context (Asai et al., 2024; Fan et al., 2024; Ram et al., 2023; Rau et al., 2024). We review two main areas. First, much work has evaluated RAG systems with poor retrieval, uncovering cases where LLMs are led astray by irrelevant context.",
+        "score": 0.5840793649787918,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 2
+      },
+      {
+        "text": "Finally, we demonstrated a general-purpose selective generation method, which applies to Gemini, GPT, and Gemma, and can reduce hallucinations by 2\u201310% on queries that the model answers.   Limitations. Our analysis focuses on QA datasets, but summarization tasks also utilize context, which may or may not be sufficient. For example, models may behave differently on the prompt \u201cSummarize the reviews of 5-star hotels in Mallorca\u201d depending on whether the context mentions the hotel reviews, whether they are for 5-star hotels, etc. Another shortcoming is an exploration of how often different retrieval methods lead to sufficient context. Also to achieve the best performance, we could have used our autorater to iteratively judge whether to retrieve more or answer the question.   Future Work. One direction is a fine-grained sufficient context autorater, which outputs a score instead of a binary label. This could be useful for ranking contexts after the retrieval step. Another direction is to extend the definition of sufficient context to multi-modal RAG settings, such as for visual QA (images) or document QA (pdf files).",
+        "score": 0.5830662732806899,
+        "source": "029 - Sufficient Context.pdf",
+        "page": 10
+      }
+    ],
+    "sources": [
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf",
+      "029 - Sufficient Context.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:11.974290+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S042",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper 'Emergence of human-like polarization among large language model agents', what does the 29.1% statistic reveal about the formation of echo chambers among the simulated agents?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.686,
+  "response": {
+    "id": "chatcmpl-b0b6a7bc-7cba-451b-9355-78c8eb1ef3cd",
+    "object": "chat.completion",
+    "created": 1795685166,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1805,
+      "completion_tokens": 7,
+      "total_tokens": 1812
+    },
+    "contexts": [
+      {
+        "text": "The number of agents is 1000. b, Evolution of social networks among LLM agents, where agents with similar opinions are more likely to interact with one another, exhibiting the tendency toward homophilic clustering. Each network visualization corresponds to the circled points in (a). c, Behavioural patterns consistent with the echo chamber effect, where exposure to more radical homophilic interactions is associated with higher polarization levels. d, Behavioural patterns consistent with the backfire effect, where interactions with agents holding opposing opinions are associated with increased polarization. In (c, d), bars represent the average, and error bars represent the corresponding 95% confidence intervals (CIs). Sample sizes, corresponding to the number of agent interactions, for bars in (c) are 3680, 4212, 3962, 494, 761, 1315, 170, 1466, and 246. Sample sizes in (d) are 630, 706, 523, 27, 27, 41, 45, 65, and 22. e-g, Effects of individual-level behavioural tendencies related to selective exposure, confirmation bias, and elite signaling. In (e-g), bars show average levels of polarization in the last five timesteps (n = 5, corresponding to five timestep-level polarization values computed from all agents\u2019 opinions), and error bars show the corresponding 95% CIs.",
+        "score": 0.5627680573112364,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 19
+      },
+      {
+        "text": "Emergence of polarization in networks of large language model agents Jinghua Piao1+, Zhihong Lu1+, Chen Gao1, Fengli Xu1, Qinghua Hu2, Fernando P. Santos3*, Yong Li1*, and James Evans4,5*   1Department of Electronic Engineering, Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, P. R. China 2College of Intelligence and Computing, Tianjin University, Tianjin, P. R. China 3Informatics Institute, University of Amsterdam, Amsterdam, the Netherlands 4Knowledge Lab, University of Chicago, Chicago, U.S.A 5Santa Fe Institute, Santa Fe, U.S.A. *To whom correspondence should be addressed; Email: f.p.santos@uva.nl, liyong07@tsinghua.edu.cn, jevans@uchicago.edu. +Jinghua Piao and Zhihong Lu contribute equally to this work.   ABSTRACT   Rapid advances in large language models (LLMs) have not only empowered autonomous agents to generate social networks, communicate, and form shared and diverging opinions on political issues, but have also begun to play a growing role in shaping human political deliberation. Our understanding of their collective behaviours and underlying mechanisms remains incomplete, however, posing unexpected risks to human society.",
+        "score": 0.5605355385881335,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "% CI = [0.021,0.059]. In this synthetic testbed, individual-level strategies are associated with larger observed reductions in polarization than network-level interventions.   20/72Supplementary information for Emergence of polarization in networks of large language model agents Jinghua Piao1,+, Zhihong Lu1,+, Chen Gao1, Fengli Xu1, Qinghua Hu2, Fernando P. Santos3,\u2217, Yong Li1,\u2217, and James Evans4,5,\u2217   1Department of Electronic Engineering, Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, P. R. China   2College of Intelligence and Computing, Tianjin University, Tianjin, P. R. China 3Informatics Institute, University of Amsterdam, Amsterdam, the Netherlands 4Knowledge Lab, University of Chicago, Chicago, U.S.A. 5Santa Fe Institute, Santa Fe, U.S.A. \u2217Correspondence: f.p.santos@uva.nl, liyong07@tsinghua.edu.cn, jevans@uchicago.edu. +Jinghua Piao and Zhihong Lu contributed equally to this work.Contents   1 Supplementary Methods: A Networked System of Large Language Model Agents 23 1.1 System Description . . . . . . . . . . . . . . . .",
+        "score": 0.5590136483272655,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 20
+      },
+      {
+        "text": "In particular, we calculate the average opinions of each agent\u2019s neighbors to quantify the relative levels of radicalization between the agent and its neighbors (see details in Method M5). Focusing on the interactions between homophilic agents (Figure 3c), we observe that exposure to more radical agents significantly increases the level of polarization (two-sided Student\u2019s t-tests, partisan alignment t(169) = 16.80, p \u226a .001, Cohen\u2019s d = 1.288, 95% CI = [0.633,0.802], gun control t(1465) = 19.37, p \u226a .001, Cohen\u2019s d = 0.506, 95% CI = [0.209,0.256], and abortion ban t(245) = 13.99, p \u226a .001, Cohen\u2019s d = 0.892, 95% CI = [0.447,0.594]). This indicates that LLM agents exhibit behavioural patterns consistent with the echo chamber effect. On the other hand, despite homophilic interactions representing the majority (54.8%-82.2%), agents still retain a small chance of encountering those with opposing opinions (7.4%-10.2%). Nevertheless, these interactions with opposing agents do not consistently reduce the polarization level as expected (Figure 3d).",
+        "score": 0.5581814770109512,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 4
+      },
+      {
+        "text": "4.033, 95% CI = [0.022,0.042], and (f) t(10) = 4.02, p = .002 < .01, Cohen\u2019s d = 2.324, 95% CI = [0.051,0.177], t(10) = 4.78, p < .001, Cohen\u2019s d = 2.760, 95% CI = [0.021,0.059]. In this synthetic testbed, individual-level strategies are associated with larger observed reductions in polarization than network-level interventions.   20/72Supplementary information for Emergence of polarization in networks of large language model agents Jinghua Piao1,+, Zhihong Lu1,+, Chen Gao1, Fengli Xu1, Qinghua Hu2, Fernando P. Santos3,\u2217, Yong Li1,\u2217, and James Evans4,5,\u2217   1Department of Electronic Engineering, Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist), Beijing, P. R. China   2College of Intelligence and Computing, Tianjin University, Tianjin, P. R. China 3Informatics Institute, University of Amsterdam, Amsterdam, the Netherlands 4Knowledge Lab, University of Chicago, Chicago, U.S.A. 5Santa Fe Institute, Santa Fe, U.S.A.",
+        "score": 0.5398181637062047,
+        "source": "176 - Emergence of human-like polarization among large language model agents.pdf",
+        "page": 20
+      }
+    ],
+    "sources": [
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf",
+      "176 - Emergence of human-like polarization among large language model agents.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:06.046248+00:00"
+}

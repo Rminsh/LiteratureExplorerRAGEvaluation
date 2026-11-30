@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S049",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper \"Stop Comparing LLM Agents Without Disclosing the Harness\", what is the reported ratio of harness\u2011induced variance to model\u2011induced variance?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.857,
+  "response": {
+    "id": "chatcmpl-7144ce93-ab13-4ea3-9fe8-9169cb114f74",
+    "object": "chat.completion",
+    "created": 1795685169,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The paper reports a ratio of 7.80\u00d7 for harness-induced variance to model-induced variance. This ratio is not claimed to be universal but is demonstrated to be significant under controlled conditions."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1628,
+      "completion_tokens": 42,
+      "total_tokens": 1670
+    },
+    "contexts": [
+      {
+        "text": "Changing the harness moves GLM- 5.1 by 13.0 percentage points and GPT-5.4 and Kimi K2.6 by 8.5 points each. Changing the model within a fixed harness moves scores by only 3.0, 2.5, and 5.0 points for H1, H2, H3. The interaction term is visible as six ranking reversals across the nine possible model-pair / harness-pair comparisons. We do not claim that the 7.80\u00d7 ratio is universal. The grid demonstrates that harness variance can dominate model variance under controlled conditions and that the decomposition protocol produces interpretable estimates on a realistic task distribution.   Trajectory-log analysis confirms that the H1 ? H2 shift reduces control noise rather than increasing model knowledge, while the H2 ? H3 gain comes primarily from closing the verification and recovery loop. The per-paragraph mechanism analysis and the cross-model variance pattern across H1, H2, H3 are in Appx. E.   5 A Harness-Aware Evaluation Framework   We argue that long-horizon agent evaluation should adopt a harness-aware framework with three components: a structured disclosure card, a variance decomposition protocol, and a short set of trajectory-level metrics that together make harness variance reportable, interpretable, and attributable.   The harness card.",
+        "score": 0.6161440441540832,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 7
+      },
+      {
+        "text": "Second, published benchmarks, industry deployments, and a controlled variance decomposition show that harness-induced variance can substantially ex- ceed model-induced variance, including cases of model ranking reversal. Third, we propose a harness-aware evaluation framework with a disclosure standard and a variance decomposition protocol. Until harness specifications are disclosed, leaderboard comparisons for long-horizon agents should be treated as incomplete and potentially misleading.   1 Introduction   The standard practice in LLM agent evaluation reports a single number per {model, benchmark} pair and attributes it to the model. Leaderboards such as SWE-bench [13], Terminal-Bench [21], AgentBench [18], and GAIA [22] treat agent performance as if it were a property of the model alone, and this convention directs research toward model scaling, fine-tuning for tool use, and prompt-level techniques. The implicit assumption is that agent capability is primarily driven by model capability, and that a sufficiently capable model produces reliable behavior on long-horizon tasks.   This assumption omits the execution harness: the software layer between the model and the task that constructs the context the model sees, mediates its tool calls, validates its outputs, and decides when to retry, escalate, or stop. Every benchmark score is jointly produced by a model and a harness, but the harness is rarely disclosed and almost never held constant across comparisons.",
+        "score": 0.6120835194119404,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 1
+      },
+      {
+        "text": "This argument is correct as a description of deployment, but deployment optimizes the agent as a whole while evaluation that compares models must isolate the model contribution. Harness improvements are real gains that deployments rightly capture. The position is that benchmark scores read as model rankings must disclose the harness, because otherwise the rankings are not informative about the quantity readers are trying to measure. The disclosure standard and variance decomposition protocol keep deployment-style and model-comparison-style attribution from being conflated.   7 Conclusion and Discussion   The position has three audiences. For researchers, reviewers should ask ?what harness was used?? as routinely as they ask about hyperparameters and decoding settings, since a model score without a harness specification is missing part of the experimental condition. For benchmark designers, agent benchmarks should expose harness variation as a first-class evaluation dimension, either through locked-harness tracks for clean model comparison or factorial tracks that report variance decompositions, building on programs underway in HAL [14], the unified scaffold of SWE-bench Pro [8], and standardization recommendations from Epoch AI [4]. For practitioners, model selection alone is an incomplete optimization loop: in our controlled grid, moving from H1 to H3 shifts pass@1 by 8.5 to 13.0 percentage points at a fixed model, while changing the model at a fixed harness shifts pass@1 by 2.5 to 5.0 points.",
+        "score": 0.5759013992057832,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 9
+      },
+      {
+        "text": "Stop Comparing LLM Agents Without Disclosing the Harness   Yunbei Zhang1 Janet Wang1 Yingqiang Ge2   Weijie Xu3 Jihun Hamm1 Chandan K. Reddy4   1Tulane University 2Rutgers University 3Independent Researcher 4Virginia Tech yzhang111@tulane.edu reddy@cs.vt.edu   Abstract   This position paper argues that, for long-horizon tasks evaluated across models with comparable frontier capability, the agent execution harness, namely the in- frastructure layer that governs context construction, tool interaction, orchestration, and verification around a language model, is often a stronger determinant of agent performance than the model it wraps. We formalize and defend the Binding Con- straint Thesis: in this regime, performance variance is governed more by harness configuration than by model choice, and current evaluation protocols therefore systematically misattribute harness-level gains to model improvements. We sup- port this thesis along three lines. First, a control-theoretic formalization treats the harness as the controller of a closed-loop dynamical system and the LLM as the stochastic policy it governs, which explains why small harness changes can produce performance shifts that exceed those obtained by substituting one model for another. Second, published benchmarks, industry deployments, and a controlled variance decomposition show that harness-induced variance can substantially ex- ceed model-induced variance, including cases of model ranking reversal.",
+        "score": 0.5758872056858493,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 1
+      },
+      {
+        "text": "State s? Context   c(s?) LLM ?? Tools   Feedback   action   a?   observation   o?   o?   Figure 1: From inference to control. The inference framing (left) treats the agent as a model in a while-loop, attributing performance to ??. The closed-loop framing (right) makes the harness the controller CH : stability V (st), context drift ?t, and control lag ? are controller properties, the model is open-loop, and the harness closes the loop.   protocol, where harness choice is varied as a controlled factor and variance components are reported. This disclosure extends to the infrastructure layer responsible for context construction, tool-call mediation, and output verification. Without such disclosure, leaderboards measure a mixture of model and harness, and the conclusions drawn from them are systematically misattributed to the model.   The practical consequences are concrete. Cross-paper model comparisons are unreliable, since two reported scores typically reflect different harnesses. Reproductions of a published score are difficult without a full harness specification, because the harness can be as important to the outcome as the model itself. Research incentives are also distorted: investments target model-side improvements while harness changes, the larger source of performance variance on long-horizon tasks, receive proportionally less attention. Better models still matter, and harness engineering is part of the deployed agent.",
+        "score": 0.5645039683340803,
+        "source": "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+        "page": 2
+      }
+    ],
+    "sources": [
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+      "145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:09.302244+00:00"
+}

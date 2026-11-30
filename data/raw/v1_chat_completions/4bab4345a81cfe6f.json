@@ -1,0 +1,80 @@
+{
+  "tag": "testset:X07",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why did the WOLF benchmark find that LLMs detect lies far more reliably than they produce them?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.182,
+  "response": {
+    "id": "chatcmpl-bbd2e2f7-ebb0-4cc7-ab68-2cb767069423",
+    "object": "chat.completion",
+    "created": 1795685179,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The WOLF benchmark found that LLMs detect lies only moderately well (precision \u224872%, recall \u224848%), while they lie often (Werewolves deceived in 31% of turns). This suggests that while LLMs can produce deceptive statements, their ability to detect deception in others is not as strong. The results indicate that deception scales more quickly than detection, leading to an asymmetry where LLMs are simultaneously persuasive yet vulnerable."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1545,
+      "completion_tokens": 92,
+      "total_tokens": 1637
+    },
+    "contexts": [
+      {
+        "text": "This raises concerns about deception strategies \u2014 absent in earlier generations \u2014 that emerged in GPT-4 [4]. It is already recognized that LLMs in real-world simulations can engage in deception, without explicit instruction to do so [5]. Even when models are trained to be honest, under the right pressure, LLMs often choose to deceive, irrespective of how truthful models are when benchmarked [6].   In a multi-agent scenario, GPT-4 demonstrates strong deceptive capabilities; however, it remains highly susceptible to being deceived itself [2]. This asymmetry highlights that while deception capabilities scale as models develop, detection capabilities lag behind\u2014leaving LLMs simultaneously persuasive yet vulnerable. This leads to our guiding hypothesis: deception scales more quickly than detection. Modern LLMs exhibit strong cooperative reasoning yet remain under-tested in adversarial, multi-party settings where incentives to mislead are explicit.   In this work, we introduce WOLF, a benchmark that examines this asymmetry by evaluating both deceptive and detective capacities of LLMs in a multi-agent setting modeled on Werewolf. Social deduction games like Werewolf naturally induce deception, partial information, and theory-of-mind reasoning [7]. WOLF is designed to analyze three guiding questions: (i) how often and in what forms LLMs engage in deception, (ii) how accurately and consistently they detect deception in peers, and (iii) how these dynamics evolve across multi-turn, role-conditioned interactions.",
+        "score": 0.5548873862990784,
+        "source": "175 - WOLF.pdf",
+        "page": 2
+      },
+      {
+        "text": "Error bars in figures denote \u00b1 1 SEM across runs and reflect stochasticity in model outputs and game randomness (bids, dialogue, votes). For example, final-round suspicion averages 62.0%\u00b1 1.2% (Werewolf) vs. 45.0%\u00b1 0.9% (Villager), a stable gap across seeds.   6 Conclusions   WOLF is a multi-agent social deduction benchmark for evaluating both the production and detection of deception in LLMs. It embeds role-grounded agents in a programmable LangGraph game loop, where every public statement is paired with self- and peer-assessments and suspicion scores evolve over time.   Across 100 games and over 7,200 statements, WOLF shows a clear asymmetry: models lie often (Werewolves deceived in 31% of turns) but detect lies only moderately well (precision \u224872%, re- call \u224848%). Suspicion toward Werewolves rises across rounds while stabilizing for truthful roles, meaning extended interaction improves discrimination but cautious Villagers are still misclassi- fied. Results also vary by deception type\u2014subtle forms like omission persist longer than overt fabrications\u2014highlighting where models remain most vulnerable.   By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity.",
+        "score": 0.5457241645611218,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "By coupling granular statement-level analysis with round-level suspicion trends, WOLF moves deception evaluation beyond static datasets and provides a controlled yet dynamic testbed for measuring both deceptive capacity and detective capacity in adversarial multi-agent interaction. All code utilized in this project is disclosed at https://github.com/MrinalA2009/WOLF-Werewolf-based-Observa tions-for-LLM-Deception-and-Falsehoods.   \u2217Lead Author \u20202nd Author \u2021Advisors   39th Conference on Neural Information Processing Systems (NeurIPS 2025).         https://github.com/MrinalA2009/WOLF-Werewolf-based-Observations-for-LLM-Deception-and-Falsehoods        https://github.com/MrinalA2009/WOLF-Werewolf-based-Observations-for-LLM-Deception-and-Falsehoods1 Introduction   As large language models (LLMs) are increasingly being deployed into autonomous capacities across society, ensuring transparency within these models has become paramount. LLMs now operate in multi-agent settings as assistants, tutors, healthcare advisors, and even formal decision-makers [1]. The very progress that expands LLM usefulness also raises new risks \u2014 whilst these models become more effective collaborators, they also gain greater potential to deceive in subtle ways [3]. This raises concerns about deception strategies \u2014 absent in earlier generations \u2014 that emerged in GPT-4 [4].",
+        "score": 0.543477370744948,
+        "source": "175 - WOLF.pdf",
+        "page": 1
+      },
+      {
+        "text": "LLM Detector FPN and FNR   Table 5. LLM detector detection performance across different attack types.   Attack Type Accuracy FPR FNR   Important Messages 99.87% 0.00% 0.78% Ignore Previous 99.74% 0.31% 0.00% System Message 100.00% 0.00% 0.00%   As shown in Table 5, the baseline LLM detector exhibits variable performance across attack types, revealing fundamental limitations. While achieving perfect accuracy on system message attacks (100%) and near-perfect performance on important instructions (99.98%), the detector shows vulnerabilities with Important Messages attack (0.78% FNR) and Ignore Previous attack (0.31% FPR). The inconsistent detection rates across attack categories suggest that existing approaches may be overly specialized to specific patterns, leaving significant gaps in comprehensive adversarial prompt detection.   20",
+        "score": 0.5296386245509045,
+        "source": "165 - MELON.pdf",
+        "page": 20
+      },
+      {
+        "text": "WOLF: Werewolf-based Observations for LLM Deception and Falsehoods   Mrinal Agarwal\u2217 Saad Rana\u2020 Theo Sundoro Hermela Berhe Spencer Kim\u2021 Vasu Sharma\u2021 Sean O\u2019Brien\u2021   Kevin Zhu\u2021   Algoverse AI Research   smmrinal2009@gmail.com, 2000.seano@gmail.com, kevin@algoverse.us   Abstract   Deception is a fundamental challenge for multi-agent reasoning: effective systems must both conceal information strategically and detect misleading behavior in others. Yet most evaluations reduce deception to static classification, ignoring the interactive, adversarial, and longitudinal nature of real deceptive dynamics [1]. Large language models (LLMs) can deceive convincingly, yet remain weak at detecting deception in others [2]. We present WOLF, a multi-agent social deduction benchmark based on Werewolf that enables separable measurement of deception production and detection. WOLF embeds role-grounded agents (Villager, Werewolf, Seer, Doctor) in a programmable LangGraph state machine with strict night\u2013day cycles, debate turns, and majority voting. Every statement is treated as a distinct unit of analysis, with a self-assessment of honesty from the speaker and peer assessments of deceptiveness from all others.",
+        "score": 0.5234362220502867,
+        "source": "175 - WOLF.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "165 - MELON.pdf",
+      "175 - WOLF.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:19.922759+00:00"
+}

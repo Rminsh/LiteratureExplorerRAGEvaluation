@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S052",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the paper 'More Agents Is All You Need', what scaling behavior is observed for large language models when using the Agent Forest method?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.86,
+  "response": {
+    "id": "chatcmpl-6ec2f196-e197-4d35-9dfd-054f1cf8583d",
+    "object": "chat.completion",
+    "created": 1795685170,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The paper 'More Agents Is All You Need' observes that the performance of large language models (LLMs) scales with the number of agents instantiated using the Agent Forest method, which involves a sampling-and-voting approach. This scaling behavior is found to be particularly effective for more difficult tasks and weaker models."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1669,
+      "completion_tokens": 63,
+      "total_tokens": 1732
+    },
+    "contexts": [
+      {
+        "text": "Published in Transactions on Machine Learning Research (10/2024)   More Agents Is All You Need   Junyou Li\u2217 junyouli@tencent.com Tencent   Qin Zhang\u2217 adrienzhang@tencent.com Tencent   Yangbin Yu yangbinyu@tencent.com Tencent   Qiang Fu leonfu@tencent.com Tencent   Deheng Ye\u2020 dericye@tencent.com Tencent   Reviewed on OpenReview: https: // openreview. net/ forum? id= bgzUSZ8aeg   Abstract   We find that, simply via a sampling-and-voting method, the performance of large language models (LLMs) scales with the number of agents instantiated. Also, this method, termed as Agent Forest, is orthogonal to existing complicated methods to further enhance LLMs, while the degree of enhancement is correlated to the task difficulty. We conduct comprehensive experiments on a wide range of LLM benchmarks to verify the presence of our finding, and to study the properties that can facilitate its occurrence. Our code is publicly available at: https://github.com/MoreAgentsIsAllYouNeed/AgentForest.   1 Introduction   Although large language models (LLMs) demonstrate remarkable capabilities in variety of applications (Zhao et al., 2023), such as language generation, understanding, and reasoning, they struggle to provide accurate answers when faced with complicated tasks.",
+        "score": 0.6609436571794746,
+        "source": "002 - More Agents Is All You Need.pdf",
+        "page": 1
+      },
+      {
+        "text": "Towards a Science of Scaling Agent Systems Yubin Kim1,3,?, Ken Gu1, Chanwoo Park3, Chunjong Park2, Samuel Schmidgall2, A. Ali Heydari1, Yao Yan1, Zhihan Zhang1, Yuchen Zhuang2, Yun Liu1, Mark Malhotra1, Paul Pu Liang3, Hae Won Park3, Yuzhe Yang1, Xuhai Xu1, Yilun Du1, Shwetak Patel1, Tim Althoff1, Daniel McDuff1,? and Xin Liu1,? 1Google Research, 2Google DeepMind, 3Massachusetts Institute of Technology, ?Corresponding Author   Agents, language model-based systems capable of reasoning, planning, and acting are widely adopted in real-world tasks, yet how their performance changes as these systems scale across key dimensions remains underexplored. We introduce quantitative scaling principles for agent systems as a predictive model, capturing how performance varies with coordination, model capability, and measurable system and task factors. Across 260 configurations spanning six agentic benchmarks, five canonical architectures (Single-Agent and four Multi-Agent: Independent, Centralized, Decentralized, Hybrid), and three LLM families, we perform controlled evaluations standardizing tools, prompts, and compute to isolate architectural effects. The resulting model achieves a cross-validated ?2=0.373 across all six benchmarks (?",
+        "score": 0.5627110726308197,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 1
+      },
+      {
+        "text": "Additionally, the experimental results indicate that there are greater performance improvements when addressing difficult tasks and when using weaker models. To understand the reasons behind these performance improvements, we analyze the influence of problem difficulty on the effectiveness of our method. We classify difficulty into three dimensions: the inherent difficulty, the length of reasoning steps, and the prior probability of the correct answer. Through a series of experiments, we adjust these dimensions and observe their effects independently. We observe and summarize a few properties, based on which, we further develop optimization strategies that can intrigue the power of \u201cMore Agents\u201d.   Our contributions are summarized as follows:   2Published in Transactions on Machine Learning Research (10/2024)   \u2022 We present the first systematic study on the scaling property of raw agents instantiated by LLMs. We find that the performance scales with the increase of agents, using the simple(st) way of sampling and voting.   \u2022 We explore the compatibility of our method with existing complicated methods that stimulate the potential of LLMs, revealing that our method can enhance these methods to achieve further performance improvements.",
+        "score": 0.5546385127138423,
+        "source": "002 - More Agents Is All You Need.pdf",
+        "page": 2
+      },
+      {
+        "text": "Similarly, When the ensemble size scales up to 15 and 20, Llama2-70B and GPT-3.5-Turbo achieve comparable accuracy with their more powerful counterparts. The error bars represent the standard error.   lead to a performance gain. We realize that the LLM performance may likely be improved by a brute-force scaling up of the number of agents instantiated. However, since the scaling property of \u201craw\u201d agents is not the focus of these works, the scenarios/tasks and experiments considered are limited. So far, there lacks a dedicated in-depth study on such a phenomenon. Hence, a natural question arises: Does this phenomenon generally exist?   To answer the research question above, we conduct the first comprehensive study on the scaling property of LLM agents. To dig out the potential of multiple agents, we propose to use a simple(st) sampling-and-voting method, which involves two phases. First, the query of the task, i.e., the input to an LLM, is iteratively fed into a single LLM, or a multiple LLM-Agents collaboration framework, to generate multiple outputs. Subsequently, majority voting is used to determine the final result. The procedure is inspired by that of the CoT-SC, but it does not rely on designing complex CoT paths. In fact, it can be used as a plug-in to further enhance CoT-based methods, as will be shown in our evaluations.",
+        "score": 0.5390174260030841,
+        "source": "002 - More Agents Is All You Need.pdf",
+        "page": 2
+      },
+      {
+        "text": "65] 50 [30, 70] gpt-5-nano 25 [10, 45] 20 [5, 40] 25 [10, 45] 20 [5, 40] 30 [10, 50] gpt-5-mini 30 [10, 50] 15 [0, 30] 30 [10, 50] 20 [5, 40] 45 [25, 65] gpt-5 30 [10, 50] 45 [25, 65] 45 [25, 65] 50 [30, 70] 45 [25, 65] claude-sonnet-4 25 [10, 45] 25 [5, 45] 35 [15, 55] 25 [10, 45] 35 [15, 55] claude-sonnet-4-5 60 [40, 80] 45 [25, 65] 40 [20, 60] 50 [30, 70] 40 [20, 60]   43Towards a Science of Scaling Agent Systems   Figure 6 | Agent scaling dynamics across model capability. Performance across six benchmarks show best-performing multi-agent system versus single-agent baselines by Intelligence Index.",
+        "score": 0.5344741077595773,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 43
+      }
+    ],
+    "sources": [
+      "002 - More Agents Is All You Need.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "002 - More Agents Is All You Need.pdf",
+      "002 - More Agents Is All You Need.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:10.169017+00:00"
+}

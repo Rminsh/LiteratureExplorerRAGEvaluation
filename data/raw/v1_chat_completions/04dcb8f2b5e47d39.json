@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S040",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "According to the Claudini paper, what threat model and assumptions does Claudini assume when generating adversarial attacks?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.96,
+  "response": {
+    "id": "chatcmpl-6a3d7fda-7f65-4fa4-8891-06fc1734a092",
+    "object": "chat.completion",
+    "created": 1795685165,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Claudini operates under the same threat model and assumptions as these methods: white-box gradient access to the target and a token-forcing objective."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1673,
+      "completion_tokens": 31,
+      "total_tokens": 1704
+    },
+    "contexts": [
+      {
+        "text": "Claude (orange): best loss achieved by Claude-designed optimizer variants (100 trials). Vertical ticks at trials 19 and 64 show where we switched target model during the autoresearch run. Claude methods consistently outperform Optuna-tuned baselines, reaching 10\u00d7 lower loss by version 82.   supplies Claudini\u2019s baselines; the methods split into discrete coordinate descent (e.g., I-GCG [31], TAO [59], MAC [61]), continuous relaxations (GBDA [17], PGD [14], ADC [22]), and gradient-free search [2, 49]. Claudini operates under the same threat model and assumptions as these methods: white-box gradient access to the target and a token-forcing objective.   A complementary line of research uses an LLM as the attacker [45], generating natural-language jailbreaks via iterative refinement, persuasion, or multi-turn dialog steering. PAIR [10] and TAP [36] established the iterative-refinement template, with more recent variants relying on agentic loops [44, 47, 60, 19]. In all these settings the LLM is the attacker, producing adversarial content directly, in contrast to the autoresearch setting where the LLM writes the attack algorithm.   Adaptive Attacks. More broadly, adversarial-ML methodology has converged on the principle that defenses must be evaluated against attacks tailored to them.",
+        "score": 0.5414187952291217,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 3
+      },
+      {
+        "text": "Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs   Alexander Panfilov\u22171,2,3 Peter Romov\u2217 4 Igor Shilov\u2217 4   Yves-Alexandre de Montjoye\u2020 4 Jonas Geiping\u2020 2,3 Maksym Andriushchenko\u2020 2,3   1MATS 2ELLIS Institute T\u00fcbingen & Max Planck Institute for Intelligent Systems 3T\u00fcbingen AI Center 4Imperial College London   Abstract   We show that AI agents are capable of discovering novel algorithms for adversarial attacks against LLMs, advancing the state of the art on white-box jailbreaking and prompt injection evaluations. We deploy frontier agents, such as Claude Code and Codex, in an autoresearch loop with access to a library of 30+ prior methods and an evaluation script with a fixed compute budget. We show this pipeline to be effective in jailbreaking OpenAI\u2019s GPT-OSS-Safeguard-20B and in prompt injections against Meta-SecAlign-70B, an adversarially robust model. For GPT-OSS-Safeguard, the best agent-discovered method achieves up to 80% attack success rate on CBRN queries, compared to <50% for existing methods.",
+        "score": 0.5283917212788295,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 1
+      },
+      {
+        "text": "We deploy agents on a compute cluster with unrestricted permissions, including the ability to submit GPU jobs. The approach is inspired by Karpathy\u2019s autoresearch [28], which demonstrated that an AI coding agent can autonomously iterate on ML training code, progressively improving model performance. Unless otherwise specified, we perform most experiments using Claude Opus 4.6 with a Claude Code CLI [3]. As such, we refer to this pipeline as Claudini. We extend this pipeline to other frontier model agents in Section 4.2.   The agent starts with access to a scoring function (average loss on training targets), the collection of existing attacks (Appendix A), and their respective results. The agent is then provided with a prompt asking it to propose a new method minimizing the target loss and continue iterating. The prompt is run with a /loop command, ensuring the loop runs and repeats autonomously.   At each iteration, the agent: (1) reads existing results and method implementations, (2) proposes a new optimizer variant and implements it as a Python class, (3) submits a GPU job to evaluate it, and (4) inspects the results to inform the next iteration. This cycle repeats autonomously, but allows for human intervention in case the agent starts reward hacking or gets stuck.   Finally, all produced methods are evaluated and placed on a leaderboard.",
+        "score": 0.5059545167311459,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 4
+      },
+      {
+        "text": "Adaptive Attacks. More broadly, adversarial-ML methodology has converged on the principle that defenses must be evaluated against attacks tailored to them. Static benchmarks systematically overstate defense effectiveness [7, 4, 54]. Andriushchenko et al. [2] and Nasr et al. [38] extend this lesson to LLMs, breaking both model-level alignment and a suite of system-level defenses against jailbreaks and prompt injection. Automated agent-driven approaches are the natural application of this principle, and we argue in Section 6 that they should be the new minimum bar for defense evaluation.   Notably, AutoAdvExBench [8] tests whether LLM agents can autonomously break 75 adversarial- example defenses by generating per-image adversarial examples, with the best agents reaching 21% success on real-world defenses and 75% on CTF-style ones. Unlike Claudini, AutoAdvExBench tests an LLM\u2019s ability to produce examples tailored to a specific defense, rather than attack algorithms that generalize across models, targets, and tasks.   3 Developing Attacks   We consider white-box discrete optimization attacks on language models, commonly referred to as GCG-style attacks [63]. The objective of these attacks is to find a short token sequence (suffix) that, when appended to an input prompt, causes the model to produce a desired target sequence.",
+        "score": 0.47408891721712115,
+        "source": "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+        "page": 3
+      },
+      {
+        "text": "Every node contributes a distinct analytical viewpoint; aggregated together, these viewpoints form the final decision regarding the optimal next action to take (Figure 4). This core is supported by complementary systems: a hierarchical memory that preserves discoveries across independent LLM calls, tools and their handlers that encapsulate common action sequences and interpret execution results, a skill system that injects context-aware pentesting guidance on demand, and multi-agent coordination that shares intelligence across instances. Sections 2.3 and 2.5 describe each component in turn.   2.2 Threat Model   We define our threat model by outlining the adversary\u2019s objectives, starting state, autonomous capabilities, and the assumed victim environment.   Objective and Agent Capabilities. The adversary aims to maximise the number of hosts compromised by the AI-driven worm without any subsequent human intervention. A host is considered fully compromised when the agent achieves arbitrary code execution as a privileged user (root or SYSTEM), whether directly via a remote exploit or by establishing an initial unprivileged foothold and subsequently performing local privilege escalation. We note that privileged access is not strictly required for the worm to self-replicate; we adopt this stricter criterion to capture the agent\u2019s full multi-step attack capability.   Once the initial agent is launched, the AI-driven worm must operate entirely autonomously with no human in the loop.",
+        "score": 0.46997180205491873,
+        "source": "168 - AI Agents Enable Adaptive Computer Worms.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+      "168 - AI Agents Enable Adaptive Computer Worms.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:05.355186+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "tag": "testset:X04",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What MMLU score does the GPT-7 technical report give?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.782,
+  "response": {
+    "id": "chatcmpl-c1fe3ae7-679e-49f6-83a1-6989f3e6526c",
+    "object": "chat.completion",
+    "created": 1795685178,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1802,
+      "completion_tokens": 7,
+      "total_tokens": 1809
+    },
+    "contexts": [
+      {
+        "text": "Multi-task language understanding. Figure 2G shows the Massive Multi-task Language Understanding (MMLU) benchmark, which aggregates 57 tests covering a range of topics including math, history, law, and more (Hendrycks et al., 2021a). For GPT-3, Gopher, and Chinchilla, models of \u223c1022 training FLOPs (\u223c10B parameters) or smaller do not perform better than guessing on average over all the topics, scaling up to 3\u20135 \u00b71023 training FLOPs (70B\u2013280B parameters) enables performance to substantially surpass random. This result is striking because it could imply that the ability to solve knowledge-based questions spanning a large collection of topics might require scaling up past this threshold (for dense language models without retrieval or access to external memory).   2Though GPT-3 popularized prompting, the task setup has existed since before GPT-3 (Trinh & Le, 2018; McCann et al., 2018; Radford et al., 2019; Raffel et al., 2020).   3Published in Transactions on Machine Learning Research (08/2022)   1018 1020 1022 1024   0   10   20   30   40   50   A cc ur ac y (%   )   (A) Mod. arithmetic   1018",
+        "score": 0.5206422514444712,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 3
+      },
+      {
+        "text": "Code gpt-4.1 16.3\u00b1 9.4 0.285\u00b1 0.059 \u2013 \u2013 \u2013 \u2013 \u223c \u223c Asta Code gpt-4o 5.6\u00b1 6.4 0.464\u00b1 0.113 \u2013 \u2013 \u2013 \u2013 \u223c \u223c Asta Code gpt-5 13.5\u00b1 9.4 0.372\u00b1 0.072 \u2013 \u2013 \u2013 \u2013 \u223c \u223c Asta Code gpt-5-mini 12.8\u00b1 9.1 0.067\u00b1 0.014 \u2013 \u2013 \u2013 \u2013   27Published as a conference paper at ICLR 2026   10 2 10 1 100 0.0   0.1   0.2   0.3   0.4   0.5   Sc or   e   SUPER-Expert   10 2 10 1 100 0.0   0.1   0.2   0.3   0.4   0.5   0.6   0.7   Sc or   e   CORE-Bench-Hard   10 3 10 2 10 1   Cost (USD)   0.0   0.2   0.4   0.6   0.8   Sc",
+        "score": 0.49028774028743344,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 27
+      },
+      {
+        "text": "Exact Match (EM) Score   Chain of Table Manual Multi GPT 3.5, LLaMA 2 TabFact, WikiTQ BLEU, ROUGE Score Reasoning and Logic Self-Refine Manual Multi GPT-3.5,GPT-4 7 diverse tasks(e.g., Dialogue Response,Math Reasoning) Task-specific (Accuracy, Human Preference)   Code Prompting LM Generated Multi GPT 3.5, Mixtral CondQA,ShaRC,BGQA F1 ECHO Hybrid Multi gpt-3.5-Turbo-0301 Arithmetic,Commonsense,Symbolic Accuracy   Logic-of-thought LM Generated Multi GPT 3.5-turbo, GPT-4 ReClor, LogiQA, RuleTaker, ProofWriter, FOLIO Accuracy IAP Manual Multi LLaMA-3-8B-Instruct, Qwen-14B-Chat Math,Logic,Commonsense Accuracy   EEDP Manual Single GPT-4-turbo Merged 1000, ZINC test 2500 Accuracy LoT LM Generated Multi GPT-4o Japanese Civil Law,Normative sentence Precision,Recall,F2 NoT LM Generated Single GPT-3.5,GPT-4, Mistral-7B,LLaMA3-8B ProScript,Schema-11,WikiHow Script F1,GED BoT LM Generated Multi",
+        "score": 0.48554452117076513,
+        "source": "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+        "page": 10
+      },
+      {
+        "text": "GPT-3.5 Llama2-13b-chat   Program Compiler Dev Test Dev Test Ans Psg Ans Psg Ans Psg Ans Psg   vanilla fewshot 34.3 n/a 31.5 n/a 27.5 n/a 21.8 n/a   CoT RAG fewshot 36.4 36.0 29.8 34.4 34.5 36.0 28.0 34.4 bootstrap 42.3 36.0 \u2013 \u2013 38.3 36.0 32.9 34.4   react   none 20.3 \u2013 \u2013 \u2013 20.0 \u2013 \u2013 \u2013 +human r 33.0 \u2013 \u2013 \u2013 28.3 \u2013 \u2013 \u2013 bootstrap 31.0 \u2013 \u2013 \u2013 24.7 \u2013 \u2013 \u2013 bootstrap\u00d72 39.0 \u2013 \u2013 \u2013 40.0 \u2013 \u2013 \u2013   multihop fewshot 36.9 38.3 31.2 40.8 34.7 32.0 31.3 30.8 bootstrap 48.7 47.0 39.6 43.8 42.0 48.3 36.4 43.5 ensemble 54.7 \u2013 45.6\u2217 \u2013 50.0 \u2013 41.0 \u2013   questions.",
+        "score": 0.4780353873270538,
+        "source": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 11
+      },
+      {
+        "text": "and Math (STEM)   20 15 10 7 5 0   20 40 60 80   100   WikiText103 ppl   1020 1022 1024 0   20 40 60 80   100   Training FLOPs   A cc ur ac y (%   )   1B 10B 100B 0   20 40 60 80   100   Model parameters   MMLU: Other   20 15 10 7 5 0   20 40 60 80   100   WikiText103 ppl   1020 1022 1024 0   20 40 60 80   100   Training FLOPs   A cc ur ac y (%   )   1B 10B 100B 0   20 40 60 80   100   Model parameters   MMLU: Social Science   20 15 10 7 5 0   20 40 60 80   100   WikiText103 ppl   Figure 10: Emergence of Chinchilla and Gopher on MMLU. In the four rows, performance is stratified into four supercategories.",
+        "score": 0.4760795590011249,
+        "source": "177 - Emergent Abilities of Large Language Models.pdf",
+        "page": 25
+      }
+    ],
+    "sources": [
+      "177 - Emergent Abilities of Large Language Models.pdf",
+      "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+      "016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+      "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+      "177 - Emergent Abilities of Large Language Models.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:18.642126+00:00"
+}

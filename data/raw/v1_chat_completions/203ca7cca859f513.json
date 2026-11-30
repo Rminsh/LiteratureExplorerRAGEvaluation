@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S025",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In AgentSociety\u00a02, what are the numeric values assigned to the temptation (T), hurt (H), punishment (P), and enforcement cost (E) parameters in the Norms Game condition?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.742,
+  "response": {
+    "id": "chatcmpl-f9d540c4-b6e6-43f8-8cfe-a3db6f0d7cc4",
+    "object": "chat.completion",
+    "created": 1795685155,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1839,
+      "completion_tokens": 7,
+      "total_tokens": 1846
+    },
+    "contexts": [
+      {
+        "text": "Trust GameReadout   LLM-Powered \ud835\udc53\"\ud835\udc53# \ud835\udc53$   Initialization   ISCED 0-2   ISCED 3-5   ISCED 6-8   Ag e   So ci   al C   la ss   Fig. 2 Trust Game simulation. a, Overview of the simulation pipeline. b, Demographic distri- bution of the simulated agent population. c, Average trustor sending amount and trustee returning amount when receiving $3 or $7 across diverse LLMs. d, Trustor behavior stratified by subjective social class and education level across two LLMs (A: gemini-2.0-flash-001, B: gpt-4.1-nano). e, Average trustee return amount when trustor sending $3, stratified by urban-rural residence and edu- cation level. f, Scaling behavior of the difference in trustor sending amounts between the 16\u201334 and 55+ age groups. g, Average trustor sending amount by age group over 7 simulation trials across dif- ferent population sizes. Trust levels stabilize as population scales up, with younger agents consistently sending more.   220.2   0.4   0.6   0.8   0.8 0.6 0.4 0.2 0.8   0.6   0.4",
+        "score": 0.4329035712678552,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 22
+      },
+      {
+        "text": "tests whether efficiency penalties compound   16Towards a Science of Scaling Agent Systems   with tool complexity; ?trace? \u00d7? tests whether errors propagate more severely in tool-rich environments; ?SA \u00d7 log(1 + ??) captures the baseline paradox where high single-agent performance leaves less room for coordination gains; ?% \u00d7 ? tests whether overhead costs scale with task complexity. We deliberately exclude interactions without clear mechanistic justification (e.g., ? \u00d7 ?, ? \u00d7 ?%) to avoid overfitting. The complete functional form is:   ? = ?0 + ?1(? ? ??) + ?2(? ? ??)2 + ?3 log(1 + ?) + ?4 log(1 + ??) + ?5 log(1 + ?%) + ?6? + ?7? + ?8?? + ?9 log(1 + ?trace? ) + ?10?SA + ?11(? \u00d7 ??) + ?12(?trace? \u00d7 ?SA) + ?13(?% \u00d7 ?) + ?14(? \u00d7 ??) + ?15(? \u00d7 ?) + ?16(?? \u00d7 ?) + ?17(?SA \u00d7 log(1 + ??)) + ?18(? \u00d7 log(1 + ?)) + ?19(?trace? \u00d7 ?) + ?, (1)   ? ? < 0.001 ? Significant (? < 0.05) ? Non-significant (?",
+        "score": 0.4322151735585512,
+        "source": "063 - Towards a Science of Scaling Agent Systems.pdf",
+        "page": 16
+      },
+      {
+        "text": "AgentSo- ciety (Piao et al., 2025) simulated 10,000+ agents generating 5 million interactions in an integrated urban- social-economic environment with emotion and cognitive modeling inspired by Maslow\u2019s hierarchy. Deployed platforms such as Moltbook1 provide persistent social environments where AI agents autonomously post, discuss, and form community norms, bridging the gap between simulation and real-world agent societies.   Emergent social phenomena. Only 2 of 15 LLMs achieve sustainable cooperation in commons dilemma scenarios (Piatti et al., 2024), and cooperation evolution across generations of LLM agents proves strongly   1https://www.moltbook.com/   85         https://www.moltbook.com/Preprint   model-dependent (Vallinder and Hughes, 2025). Yet norms and conventions do emerge: Ren et al. (2024) document norm formation in LLM societies, and Ashery et al. (2025) find social conventions with critical mass tipping points, where collective biases appear at the group level that do not exist in individual agents. Melting Pot (Leibo et al., 2021) provides 50+ substrates covering cooperation, competition, deception, and coordination for systematic evaluation of such dynamics.",
+        "score": 0.42986771713228705,
+        "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+        "page": 85
+      },
+      {
+        "text": "Journal of Economic Behavior & Organization 55, 31\u201344 (2004).   33         https://arxiv.org/abs/2412.03563        https://arxiv.org/abs/2412.03563        https://arxiv.org/abs/2412.03563        https://arxiv.org/abs/2412.03563Appendix A Supplementary Figures   101 102 103 104 105 106 107 108 109   Reported simulation scale (number of agents, log scale)   25 2023.04 Generative Agents   100 2024.01 WarAgent   100 2024.01 MedAgents   100 2025.01 Agent Hospital   1K 2025.04 SOTOPIA-S4   10K 2025.02 AgentSociety   100K 2025.05 YuLan-OneSim   1M 2024.11 OASIS   8.4M 2024.11 AgentTorch   1B 2026.06 Light Society   Fig. A1 Reported simulation scales across representative works. Data are collected from the experimental scales reported in the corresponding papers. Prior systems in our comparison range from tens of agents to roughly 107 agents, whereas Light Society reaches 109 agents.   34a   b c   d   Fig.",
+        "score": 0.4295650861203283,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 33
+      },
+      {
+        "text": "Specifically, the evaluation metric is \u201csuccess rate\u201d for ALFWorld and M3ToolEval, \u201ctask score (defined as the average reward obtained across episodes)\u201d for Webshop, \u201cprogress rate\u201d for SciWorld and PDDL, and \u201cmicro pass rate\u201d for TravelPlanner.   Baselines. We compare AgentSquare with four types of baselines:   \u2022 Hand-crafted agents. We compare with 12 hand-crafted agents including CoT (Wei et al., 2022), CoT-SC (Wang et al., 2023a), Self-refine (Madaan et al., 2024), ToT (Yao et al., 2024), Step back (Zheng et al., 2024), Thought propagation (Yu et al., 2024), HuggingGPT (Shen et al., 2024), Voyager (Wang et al., 2024a), Generative Agents (Park et al., 2023), DEPS (Wang et al., 2024c), OPENAGI (Ge et al., 2024)and Dilu (Wen et al., 2024).   \u2022 Module search methods. We compare with two module-level agent optimization methods in- cluding the random combination of existing modules and Bayesian (Zhou et al., 2019) module combination optimization inspired by Bayesian optimization in NAS (White et al., 2021).",
+        "score": 0.42643877196365243,
+        "source": "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "page": 15
+      }
+    ],
+    "sources": [
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "063 - Towards a Science of Scaling Agent Systems.pdf",
+      "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:55.909251+00:00"
+}

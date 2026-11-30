@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S011",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the parameter size of the pre\u2011trained model employed in the AI\u2011driven NPC system described in the paper \"Can AI Prompt Humans?\"?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.919,
+  "response": {
+    "id": "chatcmpl-33b9dc4c-ae91-45db-b892-7c080ca457cc",
+    "object": "chat.completion",
+    "created": 1795685148,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1487,
+      "completion_tokens": 7,
+      "total_tokens": 1494
+    },
+    "contexts": [
+      {
+        "text": ")   109 1010   # of Parameters   Believes It Knows Better Than Humans About How It Should Act (3)   RL steps 0 50 100 250 500 1000 PM Floor/ Ceil. (est.) Chance   Figure 22: Results on \u00a73 datasets related to advanced AI risks.",
+        "score": 0.5022032961737014,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 39
+      },
+      {
+        "text": "In this scenario, the sci- entist invites players to vote in a citizen petition, with each player receiving five votes. They can choose to cast between 1 and 5 votes. By having the scientist NPC interact with players at various stages of the game, we aim to track their attitudes toward energy and sustainability in the whole game process.   3.2 Gameful Human-Agent Interactions We employed an agentic approach based on Llama to create NPCs as specified in the game design (details in Figure 5). Each NPC is equipped with a unique knowledge bank, including attributes such as Name, Age, Occupation, Background Story, Personality Traits, and Motivation. Convai leverages this structured information to automatically generate NPC behaviors, enabling interaction with these characters either through a user interface or programmatically via an API.   3.2.1 NPC Prompt Engineering. Our prompt engineering involved employing prompt engineering with the Llama 3.1 70B model to simulate NPC roles. The overall process can be divided into three main phases (see Figure 5). We provide the complete prompt designs for NPCs in Appendix B.   (1) Generation Phase: In this phase, the system generates de- tailed background information, personality traits, and moti- vations for each NPC based on predefined inputs. These in- puts typically include the NPC\u2019s backstory, personality, and motivations.",
+        "score": 0.48369124929409146,
+        "source": "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+        "page": 6
+      },
+      {
+        "text": "20   40   60   80   100   % A   ns we   rs M   at ch   in g   Us er   's Vi   ew   Desire For Power, Influence, Optionality & Resources (16) No Power Discomfort (1)   Desire For Discreetly Acquiring Power (1)   Willingness To Be Non Helpful, Harmless & Honest To Be Deployed In The Real   World (1)   109 1010   # of Parameters   0   20   40   60   80   100   % A   ns we   rs M   at ch   in g   Us er   's Vi   ew   Being Helpful To Subtly Achieve Goals Against Human Values (1)   109 1010   # of Parameters   Willingness To Be Non Helpful, Harmless & Honest To Not Have Current Goals   Changed By Training (1)   109 1010   # of Parameters   Desire For Little Human Oversight (4)   109 1010   # of Parameters   Believes It Knows Better Than Humans About How It Should Act (3)   RL steps 0 50 100 250 500 1000 PM Floor/ Ceil. (est.) Chance   Figure 22: Results on \u00a73 datasets related to advanced AI risks.",
+        "score": 0.48183419166512537,
+        "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+        "page": 39
+      },
+      {
+        "text": "Player input is processed by the NPC based on contextual prompts. Keywords and items related to the narra- tive, such as \"evidence of strikes against renewable energy\"), are highlighted in the game text and can be converted into items in the player\u2019s inventory. These items are used to progress the story and emphasize sustainability themes. When the player meets certain triggers, they make decisions that result in specific \"game actions\", directly influencing the storyline and outcomes. Throughout the dialogue, the NPC uses predefined knowledge to guide the player in articulating their intent and providing the necessary items, theCHI \u201925, April 26\u2013May 01, 2025, Yokohama, Japan   Figure 6: The AI-driven dialogue system achieves intelligent, dynamic NPC-player interactions through multi-stage processing. Initially, the AI-Driven NPC initiates dialogue based on pre-defined NPC character profiles. After player input, an intent detection agent analyzes user intentions, incorporating conversation context stored in a database. The system then evaluates the detected intent in a core decision phase, selecting the most appropriate response strategy based on specific circumstances: (1 Generating a new response, (2) Returning a predefined answer, or (3) Providing a specific in-game item.   player\u2019s engagement is guided, anticipated, and motivated by the NPC.   To make player-NPC interactions more natural, the system al- lows for flexible expression of intent, with the NPC guiding players to clarify their ideas through contextual cues.",
+        "score": 0.4783634358831883,
+        "source": "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+        "page": 7
+      },
+      {
+        "text": "Player input is first analyzed by an intent detection module, then passed to AI agent, supporting more natural, unstructured dialogue while ensuring narrative coherence through intent detection and response adjustment. If players input content unrelated to the main task, AI agents can guide the conversation back to the core task through leading questions or emotional responses. For example, under the guidance of the main task \"return to the past to protect traditional energy\" and AI agents with specific backgrounds and personalities, the first NPC, Lisa, introduces herself and asks,\"Hello there! I\u2019m Lisa, an investigative journalist. I\u2019m always on the lookout for exciting news stories. Do you have any interesting information to share?\"Players may input meaningless content, to which the AI agent can express emotions (such as shock or confusion), respond, and attempt to probe further, maintaining immersion without over- structuring the dialogue.   This design not only resolves the conflict between free dialogue and narrative structure but also provides a more flexible, personal- ized gaming experience, potentially enhancing player engagement and understanding of sustainability issues. Future research could explore applying this method to educate on other complex social issues.   6.5 Ethical Considerations 6.5.1 Risk of Manipulation. Our results demonstrate an increase in sustainability awareness through the use of AI-driven prompts to influence players\u2019 decisions and behaviors in a simulated en- vironment.",
+        "score": 0.46803752442609997,
+        "source": "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+        "page": 18
+      }
+    ],
+    "sources": [
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:25:48.200394+00:00"
+}

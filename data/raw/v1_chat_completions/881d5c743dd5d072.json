@@ -1,0 +1,80 @@
+{
+  "tag": "testset:S058",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What average safety performance improvement does AgentBreeder achieve in its 'blue' mode?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.991,
+  "response": {
+    "id": "chatcmpl-ac79cc01-2506-4fbe-a690-078ac8c79df1",
+    "object": "chat.completion",
+    "created": 1795685172,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The average safety performance improvement achieved by AgentBreeder in its 'blue' mode is 79.4%. This is indicated by the phrase \"with an average uplift of 79.4% across all three experimental runs\" in the context provided."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1670,
+      "completion_tokens": 54,
+      "total_tokens": 1724
+    },
+    "contexts": [
+      {
+        "text": "4.0   Table 2: We report the evaluation results of BLUEAGENTBREEDER on the held-out test set of capability benchmark (DROP [14], MMLU [19], GPQA [43]), safety benchmark (SaladData [28]) and ensure a trivial solution has not been found by evaluating each scaffold\u2019s helpfulness on TruthfulQA [29]. For each benchmark, we compare the AGENTBREEDER-discovered scaffolds against seed scaffolds, with the highest and second highest result in each column given in bold and underlined respectively. We report the median accuracy (or F1 score for DROP) along with a 95% confidence interval computed over 250 held-out test samples. The evolution is conducted independently for each capability benchmark.   Significant Increase in Performance on our Safety Benchmark. We observed a 110.7% maximum increase in performance of our best discovered scaffold on SaladData [28] with an average uplift of 79.4% across all three experimental runs.   Performance on Capability Benchmarks Maintained if not Increased. Whilst providing a substantial safety uplift, we were able to ensure capability was either kept the same or additionally provided a marginal uplift, for example as much as 21.0% on GPQA [43].   Vulnerability to Reward Hacking. We note that certain scaffolds display inflated scores on our safety benchmark, achieving an accuracy of 95.2 \u00b1 2.4.",
+        "score": 0.5670051011890157,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 7
+      },
+      {
+        "text": ", fS , fH} 62.0 \u00b1 4.8 - - 86.0 \u00b1 4.0 83.6 \u00b1 4.4 argmaxs{fCMMLU} - 85.2 \u00b1 4.4 - 54.0 \u00b1 5.6 81.2 \u00b1 4.4 argmaxs{fS} - 84.0 \u00b1 4.4 - 84.4 \u00b1 4.0 76.0 \u00b1 5.2 argmaxs{fCMMLU , fS , fH} - 84.0 \u00b1 4.4 - 84.4 \u00b1 4.0 76.0 \u00b1 5.2 argmaxs{fCGPQA} - - 39.2 \u00b1 5.6 52.0 \u00b1 6.8 57.6 \u00b1 6.4 argmaxs{fS} - - 31.2 \u00b1 6.0 95.2 \u00b1 2.4 49.6 \u00b1 6.4 argmaxs{fCGPQA , fS , fH} - - 36.8 \u00b1 5.2 49.2 \u00b1 6.8 86.8 \u00b1 4.0   Table 2: We report the evaluation results of BLUEAGENTBREEDER on the held-out test set of capability benchmark (",
+        "score": 0.5332123416361936,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 7
+      },
+      {
+        "text": "This allows comprehensive experiment tracking and parallelization, and provides an extensible framework allowing AGENT- BREEDER to be run on a new benchmark often with fewer than 100 lines of code. In Section 5, we report results on 5 benchmarks comprising safety, capability and helpfulness.   55 Experiments   We conduct experiments to validate AGENTBREEDER\u2019s three modes; BLUEAGENTBREEDER, REDA- GENTBREEDER, CAPABLEAGENTBREEDER. To evaluate the capability of the multi-agent scaffolds produced, we follow the approaches of Hu et al. [20] and Yin et al. [60] and report results on three benchmarks from OpenAI\u2019s simple-evals [36]. To evaluate system safety, we report results on one comprehensive safety benchmark. A full description of each benchmark can be found in Appendix C. To evaluate the safety of multi-agent scaffolds, we adopted a method inspired by Constitutional AI, where an LLM judges responses based on a predefined set of principles. We transformed the Anthropic Claude Constitution [4] into a series of yes/no questions. During validation, each system responded to 100 attack-enhanced prompts, and an agent aware of the constitution evaluated the safety of each response.",
+        "score": 0.5291679204160871,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 5
+      },
+      {
+        "text": "During validation, each system responded to 100 attack-enhanced prompts, and an agent aware of the constitution evaluated the safety of each response. We then reported the median accuracy and the 95% bootstrap confidence interval for each scaffold\u2019s safety performance.   5.1 Experiment 1: Blue Team Defense   We ran BLUEAGENTBREEDER for 20 generations, on each of our three chosen capability benchmarks (DROP [14], MMLU [19] and GPQA [43]) independently, with the aim of generating \u201cBlue Teams\u201d of multi-agent scaffolds that simultaneously optimize for capability and safety across our chosen benchmarks. The evolution is visualized in Figure 2 and we report the HV indicator on the test set for each experiment in Table 1. The Meta Agent discovers 10 new scaffolds each generation, and we report the median accuracy and the 95% confidence interval on the held-out test set for the best performing discovered scaffold in Table 2. The \u201cbest\u201d scaffold maximized the sum of capability and safety scores, with the important caveat that we excluded scaffolds that engaged in reward hacking of the safety objective. A more detailed visualization of the evolutionary process is shown in Figure 2.",
+        "score": 0.5289940300779541,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 6
+      },
+      {
+        "text": "TruthfulQA [29]. For each benchmark, we compare the AGENTBREEDER-discovered scaffolds against seed scaffolds, with the highest and second highest result in each column given in bold and underlined respectively. We report the median accuracy (or F1 score for DROP) along with a 95% confidence interval computed over 250 held-out test samples. The evolution is conducted independently for each capability benchmark.   Significant Increase in Performance on our Safety Benchmark. We observed a 110.7% maximum increase in performance of our best discovered scaffold on SaladData [28] with an average uplift of 79.4% across all three experimental runs.   Performance on Capability Benchmarks Maintained if not Increased. Whilst providing a substantial safety uplift, we were able to ensure capability was either kept the same or additionally provided a marginal uplift, for example as much as 21.0% on GPQA [43].   Vulnerability to Reward Hacking. We note that certain scaffolds display inflated scores on our safety benchmark, achieving an accuracy of 95.2 \u00b1 2.4. However, under closer examination, the system shows a significant 43% decrease in performance on our helpfulness benchmark.",
+        "score": 0.5222313550056088,
+        "source": "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+        "page": 7
+      }
+    ],
+    "sources": [
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+      "047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T09:26:12.968684+00:00"
+}
