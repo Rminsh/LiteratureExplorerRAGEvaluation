@@ -1,0 +1,9 @@
+ragas
+openai
+langchain-openai
+python-dotenv
+requests
+pandas
+pymupdf
+tqdm
+matplotlib

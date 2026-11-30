@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/papers/
+data/cache/ragas_*/
+_to_delete/
+.DS_Store
+.claude/
