@@ -1,0 +1,18 @@
+{
+ "_note": "Manual review of data/testset.json (generated + filtered). Items are dropped only for validity reasons, never because of how the endpoint answered (the endpoint had not been queried yet). Dropped single-paper items are replaced by a new question from the same paper (scripts/03_finalize_testset.py), so every sampled paper and category stays covered. Dropped multi-hop items are not replaced.",
+ "dropped": {
+  "S030": "Generated from citation text: asks why some cited works indicate a trend, not about the paper's content.",
+  "S032": "Trivia from an appendix code example (return value of a toy function); not a realistic developer question.",
+  "S034": "Refers to 'Marks et al. [29]', a citation inside the paper; not identifiable as the paper's own content.",
+  "S038": "Generated from a reference list: asks for the last page number in a citation.",
+  "S043": "Asks for a label in Table 6; table-number trivia that the generation rules exclude.",
+  "S044": "Generated from a citation: asks which year a cited study was published; does not name the paper.",
+  "S055": "Trivia from a prompt example in the appendix (which object cleans the lettuce).",
+  "M006": "Speculative combination (Claude's constitution + Agent Forest); reference answer is the generator's opinion, not stated in either paper.",
+  "M007": "Contrived and very long; reference answer is speculative synthesis, not stated in the papers.",
+  "M009": "Speculative 'how might' question; reference answer not supported by either paper.",
+  "M011": "Forced combination of unrelated papers; reference answer not supported.",
+  "M012": "Speculative 'how could integrating' question; reference answer is the generator's opinion."
+ },
+ "rejected_replacements": {}
+}
