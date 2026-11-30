@@ -1,0 +1,81 @@
+{
+  "tag": "system:consistency:S001",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the research that deployed the community\u2011facing QA conversational agent Jill Watson (JW), for how many weeks was the agent active in the online class discussion forum?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.885,
+  "response": {
+    "id": "chatcmpl-5090a2c2-c9d4-437e-8c6f-54f87f7d2291",
+    "object": "chat.completion",
+    "created": 1795687378,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The agent was active for 10 weeks over the course of a semester."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 17,
+      "total_tokens": 1681
+    },
+    "contexts": [
+      {
+        "text": "M.D., J.D.) (1.80%), one student did not report their highest degree obtained.   3.1 Design and Implementation of JW JW is an ML-based question-answering CA designed to answer students\u2019 questions about class logistics. It uses three machine learning models with each model being trained with the same data. When a user asks a question, the question is passed to all three models. The fnal output of the models is used to select a pre-programmed response (greetings + relevant information in the syllabus). The models were trained using training questions generated from a knowledge base. The knowledge base was created using a syllabus ontology and the course syllabus. JW thus cannot learn from outside information (student responses or feedback) over time. Implementation details of similar previous versions of JW can be found in Goel and Polepeddi [35].   We deployed JW on the class discussion forum at the beginning of the second week (Figure 1). JW was only active on dedicated \u201cJW threads\u201d where JW read and provided responses to each post to only questions posted in those threads. Students were encouraged to post their class-related questions on this thread if they wanted an answer from JW. To keep students engaged throughout the semester, we posted a new \u201cJW thread\u201d every week on the discussion forum and encouraged students to keep asking questions to JW.",
+        "score": 0.5164617166791591,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 4
+      },
+      {
+        "text": "RQ 2: How do linguistic markers of human-AI interaction refect perception about the community-facing CA?   We examine these research questions within the context of online learning, where community-facing CAs are commonly seen to provide informational and social support to student com- munities [1, 92, 95]. We deployed a community-facing question- answering (QA)CA named Jill Watson [24, 34, 35] (JW for short) in an online class discussion forum to answer students\u2019 questions for 10 weeks over the course of a semester. We collected students\u2019 bi-weekly self-reported perceptions and conversations with JW for further analysis. We discuss changes in the student community\u2019s long-term perception of JW and examine the relationship between self-reported student perceptions of JW and linguistic attributes of student-JW conversations such as verbosity, adaptability, diversity, and readability. Regression analyses between linguistic attributes and student perceptions of JW reveal insightful fndings such as readability, sentiment, diversity and adaptability positively vary with desirable perceptions, whereas verbosity varies negatively.   Our contributions are three-fold: First, we propose MToM as the theoretical framework to design prolonged human-AI interaction within online communities. Second, our work provides a deeper understanding of how a community\u2019s perception of a community- facing (QA)CA fuctuates longitudinally.",
+        "score": 0.5062075630062953,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 2
+      },
+      {
+        "text": "Students were encouraged to post their class-related questions on this thread if they wanted an answer from JW. To keep students engaged throughout the semester, we posted a new \u201cJW thread\u201d every week on the discussion forum and encouraged students to keep asking questions to JW. Table 1 shows a list of example question-answer pairs between the students and JW on the class discussion forum.   Throughout our study, we intentionally did not specify JW\u2019s work- ing mechanism or capabilities to the students so that the information would not bias the students\u2019 perception of JW. The students were only told that JW was a virtual agent who could answer their ques- tions about the class. JW\u2019s working mechanism and implementation were only revealed after all the survey data was collected.   4 RQ1: EXAMINING CHANGES IN STUDENT PERCEPTIONS ABOUT JW   To explore changes in students\u2019 perceptions of JW throughout the semester, we deployed six bi-weekly surveys (See Appendix Figure 3 for the adapted survey instrument) for students to self-report theirTowards Mutual Theory of Mind in Human-AI Interaction CHI \u201921, May 8\u201313, 2021, Yokohama, Japan   Figure 1: Study design and timeline. S0-S5 represents the survey data. T1-T5 represents our division of class discussion forum data based on the survey distribution timeline.",
+        "score": 0.4857143287269475,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 4
+      },
+      {
+        "text": "We then explore the feasibility of inferring stu- dents\u2019 perceptions of JW through linguistic features extracted from student-JW dialogues. We fnd that students\u2019 perception of JW\u2019s an- thropomorphism and intelligence changed signifcantly over time. Regression analyses reveal that linguistic verbosity, readability, sen- timent, diversity, and adaptability refect student perception of JW. We discuss implications for building adaptive community-facing conversational agents as long-term companions and designing to- wards Mutual Theory of Mind in human-AI interaction.   CCS CONCEPTS \u2022 Computing methodologies \u2192 Artifcial intelligence; \u2022 Human-centered computing \u2192 Natural language interfaces; Empirical studies in collaborative and social computing; Social media; \u2022 Applied computing \u2192 Psychology.   KEYWORDS conversational agent, online community, human-AI interaction, theory of mind, language analysis, online education   Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for proft or commercial advantage and that copies bear this notice and the full citation on the frst page. Copyrights for components of this work owned by others than the author(s) must be honored. Abstracting with credit is permitted. To copy otherwise, or republish, to post on servers or to redistribute to lists, requires prior specifc permission and/or a fee. Request permissions from permissions@acm.org.",
+        "score": 0.48204370798980106,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 1
+      },
+      {
+        "text": "In CHI Conference on Human Factors in Computing Systems (CHI \u201921), May 8\u201313, 2021, Yokohama, Japan. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3411764.3445645   1 INTRODUCTION Conversational Agents (CAs)1 are becoming increasingly integrated into various aspects of our lives, providing services across health- care, entertainment, retail, and education. While CAs are relatively successful in task-oriented interactions [82, 96], the initial promise of building CAs that can carry out natural and coherent conver- sations with users has largely remained unfulflled due to both design and technical challenges [3, 18, 87]. This \u201cgulf\u201d between user expectation and experience with CAs [61] has led to constant user frustration, frequent conversation breakdowns, and eventual abandonment of CAs [3, 61, 98].   Conducting smooth conversations with users becomes even more crucial when CAs are deployed in online communities, es- pecially those catering to vulnerable populations such as online health support groups [71] and student communities [95]. These community-facing CAs often serve as a critical part of the commu- nity to ensure smooth interactions among community members and provide long-term informational and emotional support.",
+        "score": 0.4682322321593732,
+        "source": "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+      "025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:58.948521+00:00"
+}

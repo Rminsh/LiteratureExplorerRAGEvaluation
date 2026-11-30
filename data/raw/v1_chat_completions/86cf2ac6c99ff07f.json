@@ -1,0 +1,26 @@
+{
+  "tag": "system:errors:only_system_message",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "Be brief."
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 400,
+  "latency_s": 0.15,
+  "response": {
+    "error": {
+      "message": "messages must contain a user message"
+    }
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:49.668015+00:00"
+}

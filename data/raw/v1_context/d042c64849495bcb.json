@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S007",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "Which external verifier is employed by the QUITE system to verify query equivalence?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.668,
+  "response": {
+    "query": "Which external verifier is employed by the QUITE system to verify query equivalence?",
+    "contexts": [
+      {
+        "text": "Direct approaches focus on leveraging real query execution feedback for it- erative refinement of optimization strategies. SERAG [129] retrieves past examples in a vector database to generate and execute optimized query plans, dynamically interacting with the execution engine to incorporate performance feedback for continuous improvement. Beyond optimizing query execution, CrackSQL [132], [184] employs a local-to-global strategy for SQL dialect translation, iteratively guiding the LLM to fix failing sub-queries and progressively expanding to broader query segments until the entire query executes correctly.   Tool-Assisted Validation. Some systems further incorporate external tools, such as query rewrite engines or equivalence verifiers, to evaluate and validate optimized queries, providing a reward signal for iterative improvement. R-Bot [131] guides an LLM to select and sequence transformation rules for query rewriting, which are applied by an external engine and then evaluated for quality to guide refinement. Similarly, QUITE [130] uses an external verifier (i.e., SQLSolver [185]) to check query equivalence and defines a reward function based on execution metrics for progressive improvement.   Limitations. Despite leveraging environmental feedback or external verifiers to iteratively optimize query plans, these systems adhere to pipelines, transformation rules, and rewards meticulously designed by humans to ensure robust perfor- mance, incapable of autonomously exploring beyond proce- dural optimizations or adopting new optimization strategies.   System Diagnosis.",
+        "score": 0.46653457672730697,
+        "source": "104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf",
+        "page": 10
+      },
+      {
+        "text": "HMAC-signed tool execution receipts that provide unforgeable proof of tool invocation and output, enabling deterministic hallucination detection for fabricated tool calls and mis- statements (Section 3.2).   3. A cross-checking protocol for deep agent (autonomous) results that independently verifies URLs, replays computations, and checks temporal consistency (Section 3.5).   4. NyayaVerifyBench, a multilingual benchmark of 1,800 agent response scenarios with six hallucination types across four languages (Section 4).   5. An empirical demonstration that trust-level indicators derived from prama\u0304n. a classifica- tion are well-calibrated, with \u201cFully Verified\u201d responses being correct 98.7% of the time (Sec- tion 5.5).   2 Related Work   2.1 Verifiable AI Inference   The problem of verifying that an AI system performed the computation it claims has attracted significant cryptographic attention. zkLLM (Sun et al., 2024) constructs end-to-end zero-knowledge proofs for LLM inference, enabling a verifier to confirm that a specific model produced a given output. However, the computational overhead is extreme: thousands of times slower than plain inference, restricting applicability to offline auditing. zkAgent (Wang et al., 2026) extends this paradigm to agentic settings with one-shot proofs, reducing overhead substantially but still requiring minutes per query and specialized hardware.",
+        "score": 0.4572638134847726,
+        "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "The format execution = tool.execute must be strictly followed, and the last line must begin with execution = tool.execute to capture the final output.D.4 Context Verifier   Prompt for Verifier   Task: Thoroughly evaluate the completeness and accuracy of the memory for fulfilling the given query, considering the potential need for additional tool usage.   Query: {question} Image: {image_info} Available Tools: {self.available_tools} Toolbox Metadata: {self.toolbox_metadata} Initial Analysis: {query_analysis} Memory (tools used and results): {memory.get_actions()}   Detailed Instructions: 1. Carefully analyze the query, initial analysis, and image (if provided):   - Identify the main objectives of the query. - Note any specific requirements or constraints mentioned. - If an image is provided, consider its relevance and what information it contributes.   2. Review the available tools and their metadata: - Understand the capabilities and limitations and best practices of each tool. - Consider how each tool might be applicable to the query.   3. Examine the memory content in detail: - Review each tool used and its execution results. - Assess how well each tool\u2019s output contributes to answering the query.   4. Critical Evaluation (address each point explicitly): a) Completeness: Does the memory fully address all aspects of the query?",
+        "score": 0.4561597191547475,
+        "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+        "page": 27
+      },
+      {
+        "text": "The product-survey collection, for example, crosses recurring questionnaire archetypes with product stimuli; the synthetic-chat collection reuses a chat contract across domain-specific scenarios. Shared fixtures reduce mechanical duplication, but each emitted task retains its own scenario, product metadata, cohort query, and manifest entry. More broadly, the library draws on prior work in domain-grounded evaluation, controlled task variation, robustness testing, and fine-grained scoring (Li et al., 2025b; Gourabathina et al., 2025; Chen et al., 2025; Li et al., 2025c; 2026).   F.5 Verification and Reporting Contract   Verifiers emit typed findings rather than one undifferentiated score. The shared vocabulary separates what the run achieved from how it got there and what it cost, with environment-specific additions such as per-question Survey findings. Each finding includes aMatrAIx: Simulating the World with 8.3 Billion Persona Agents 37   numeric, categorical, Boolean, or text value and references the artifact that supports it.   Verification is rules-first. Deterministic checks cover output-schema conformance, exact values and payloads, required exploration or tool use, terminal database or application state, permission changes, and other observable side effects. When a property cannot be reduced to an objective condition, the reporting policy may declare a summary or judge directive.",
+        "score": 0.4512429610689143,
+        "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+        "page": 36
+      },
+      {
+        "text": "UNIQUE constraints enforce dedup at the storage layer (e.g. LOWER(TRIM(seed)) per type) so that re-running a pipeline cannot create duplicate rows. The Neo4j store mirrors a subset of these as typed nodes with vector embeddings.   6.9 Experiment-runner / verifier CLI   A pair of CLI bridges (experiment_runner_cli, experiment_verifier_cli) wraps an external coding agent (OpenCode [36], Claude Code, or Codex) under a sandboxed budget; the runner produces a result artefact, the verifier produces a matched verifier output. Both are persisted to the experiments database and re-emitted as KG nodes. The verifier output drives a downstream experiment_success_gate that emits _route based on verifier-determined pass/fail, separating ran from passed.   6.10 Pipeline validator   The pipeline-validator subsystem applies four passes to every YAML pipeline before execution. Pass 1, schema: a JSON- Schema check rejects malformed nodes/edges/config blocks. Pass 2, contract: each node\u2019s input_mapping keys must match an output_mapping key on a declared upstream node, or depends_on must explicitly list it. The validator   16parness: A Paper Harness for Automated Research A Preprint   infers implicit depends_on edges from input_mapping so that the DSL stays terse.",
+        "score": 0.444792655111521,
+        "source": "109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+        "page": 16
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:09.805534+00:00"
+}

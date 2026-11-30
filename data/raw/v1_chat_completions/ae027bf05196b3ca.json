@@ -1,0 +1,26 @@
+{
+  "tag": "system:errors:content_not_a_string",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": 42
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 502,
+  "latency_s": 0.13,
+  "response": {
+    "error": {
+      "message": "upstream error: ParamValidationError: Parameter validation failed:\nInvalid type for parameter retrievalQuery.text, value: 42, type: <class 'int'>, valid types: <class 'str'>"
+    }
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:49.509282+00:00"
+}

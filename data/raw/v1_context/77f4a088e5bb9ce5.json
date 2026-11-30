@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S028",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "In the Autodata system, what additional component is introduced beyond the existing grounded data generation methods?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.491,
+  "response": {
+    "query": "In the Autodata system, what additional component is introduced beyond the existing grounded data generation methods?",
+    "contexts": [
+      {
+        "text": "Further, methods like CoT Self-Instruct (Yu et al., 2025) extended that to use Chain-of-Thought reasoning during the generation process to help construct more complex tasks more accurately. Finally, so called \u201cself-challenging\u201d methods (Zhou et al., 2025) allowed a challenger agent to interact with tools before proposing a task and accompanying evaluation functions. However, none of these methods control the difficulty and quality of the data directly, motivating approaches such as filtering (Yu et al., 2025), evolution (Xu et al., 2024) and refinement (Shah et al., 2024).   In this work, we introduce Autodata, which generalizes all the above described methods. An agent acting as a data scientist is tasked with the act of constructing and curating data, performing the actions a human data scientist would take in order to create high quality data: where both building benchmark data and training data are use cases. This process includes both an initial iteration of data creation, followed by an analysis phase \u201ceyeballing\u201d the data as well as measuring its performance, constructing learnings, and then iterating with an improved recipe to create better data. Further, we show how to train (meta-optimize) this agentic system (outer loop) to be optimal as a data scientist (inner loop).",
+        "score": 0.5297144109796509,
+        "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+        "page": 2
+      },
+      {
+        "text": "Overall, we believe this direction has the potential to change the way we build AI data.   Date: July 7, 2026 Correspondence: kulikov@meta.com, jase@meta.com   Figure 1 Autodata pipeline. The framework employs an autonomous agent that emulates the role of a data scientist, iteratively generating data, conducting qualitative inspection and quantitative performance evaluation, synthesizing insights, and updating the data-generation recipe. The agent itself can be trained to be better at the data scientist role using the same criteria used in the inner loop. This cyclical process aims to progressively enhance data quality; the diagram depicts the general workflow underlying possible instantiations.   1 Introduction   Progress at the AI frontier increasingly depends on high-quality training data and benchmarks that continue to challenge models. The initial foundation for training current AI systems is human-written training data. However, increasingly performance improvements are derived from synthetic data created by the model itself.",
+        "score": 0.5244282189950538,
+        "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+        "page": 1
+      },
+      {
+        "text": "Hence, we believe that this direction has the potential to change the way we create new tasks and benchmarks to advance the frontier.   2 Autodata   The high-level design of Autodata is shown in Figure 1, where various instantiations can be built from this template. The overall loop consists of the following components.   Data Creation. The autodata agent grounds on some provided data (e.g. specific documents from math, legal, coding etc. or another useful data source, depending on the task) to help create the data. The agent can then use tools or existing skills/learnings it has previously acquired and inference time compute to create training or evaluation data for model training and benchmarking. Importantly, this creation step can be repeated after subsequent analysis and learnings to improve the data even further.   Data Analysis. Given the data that the agent has created, it can then analyze the data for learnings on what it did right versus wrong, and how it can be improved. This could be at the level of a specific example (checking if an example is correct? high quality? challenging enough?), or potentially at the dataset level (are the samples diverse? do they improve a model if used as training data?). These learnings are fed back into the data creation process to improve the data in the next iteration, until a stopping criteria is met.   Overall Data Scientist Loop.",
+        "score": 0.5106929701157901,
+        "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+        "page": 2
+      },
+      {
+        "text": "Further recent autoresearch systems aim to automate larger parts of the scientific loop: The AI Scientist (Lu et al., 2024) performs ideation, experiment implementation, result analysis, paper writing, and simulated review, while autoresearch (Karpathy, 2026) explores agents that modify training code and recipes. Meta-Harness (Lee et al., 2026) treats the harness around an LLM system as an object of end-to-end optimization. Our meta-optimization experiment applies this perspective to data creation itself: the outer loop improves the data scientist agent\u2019s prompt and strategy using the same data quality criteria that guide the inner data-generation loop.   Positioning. Prior work has shown that LLMs can synthesize instructions, conversations, feedback, reasoning traces, domain-specific datasets, and even self-play tasks. Autodata unifies these ideas under an explicit agentic data-science formulation. Its key distinction is that data generation, evaluation, failure analysis, recipe revision, and meta-optimization are all part of the loop. This provides a general mechanism for converting stronger inference-time models and larger agentic compute budgets into higher-quality training and evaluation data.   6 Conclusion and Discussion   We introduced Autodata, a general framework in which an autonomous agent plays the role of a data scientist\u2014generating synthetic data, evaluating it with task-specific signals, and improving its data-generation recipe based on those results.",
+        "score": 0.5088282089247143,
+        "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+        "page": 14
+      },
+      {
+        "text": "This provides a general mechanism for converting stronger inference-time models and larger agentic compute budgets into higher-quality training and evaluation data.   6 Conclusion and Discussion   We introduced Autodata, a general framework in which an autonomous agent plays the role of a data scientist\u2014generating synthetic data, evaluating it with task-specific signals, and improving its data-generation recipe based on those results. We instantiated this idea with Agentic Self-Instruct, which explicitly optimizes for examples that separate weak and strong solvers, and demonstrated consistent quality gains across computer science research tasks, legal reasoning tasks, and reasoning with mathematical objects. Finally, we showed that the data scientist agent itself can be meta-optimized, yielding substantial additional improvements without manual prompt engineering. We believe that the experiments we report in this paper are just the tip of the iceberg, and further exploration and optimization of this approach will bring further gains. We list future directions below.   More tasks, models and baselines. Future continued work should explore the use of this method across more diverse tasks and models. We envision an ideal system being a general autodata agent that can be used for any kind of data (mathematics, code, general instruction following tasks, safety, and so on) from verifiable to non-verifiable, single-turn to multi-turn to agentic tasks.   14Hacking & limitations.",
+        "score": 0.5053140572121275,
+        "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+        "page": 14
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:20.772901+00:00"
+}

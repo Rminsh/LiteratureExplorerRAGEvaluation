@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S005",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "In the ShadAR system, which model of headset do users wear to author visual augmentations?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.516,
+  "response": {
+    "query": "In the ShadAR system, which model of headset do users wear to author visual augmentations?",
+    "contexts": [
+      {
+        "text": "Across both VR and AR, prior work focuses on exocentric mod- ifications, by generating system-operation code (e.g., C#) to change virtual content external to users. In contrast, ShadAR focuses on egocentric modifications, directly transforming the user\u2019s own vision by generating shaders that operate at the final image stage.   3 ShadAR - User Interaction We present ShadAR, an AR system that lets users iteratively author visual augmentations of the passthrough view through natural- language prompts. To use ShadAR, a user wears a Quest 3 headset and directly speaks their desired visual effect in natural language (e.g., \u201cBlur everything except my screen\u201d ). The AR view will be adapted according to the user\u2019s requests. Users can also iterate existing visual augmentations by continuing to speak commands (e.g., \u201cIncrease blurriness\u201d ). The visual augmentations can be saved and retrieved for future use.   Below, we illustrate how a user, Anne, uses ShadAR to adjust her vision for concentrating on work (Fig. 2).   Background One day, Anne was working at her monitor in a messy office with people moving around, making it difficult to con- centrate (Fig.2-1). She decided to use ShadAR to solve the problem.",
+        "score": 0.586791530136885,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 3
+      },
+      {
+        "text": "ShadAR: Real-time Prompting On-demand Visual Augmentation in Augmented Reality   Yanni Mei yanni.mei@tu-darmstadt.de   TU Darmstadt Darmstadt, Germany   Samuel Hartenstein samuel.hartenstein@stud.tu-   darmstadt.de TU Darmstadt   Darmstadt, Germany   Jonas Wombacher jonas.wombacher@tu-darmstadt.de   TU Darmstadt Darmstadt, Germany   Florian Mueller florian.mueller@tu-darmstadt.de   TU Darmstadt Darmstadt, Germany   Jan Gugenheimer jan.gugenheimer@tu-darmstadt.de   TU Darmstadt Darmstadt, Germany   Figure 1: ShadAR lets AR users verbally request visual augmentations (e.g., \"Turn the book into dark mode\") and uses LLMs to generate shaders with object detection to modify their view. Other examples: (B) simulating color blindness; (C) applying a sketch-style filter to the room; (D) enlarging a stop sign; and (E) drawing a line between two hands to show the distance   This work is licensed under a Creative Commons Attribution-NonCommercial- NoDerivatives 4.0 International License.",
+        "score": 0.5692195207516302,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 1
+      },
+      {
+        "text": "ShadAR runs on the Quest 3 with a connected desktop server and can render and graphically manipulate the AR passthrough feed via shader injection. When receiving user prompts, the system transcribes audio viaWhisper, uses an LLM (GPT-5.2) to interpret user intent and generate pixel shader code, and segments relevant objects in the user\u2019s view using YOLOv26. It then compiles the shader code at runtime and applies it to the targeted region of the AR passthrough feed, modifying the user\u2019s view as requested. Therefore, the system enables users to create visual augmentations without writing shader code themselves.   First, we conducted a technical evaluation of ShadAR using 30 prompts under low and high reasoning settings of GPT-5.2. The overall duration from speech completion to shader deployment was 32.67\u00b1 10.13 seconds with low reasoning and 42.66\u00b1 13.80 seconds with high reasoning. Once generated, the shaders ran at 44.1 FPS and 45.5 FPS, respectively. Of the 30 generated shaders, 26 were syntactically correct after a single prompt with low reasoning, and 28 with high reasoning.   Next, to understand the application and usage patterns of ShadAR, we conducted an ideation workshop with HCI researchers (N = 21) to identify potential application scenarios and to analyze how users phrase requests for on-demand visual augmentation.",
+        "score": 0.5455820503767661,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 2
+      },
+      {
+        "text": "ShadAR can graphically manipulate AR passthrough real-time via shader injection. When receiving a user\u2019s prompt, ShadAR uses LLMs (GPT5.2) to interpret the user\u2019s intent, analyzes the user\u2019s view with object detection (YOLOv26), generates a pixel shader, and applies it to the targeted region on AR passthrough. To understand usage pattern, we invited 21 HCI researchers to use ShadAR, identifying four application domains (design, health, productivity, and social interaction) and two prompt- framing patterns: procedural prompts specifying what to modify and how (\u201cHighlight the book.\u201d ), and end-goal prompts conveying desired mental/behavioral states (\u201cMake me laugh.\u201d ). Such end-goal prompts suggest a future in which users specify outcomes (e.g., \u201cMake me not miss my flight\u201d ) while the system determines how to realize them, though often with inherently indeterminate results. We discuss design opportunities for ShadAR and ethical concerns.   CCS Concepts \u2022 Human-centered computing \u2192 Mixed / augmented reality.   Keywords Augmented Reality, Shader, Visual Augmentation, Code Generation, Large Language Model   ACM Reference Format: Yanni Mei, Samuel Hartenstein, Jonas Wombacher, Florian Mueller, and Jan Gugenheimer. 2026. ShadAR: Real-time Prompting On-demand Visual Aug- mentation in Augmented Reality.",
+        "score": 0.5375704761136677,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 2
+      },
+      {
+        "text": "In Fig. 6, we illustrate different results produced by a style transfer prompt \u201cSee the world in the style of Van Gogh\u201d, when using shader generation compared to our ongoing image generation pipeline.   Generalizability with more shading languages The current ShadAR prototype targets HLSL because Unity is the development engine. However, the pipeline can be extended to other languages (e.g., GLSL) by changing the LLM system prompt and shader com- piler accordingly. This makes the overall approach broadly general- izable.   9 Conclusion In this paper, we introduce ShadAR, an AR system that allows users to verbalize expected visual augmentations to alter their vision in real time.We elaborate on the interaction and technical architecture of ShadAR. To understand the motivation and usage patterns of ShadAR, we conducted a workshop with 21 HCI researchers. We identified four application scenarios (Design, Health, Productiv- ity, and Social Interaction) and two prompt-framing patterns: (1) procedural prompts, specifying what to transform and how; and (2) end-goal prompts, conveying an expected internal state. We find that end-goal prompts can lead to indeterministic results, and discuss design challenges.",
+        "score": 0.5366473575903644,
+        "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+        "page": 11
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:08.713920+00:00"
+}

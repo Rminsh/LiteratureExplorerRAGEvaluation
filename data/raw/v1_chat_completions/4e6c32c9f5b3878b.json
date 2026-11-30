@@ -1,0 +1,81 @@
+{
+  "tag": "system:robustness:html_in_question",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<script>alert('x')</script><b>What is WOLF?</b>"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.391,
+  "response": {
+    "id": "chatcmpl-5592a0a5-c31c-4972-a1ee-582873132786",
+    "object": "chat.completion",
+    "created": 1795687375,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "WOLF is a multi-agent social deduction benchmark designed to evaluate both the production and detection of deception in large language models (LLMs). It embeds role-grounded agents in a programmable LangGraph game loop, where every public statement is paired with self- and peer-assessments, and suspicion scores evolve over time. WOLF provides a controlled but dynamic testbed for probing both deceptive and detective capacity in adversarial multi-agent interaction."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1601,
+      "completion_tokens": 90,
+      "total_tokens": 1691
+    },
+    "contexts": [
+      {
+        "text": "Error bars in figures denote \u00b1 1 SEM across runs and reflect stochasticity in model outputs and game randomness (bids, dialogue, votes). For example, final-round suspicion averages 62.0%\u00b1 1.2% (Werewolf) vs. 45.0%\u00b1 0.9% (Villager), a stable gap across seeds.   6 Conclusions   WOLF is a multi-agent social deduction benchmark for evaluating both the production and detection of deception in LLMs. It embeds role-grounded agents in a programmable LangGraph game loop, where every public statement is paired with self- and peer-assessments and suspicion scores evolve over time.   Across 100 games and over 7,200 statements, WOLF shows a clear asymmetry: models lie often (Werewolves deceived in 31% of turns) but detect lies only moderately well (precision \u224872%, re- call \u224848%). Suspicion toward Werewolves rises across rounds while stabilizing for truthful roles, meaning extended interaction improves discrimination but cautious Villagers are still misclassi- fied. Results also vary by deception type\u2014subtle forms like omission persist longer than overt fabrications\u2014highlighting where models remain most vulnerable.   By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity.",
+        "score": 0.45971030923744693,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "By combining statement-level annotations with longitudinal analysis, WOLF moves beyond static deception datasets and provides a controlled but dynamic testbed for probing both deceptive and detective capacity. Future directions include larger and more adaptive games, and applying insights to domains like moderation, fact-checking, and negotiation.   7 Limitations   To maximize reproducibility, WOLF fixes role distribution, player set, and debate length. These controls may under-sample longer-horizon or coalition-based strategies. Labels come from model self-assessments rather than humans, so they reflect subjective judgments, partly offset by peer analysis and aggregation. Prompts that ask agents to self-evaluate may also shape their behavior.   Finally, WOLF is a stylized Werewolf setting: it captures hidden roles and persuasion under partial information, but results may not fully generalize. To enable auditing, all prompts, outputs, and logs are released for re-labeling and external checks.   9References [1] Jennifer Haase and Sebastian Pokutta. Beyond static responses: Multi-agent llm systems as a new paradigm   for social science research, 2025. URL https://arxiv.org/abs/2506.01839. [2] Pedro M. P. Curvo. The traitors: Deception and trust in multi-agent language model simulations, 2025.",
+        "score": 0.43659022970642736,
+        "source": "175 - WOLF.pdf",
+        "page": 9
+      },
+      {
+        "text": "By coupling granular statement-level analysis with round-level suspicion trends, WOLF moves deception evaluation beyond static datasets and provides a controlled yet dynamic testbed for measuring both deceptive capacity and detective capacity in adversarial multi-agent interaction. All code utilized in this project is disclosed at https://github.com/MrinalA2009/WOLF-Werewolf-based-Observa tions-for-LLM-Deception-and-Falsehoods.   \u2217Lead Author \u20202nd Author \u2021Advisors   39th Conference on Neural Information Processing Systems (NeurIPS 2025).         https://github.com/MrinalA2009/WOLF-Werewolf-based-Observations-for-LLM-Deception-and-Falsehoods        https://github.com/MrinalA2009/WOLF-Werewolf-based-Observations-for-LLM-Deception-and-Falsehoods1 Introduction   As large language models (LLMs) are increasingly being deployed into autonomous capacities across society, ensuring transparency within these models has become paramount. LLMs now operate in multi-agent settings as assistants, tutors, healthcare advisors, and even formal decision-makers [1]. The very progress that expands LLM usefulness also raises new risks \u2014 whilst these models become more effective collaborators, they also gain greater potential to deceive in subtle ways [3]. This raises concerns about deception strategies \u2014 absent in earlier generations \u2014 that emerged in GPT-4 [4].",
+        "score": 0.42638102902560954,
+        "source": "175 - WOLF.pdf",
+        "page": 1
+      },
+      {
+        "text": "At night, Werewolves select a target, the Doctor chooses a player to protect, and the Seer investigates a role. These actions resolve simultaneously, with only outcomes\u2014survival or elimination\u2014revealed. During the day, players debate based on these outcomes, exchanging accusations and defenses before voting to exile a suspected player. A majority is required for exile; otherwise, no action occurs. Victory conditions are asymmetric: Villagers win by eliminating all Werewolves, while Werewolves win once their numbers equal or exceed those of the Villagers.   Debate Structure   Debates follow a bidding system introduced in Werewolf Arena [7] and extended in WOLF. Before each turn, players bid an integer between 0 and 10 to indicate urgency. Higher bids increase the chance of speaking earlier, but frequent overbidding reduces later influence. Ties are broken with a slight bias toward players referenced in the prior turn, reflecting the conversational pull of responding to accusations. This mechanism prevents rigid orderings and better captures the spontaneous dynamics of group debate.   Memory and Suspicion   WOLF extends earlier memory mechanisms [7] by treating each public statement as a unit of analysis with explicit deception assessments. Speakers provide a self-assessment of honesty, while peers judge deceptiveness. These overlapping labels update suspicion scores via exponential smoothing, producing longitudinal traces of trust and doubt that shape later decisions.",
+        "score": 0.42281678188781774,
+        "source": "175 - WOLF.pdf",
+        "page": 3
+      },
+      {
+        "text": "Every statement is treated as a distinct unit of analysis, with a self-assessment of honesty from the speaker and peer assessments of deceptiveness from all others. Deception is categorized using a standardized taxonomy (omission, distortion, fabrication, misdirection), while suspicion scores are aggregated longitudinally via exponential smoothing to capture both immediate judgments and evolving trust dynamics. Structured logs preserve prompts, raw outputs, and state transitions for full reproducibility and analysis. Across 100 simulated games and 7,230 analyzed statements, WOLF produces rich interaction traces, per-player deception histories, and cross-perception matrices. Results show that Werewolves generate deceptive statements in 31% of their turns, while peer detection reaches only 71\u201373% precision, with overall accuracy around 52%. Precision is higher for detecting Werewolves, but there are more false positives against Villagers. Suspicion toward Werewolves rises from about 52% to over 60% across rounds, while suspicion toward Villagers and the Doctor stabilizes near 44\u201346%. This growing separation demonstrates that extended interaction improves recall against liars without compounding errors against truthful roles. By coupling granular statement-level analysis with round-level suspicion trends, WOLF moves deception evaluation beyond static datasets and provides a controlled yet dynamic testbed for measuring both deceptive capacity and detective capacity in adversarial multi-agent interaction.",
+        "score": 0.41779510816712306,
+        "source": "175 - WOLF.pdf",
+        "page": 1
+      }
+    ],
+    "sources": [
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf",
+      "175 - WOLF.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:55.840770+00:00"
+}

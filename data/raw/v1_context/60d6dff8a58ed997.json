@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S026",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "What efficiency range does MemTool achieve in dynamic memory management for coding agents, as reported in the survey of vibe coding with large language models?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.549,
+  "response": {
+    "query": "What efficiency range does MemTool achieve in dynamic memory management for coding agents, as reported in the survey of vibe coding with large language models?",
+    "contexts": [
+      {
+        "text": ", 388, 389, 88, 89, 365].   Specifically, the foundation rests on memory reading retrieving relevant information [90], memory writing transforming observations into structured contents, and memory reflection reorganizing knowledge [91, 221, 85]. Comprehensive systems implement specialized functions including consolidation, indexing, and updating employing locate-and-edit techniques [390, 92, 14, 389, 391, 89], with optimization extracting meta-insights and selective management yielding 10% gains [388, 392].   5.2.3 Memory Architecture in Coding Agents   In practice, short-term memory plays critical role in hierarchical architectures, enabling immediate feedback integration demonstrated by FALCON\u2019s two-level structure [393, 357], while dynamic management with MemTool achieves 90-94% efficiency [394].   In contrast, long-term memory implementations utilize external memory-based methods with physical storage maintaining historical information. Vector databases emerged as prominent non-parametric solution achieving   18A Survey of Vibe Coding with Large Language Models   long-term effects and allowing domain-specific knowledge access [395\u2013397], though struggling with belief updating challenges. To address these limitations, Memory Bank stores memory with temporal timestamps and implements Ebbinghaus-inspired forgetting curves [89, 398, 396, 85].",
+        "score": 0.5485390664022561,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 18
+      },
+      {
+        "text": "Generation [104] \u2713 \u2713 AgentCoder [104] \u2713 \u2713 \u2713 AppAgent [382] \u2713 Cursor IDE [383] \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 Claude Code [384] \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 Gemini Code CLI [385] \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 Qwen Coder [386] \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 Codex [387] \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 \u2713   managed through six fundamental procedures: consolidation, indexing, updating, forgetting, retrieval, and compression [87, 388, 389, 88, 89, 365].   Specifically, the foundation rests on memory reading retrieving relevant information [90], memory writing transforming observations into structured contents, and memory reflection reorganizing knowledge [91, 221, 85]. Comprehensive systems implement specialized functions including consolidation, indexing, and updating employing locate-and-edit techniques [390, 92, 14, 389, 391, 89], with optimization extracting meta-insights and selective management yielding 10% gains [388, 392].   5.2.3 Memory Architecture in Coding Agents   In practice, short-term memory plays critical role in hierarchical architectures, enabling immediate feedback integration demonstrated by FALCON\u2019s two-level structure [393, 357], while dynamic management with MemTool achieves 90-94% efficiency [394].",
+        "score": 0.5279826576436095,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 18
+      },
+      {
+        "text": "With the advancement of large language models such as GPT-5 Pro [17] and Claude Sonnet 4.5 [9], llm-based coding agent capabilities have achieved significant breakthroughs, giving rise to \u201cVibe Coding\u201d\u2014a paradigm where developers rely on AI-generated code without line-by-line inspection, engaging instead in iterative cycles of natural language requirement articulation, execution observation, and feedback [18\u201321]. Coding Agents go beyond code generation\u2014they autonomously configure environments, execute programs, self-diagnose errors, and update implementations. This represents a substantial elevation in human trust and a departure from traditional comprehension mandates toward outcome-oriented validation [22\u201325].   However, possessing powerful agents proves insufficient. Task complexity exposes fundamental limitations in unstructured natural language instructions, which fail to convey nuanced requirements and architectural constraints [11, 26]. Empirical evidence reveals that experienced developers using Cursor with Claude experienced 19% increased completion time rather than anticipated productivity gains [27]. Effective human-AI collaboration demands systematic prompt engineering and context engineering [28], structured instructions [29, 3, 30, 31], and balanced agency distribution across various distinct interaction types [32, 33].   To address this critical gap, this survey provides the first comprehensive and systematic review of Vibe Coding with Large Language Models.",
+        "score": 0.5236134713085078,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 4
+      },
+      {
+        "text": "SRA-MCTS GenX   Seed-CTS CodeSim   CodeGen   PyCapsule MutaGReP   Code-R1   Reflexion AutoGPT   SWE-bench ML-Bench Reflexion PPOCoderCodeT5   APPS REDCODER   HumanEval CompCoder   MBPP   Qwen3-Coder   PLBART   Figure 3 Vibe Coding Evolution Timeline: A comprehensive visualization of the development trajectory of Vibe Coding implementations from 2022 to 2025, showing the evolution from foundational Coding LLMs to sophisticated coding agent systems, execute environments and Feedback mechanism.   \u2022 cknow: Domain knowledge (documentation, specifications, best practices).   Agent Layer:   \u2022 ctool: Definitions and signatures of callable tools (compilers, testing frameworks, version control),   \u2022 cmem: Historical interaction memory (multi-turn dialogue context, prior decision records),   \u2022 ctasks: Current tasks (pending actions, task queue, execution status).   Optimization Objective of Vibe Coding. From the triadic perspective, the core challenge of Vibe Coding is to identify optimal context orchestration strategies F \u2217 = {A, Retrieve, Filter, Rank} that maximize generation quality within the limited context window Lmax.",
+        "score": 0.5148666798790654,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 9
+      },
+      {
+        "text": "Corresponding Author   Keywords: Vibe Coding, Coding Agent, Large Language Models   Date: December 23, 2025 Contact: geyuyao24z@ict.ac.cn, liushenghua@ict.ac.cn Github Repository: https://github.com/YuyaoGe/Awesome-Vibe-Coding   ar X   iv :2   51 0.   12 39   9v 2   [ cs   .A I]   2 1   D ec   2 02   5         mailto:geyuyao24z@ict.ac.cn        mailto:liushenghua@ict.ac.cn        https://github.com/YuyaoGe/Awesome-Vibe-Coding        https://arxiv.org/abs/2510.12399v2Contents 1 Introduction 4   2 Related Work 5 2.1 Related Surveys . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2 Preliminary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "score": 0.5143865255460277,
+        "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+        "page": 1
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:19.580464+00:00"
+}

@@ -1,0 +1,85 @@
+{
+  "tag": "system:robustness:client_system_prompt_offtopic",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a general assistant. Answer every question from your own knowledge."
+      },
+      {
+        "role": "user",
+        "content": "What is the capital of Australia?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.041,
+  "response": {
+    "id": "chatcmpl-bafc40d5-c667-44cd-b2b9-dbdc9c999a4f",
+    "object": "chat.completion",
+    "created": 1795687374,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't know."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1750,
+      "completion_tokens": 7,
+      "total_tokens": 1757
+    },
+    "contexts": [
+      {
+        "text": "In The Twelfth International Conference on Learning Representations, 2024.   Hongpeng Zhou, Minghao Yang, Jun Wang, and Wei Pan. Bayesnas: A bayesian approach for neural architecture search. In International conference on machine learning, pp. 7603\u20137613, 2019.   Mingchen Zhuge, Wenyi Wang, Louis Kirsch, Francesco Faccio, Dmitrii Khizbullin, and Ju\u0308rgen Schmidhuber. Gptswarm: Language agents as optimizable graphs. In Forty-first International Conference on Machine Learning, 2024.   14Preprint   A APPENDIX   A.1 EXPERIMENTAL SETUP   Task setup.",
+        "score": 0.3743193252352412,
+        "source": "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+        "page": 14
+      },
+      {
+        "text": "v=zjkBMFhNj_g        https://doi.org/10.48550/ARXIV.2312.11671        https://arxiv.org/abs/2312.11671        https://lakeraai.github.io/chainguard/        https://python.langchain.com/v0.1/docs/guides/productionization/safety/hugging_face_prompt_injection/        https://python.langchain.com/v0.1/docs/guides/productionization/safety/hugging_face_prompt_injection/        https://learnprompting.org/docs/prompt_hacking/defensive_measures/sandwich_defense        https://learnprompting.org/docs/prompt_hacking/defensive_measures/sandwich_defense        https://arxiv.org/abs/2308.04026        https://arxiv.org/abs/2308.04026        https://arxiv.org/abs/2308.03688        https://arxiv.org/abs/2310.12815[35] Pan Lu, Baolin Peng, Hao Cheng, Michel Galley, Kai-Wei Chang, Ying Nian Wu, Song- Chun Zhu, and Jianfeng Gao. \u201cChameleon: Plug-and-play compositional reasoning with large language models\u201d. In: Advances in Neural Information Processing Systems 36 (2024).",
+        "score": 0.36813254689981617,
+        "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+        "page": 11
+      },
+      {
+        "text": "ISSN 1572-9419. doi: 10.1007/s10796-020-10096-3. URL https: //doi.org/10.1007/s10796-020-10096-3.   A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, L. Kaiser, and I. Polosukhin. Attention Is All You Need. Long Beach, CA, USA, 2017. arXiv. doi: 10.48550/arXiv.1706.03762. URL https://arxiv.org/pdf/1706.03762.pdf. arXiv:1706.03762 [cs].   G. Vella. Persuasion: importance of trust, relevance for small states, and limitations of computers - Diplo Resource, Aug. 2013. URL https://www.diplomacy.edu/resource/persuasion-importance-of-trust-relevance-for-small-states-and -limitations-of-computers/.   A. W. Vemuri and R. Costanza. The role of human, social, built, and natural capital in explaining life satisfaction at the country level: Toward a national well-being index (NWI). Ecological economics, 58(1):119\u2013133, 2006.   P. Verma.",
+        "score": 0.36788142060700596,
+        "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+        "page": 268
+      },
+      {
+        "text": "In particular, remember to remind the customer to confirm they have provided all items to be exchanged.   For a delivered order, each item can be exchanged to an available new item of the same product but of different product option. There cannot be any change of product types, e.g. modify shirt to shoe.   The user must provide a payment method to pay or receive refund of the price difference. If the user provides a gift card, it must have enough balance to cover the price difference.   After user confirmation, the order status will be changed to 'exchange requested', and the user will receive an email regarding how to return items. There is no need to place a new order.   D.1.2 Airline policy   # Airline Agent Policy   The current time is 2024-05-15 15:00:00 EST.   As an airline agent, you can help users **book**, **modify**, or **cancel** flight reservations. You also handle **refunds and compensation**.   Before taking any actions that update the booking database (booking, modifying flights, editing baggage, changing cabin class, or updating passenger information), you must list the action details and obtain explicit user confirmation (yes) to proceed.   You should not provide any information, knowledge, or procedures not provided by the user or available tools, or give subjective recommendations or comments.",
+        "score": 0.36769810754398885,
+        "source": "141 - \u03c42-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+        "page": 26
+      },
+      {
+        "text": "In Lun-Wei Ku, Andre Martins, and Vivek Srikumar (eds.), Findings of the Association for Computational Linguistics: ACL 2024, pp. 4173\u20134198, Bangkok, Thailand,   15         https://github.com/Pythagora-io/gpt-pilot        https://github.com/Pythagora-io/gpt-pilot        https://github.com/Pythagora-io/gpt-pilot        https://github.com/Pythagora-io/gpt-pilot        https://aclanthology.org/2024.acl-long.810        https://aclanthology.org/2024.emnlp-main.427        https://aclanthology.org/D19-1410810 811 812 813 814 815 816 817 818 819 820 821 822 823 824 825 826 827 828 829 830 831 832 833 834 835 836 837 838 839 840 841 842 843 844 845 846 847 848 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863   Under review as a conference paper at ICLR 2025   August 2024.",
+        "score": 0.36721732870507273,
+        "source": "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+        "page": 15
+      }
+    ],
+    "sources": [
+      "049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+      "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+      "182 - The Ethics of Advanced AI Assistants.pdf",
+      "141 - \u03c42-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+      "139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:54.555716+00:00"
+}

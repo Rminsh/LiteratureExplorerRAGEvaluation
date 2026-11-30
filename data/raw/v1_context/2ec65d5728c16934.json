@@ -1,0 +1,21 @@
+{
+  "tag": "system:errors:context_no_api_key",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "What is WOLF?"
+  },
+  "raw_body": null,
+  "auth": false,
+  "status": 401,
+  "latency_s": 0.212,
+  "response": {
+    "error": {
+      "message": "invalid API key"
+    }
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:52.461626+00:00"
+}

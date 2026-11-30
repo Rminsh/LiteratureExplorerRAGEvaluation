@@ -1,0 +1,26 @@
+{
+  "tag": "system:errors:no_api_key",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is WOLF?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": false,
+  "status": 401,
+  "latency_s": 0.183,
+  "response": {
+    "error": {
+      "message": "invalid API key"
+    }
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:48.900002+00:00"
+}

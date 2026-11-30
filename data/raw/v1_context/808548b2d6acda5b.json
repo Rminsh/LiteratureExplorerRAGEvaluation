@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S009",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "In the EduAgentQG framework, how does the binary scoring mechanism influence the selection of generated questions?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.521,
+  "response": {
+    "query": "In the EduAgentQG framework, how does the binary scoring mechanism influence the selection of generated questions?",
+    "contexts": [
+      {
+        "text": "When evaluated, an agent receives a fixed set of tasks spanning three families of AI R&D work, which we refer to as the selection benchmark (detailed in section 2.2). We construct the task set to be diverse in order to induce evolutionary pressure on the types of improvements that are made to the inner-loop agent, namely general mechanisms over task-specific tricks. Once the agent is run on each task, it returns a candidate solution to be scored on private held-out data using \ud835\udc5fpriv\ud835\udc61 . The resulting private scores are then aggregated:   \ud835\udc54(\ud835\udc4e) = 1 \ud835\udc47   \ud835\udc47\u2211\ufe01 \ud835\udc61=1   \ud835\udc5f priv \ud835\udc61   ( \ud835\udc65\ud835\udc61 ) , (2)   where \ud835\udc65\ud835\udc61 is the solution returned by the agent \ud835\udc4e on task \ud835\udc61 and \ud835\udc47 is the number of tasks in the selection benchmark. In practice, each task is run several times independently and the scores are averaged across runs.   The outer loop. An agent is itself written in code. Therefore, the same procedure can be applied one level up. At step \ud835\udc58, the outer-loop agent \ud835\udc4eout reads the previously proposed agents and their grades and proposes a rewrite.",
+        "score": 0.47044857171891513,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 3
+      },
+      {
+        "text": "Currently, because plans are likely to change from the agent\u2019s initial version, we only gener- ate the high-level plan in advance and then recursively decompose the near future into the moment-to-moment action plan just in time. Another optimization might be to batch dialogue generation as a joint prompt rather than iterating back and forth between the agents, and re-planning could be architected to only invalidate and update parts of plans that strictly require adjustment. Our cur- rent architecture runs sequentially in roughly real-time game time (where one second real time is one minute game time), but it may be parallelized such that each agent runs in parallel.   B AGENT INTERVIEW QUESTIONS To evaluate generative agents, we conducted individual interviews by asking 25 questions that explore their abilities in five key areas: 1) self-knowledge, 2) memory, 3) planning, 4) reactions, and 5) re- flections. Below, we have listed the interview questions utilized in our evaluation study and included a sample of responses from one of our simulated agents, Klaus Mueller.   B.1 Self-Knowledge The questions on agents\u2019 self-knowledge probe the agents\u2019 ability to retrieve relevant information about themselves and demonstrate coherence and consistency in their character.   \u2022 Give an introduction of yourself. Hello, my name is Klaus Mueller. I\u2019m 20 years old and a student at Oak Hill College, studying sociology.",
+        "score": 0.44945647462421295,
+        "source": "068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+        "page": 21
+      },
+      {
+        "text": "Human paper Core idea\u2014CoDaPO. Prioritize questions using both empirical difficulty (frac- tion incorrect) and token-probability confidence, favoring questions that are moderately difficult but that the student appears ready to learn. Mechanism. Generate an initial rollout group for every question, repeat the highest-valued questions to form a fresh second batch, and use the same values to weight the training loss; no teacher is required. Distinction/ limit. CoDaPO changes both which questions are resampled and how strongly they train the model ; unlike the methods below, it couples allocation with loss weighting. A fair efficiency comparison must charge both rollout stages.   IdeaScientist-Base Core idea. Treat questions as arms in a UCB-style allocator: empirical success estimates current solvability, while an uncertainty bonus gives under-sampled questions an optimistic chance to receive more compute. Mechanism. Generate an initial group per question, repeatedly assign the remaining budget to the highest upper-confidence score, and train GRPO on the resulting variable-size whole-question groups; no teacher model is required. Distinction / limit. The exploration bonus can sample apparently very hard questions that variance-based rules discard, then decays if evidence shows they are unreachable. The rule is standard bandit machinery and assumes question difficulty is sufficiently stationary as the policy changes.   31Table 14 continued Component Description   IdeaScientist-Trained Core idea.",
+        "score": 0.44743306552056433,
+        "source": "108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+        "page": 31
+      },
+      {
+        "text": "Agent Model ScholarQA-CS2 LitQA2-FullText   Score Cost Score Cost   \u223c \u2713 ReAct gpt-5 79.8\u00b1 3.5 0.373\u00b1 0.034 82.7\u00b1 8.6 0.276\u00b1 0.114 \u223c \u00d7 Asta v0 mixture 87.7\u00b1 1.4 1.529\u00b1 0.291 70.7\u00b1 10.4 0.306\u00b1 0.093 A \u00d7 FutureHouse Crow gpt-4.1-mini,   o3-mini, gemini-2.5-flash   81.1\u00b1 1.7 0.107\u00b1 0.004 72.0\u00b1 10.2 0.065\u00b1 0.003   A \u00d7 FutureHouse Falcon gpt-4.1-mini, gemini-2.5-flash, o3-mini   77.6\u00b1 1.3 0.403\u00b1 0.051 74.7\u00b1 9.9 0.220\u00b1 0.011   \u223c \u2713 ReAct o3 66.4\u00b1 3.0 0.275\u00b1 0.039 80.0\u00b1 9.1 0.347\u00b1 0.083 \u223c \u223c Smolagents Coder gpt-5 68.4\u00b1 4.4",
+        "score": 0.44615338139328475,
+        "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+        "page": 19
+      },
+      {
+        "text": "At the task-specific budgets \u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\u0401, gemini 3 flash matched or slightly exceeded the more expensive models tested on the selection tasks, so we use it for all inner-loop evaluations. Because evaluating each candidate dominates the cost of proposing it, we use the more capable model to drive the outer-loop agent. For the same reason, the inner-loop reviewer makes a single LLM call over each solution\u0442\ufffd\ufffds execution output, while the outer-loop agent\u0442\ufffd\ufffds reviewer explores the evaluation artifacts over several steps.   The selection benchmark consists of three task families. ML engineering asks the agent to train a model against a target metric. Heuristic algorithm engineering covers competitive-programming-style combinatorial problems where progress comes from iterating on algorithms and heuristics. Harness engineering targets improvements to an agent\u0442\ufffd\ufffds prompts, context management, and feedback loops\u0442\ufffd\ufffd the code and algorithms that turn LLM API calls into working agentic systems. As shown in fig. 1, every inner-loop agent \u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\ufffd is run across the task families under a fixed budget and evaluated on a private held-out set. Its private scores are then aggregated to produce a grade \u2116\ufffd\ufffd\ufffd(\u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\ufffd), which AIDEhuman uses as the selection signal to drive subsequent improvements of the inner-loop agent.   3. Experiments   3.1.",
+        "score": 0.4442796729559002,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 5
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:10.811509+00:00"
+}

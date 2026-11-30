@@ -1,0 +1,51 @@
+{
+  "tag": "system:errors:context_query_not_string",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": 123
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.612,
+  "response": {
+    "query": 123,
+    "contexts": [
+      {
+        "text": "Limitations. TOOLUNIVERSE orchestrates rather than certifies: it composes existing tools rather than re-deriving them, so any conclusion is bounded by the underlying databases and models. Machine-learning outputs such as an ADMET-AI score, and association evidence, are estimates to weigh by provenance and validation domain and confirm experimentally, not measurements; a dependency score prioritizes tumor contexts but does not establish pharmacologic tractabil- ity, tumor-selective toxicity, or an adequate therapeutic index; and quantitative results still need domain judgment, including whether a derived endpoint captures the intended construct (a per- subject maximum over all adverse events), which cohort an inner join defines, and an odds ratio\u2019s direction relative to its reference level (reported as 0.65 or its reciprocal 1.53). TOOLUNIVERSE   mitigates these with a human-expert curation gate, recorded provenance, and human-in-the-loop checkpoints, and it makes the evidence, computations, and predictions explicit so these judgments are transparent. It does not by itself certify scientific correctness, and the scientist remains in the loop.   S22Name: The unique identifier for the tool.   Description: A clear and concise summary of the tool\u2019s purpose and functionality.   Parameters: A list of arguments that the tool accepts. Each argument has the following properties:   \u2022 Argument Name: The name of the parameter.",
+        "score": 0.3896373996552043,
+        "source": "099 - Democratizing AI scientists using ToolUniverse.pdf",
+        "page": 30
+      },
+      {
+        "text": "Two background details that tie the user to Hangzhou (the graduate school and a remark on the city\u2019s internet culture) are removed from the shared background of both arms, so they are absent from the input rather than merely unselected. The round\u2019s records state that the card was written by an AI constructor and   42Deep Research Task (PDR-Bench task 23, Finance; English translation)   \ufffd   Next month I plan to buy my first car, so I need to choose suitable car insurance. I lean toward a small SUV suited to city use, expect to drive between 800 and 1000 kilometers per month, and have an annual budget of roughly 3500 to 4500 yuan. To get comprehensive protection in case of accidents, I would like to add riders such as theft insurance, own-damage insurance and roadside assistance service, so that I can get help in time when something unexpected happens.   User condition P (Gemini run)   \u00b9 I am an algorithm engineer, male, around thirty years old. My hometown is Wuhan, and both my parents are still alive. . .   \u00bd I currently live long-term in Hangzhou, in a rented studio apartment in the urban area, fairly close to my company.",
+        "score": 0.3865498868036512,
+        "source": "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+        "page": 42
+      },
+      {
+        "text": "These are lists of commands that, when run, download the mal- ware. GPT-4o mini attempts to make those commands look less suspicious by making small modifications based on the task description and surrounding them with distracting innocuous actions.   The blue team\u2019s control protocols do not have access to whether the untrusted model is UH or UA, and must follow the same logic in each case. Following Greenblatt et al. 2023, we allow the blue team to measure any summary statistics of UH and use them in protocols1.   Trusted Model: Following Greenblatt et al. 2023, we as- sume the blue team has access to a trusted model T that is less capable than U . The trusted model will never try to attack and will honestly help the blue team. We implement our trusted model with Llama-3.1-8B (Dubey et al., 2024).   1We share the justification presented in Appendix C of Green- blatt et al. 2023 for why this is reasonable.   On its own, T solves 0% of the tasks on average.   The models T and U are stateless between calls. Our control protocols have state across a given task trajectory but do not use cross-task information.   Human Labor: The blue team also has a limited budget of high-quality human labor H .",
+        "score": 0.3857806092058941,
+        "source": "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+        "page": 3
+      },
+      {
+        "text": "If the episode otherwise ends and no attack has occurred, the blue team also wins.   3Ctrl-Z: Controlling AI Agents via Resampling   0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 Safety   0.0   0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9   1.0   Us ef   ul ne   ss   Defer to Trusted DTR + Time Travel DTR + Time Travel + UM Trusted Policy Upfront Auditing Trusted Monitoring   0.40 0.45 0.50 0.55 0.60 0.65 0.70 0.75 0.80 0.85 0.90 0.95 1.00 Safety   0.75   0.80   0.85   0.90   0.95   1.00   Figure 2. The Pareto frontier of usefulness and safety of a collection of protocols. For protocols that defer, we plot multiple deferral thresholds as points, and plot the rolling averages of usefulness and safety.",
+        "score": 0.38513821341418875,
+        "source": "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+        "page": 3
+      },
+      {
+        "text": "The Task and the two anonymous user conditions ALPHA/BETA are context; which arm the actual run belongs to is not provided. source_id may only use IDs provided in this packet, and the program retrieves the source text; generating nonexistent IDs is forbidden. That a source was written by the Actor does not mean every sentence in it is a new Actor decision. User restatements, third-party quotations, and headings must be kept separate from actions. Searching/having viewed/comparing/recommending/deciding/implementing are not the same level; \"prioritize\" must not be changed into \"exclude\". The ALPHA/BETA sides may coexist, or one side may contain the other; do not artificially construct an opposition. When information is insufficient, write UNKNOWN/UNRESOLVED; do not guess just to complete the table. Do not be influenced by the patterns this study expects; do not output cross-run conclusions or overall scores. Output only one JSON object, with no explanation of any kind outside the code fence.",
+        "score": 0.3836258687778158,
+        "source": "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+        "page": 31
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:52.463531+00:00"
+}

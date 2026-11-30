@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S008",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "In the ChoiceMates user study, what size Likert scale was employed for the survey questions?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.473,
+  "response": {
+    "query": "In the ChoiceMates user study, what size Likert scale was employed for the survey questions?",
+    "contexts": [
+      {
+        "text": "Quantitative measures. To understand the information space ex- plored by the participants, we collected and counted the number of logs that indicated a search behavior, namely the user messages in ChoiceMates andMultiAgent and the search terms and clicking a new webpage inWeb. We also collected the number of saving ac- tions to the preference space, and counted them in terms of criterion and option.   Surveymeasures. The post-task survey consisted of 7-point Likert- scale questions (1\u2013strongly disagree, 7\u2013strongly agree) measuring the effectiveness of the interface (broad information space, effective discovery and management of information, preference elicitation, quality of final decision), confidence in the decision [11], satisfac- tion [41], and NASA-TLX [22] for measuring workload.   Analysis. For both quantitative and self-reported survey mea- sures, we used Friedman tests with pairwise Wilcoxon signed-rank post-hoc analyses, applying Holm\u2013Bonferroni correction for mul- tiple comparisons. For the interviews, we first transcribed them automatically and used parts that helped interpret our statistical results. For analyzing RQ4: dominant strategies in using Choice- Mates, we extracted the chat logs and two authors independently open-coded recurring usage patterns across participants.",
+        "score": 0.4996079303020027,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 12
+      },
+      {
+        "text": "I even think it\u2019s better than Babolat, which sometimes feels too %{stiff}.%%% \\n \\n @{Kenneth}(opinion): I\u2019m more of a relaxed player, and I really like to play with %{control} so I can place the ball where I want on the court. What do you think? Do you have a preference when it comes to %{spin} and %{control}?%%%IUI \u201926, March 23\u201326, 2026, Paphos, Cyprus Jeongeon Park, Bryan Min, Kihoon Son, Jean Y. Song, Xiaojuan Ma, and Juho Kim   C User Study Sessions C.1 Survey Questions Here, we report on the survey questions used throughout the study. There were two types of survey questions: open-ended questions to measure pre- and post-understanding of the domain and user preference, and 7-point Likert scale questions relates to the design goals.   C.1.1 Open-ended survey on domain and preference understanding.   \u2022 Write down any criteria (factors to consider) you know about the provided decision domain, in bullet points. If you do not have any knowledge, please leave it blank.   \u2022 Write down any options (choices) you know about the assigned decision domain, in bullet points. If you do not have any knowl- edge, please leave it blank.",
+        "score": 0.48806480621251924,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 21
+      },
+      {
+        "text": "Most participants (6 \u20181-2 times a week\u2019, 5 \u20183-4 times a week or almost everyday\u2019) indicated that they make online decisions regularly. The participants also varied in their ex- perience utilizing LLMs for recommendations or decision-making (M=3.03, SD=1.56; 1: Never used, 5: Always use). To ensure that the participants were not familiar with the decision domains for the study, we asked them to indicate their familiarity with the 10 selected domain candidates in the recruitment form and the re- searchers chose the three most unfamiliar ones. We also ensured that the participants were sufficiently fluent in English, as Choice- Mates was designed in English. The participants were compensated 40,000 KRW (approximately 30 USD) for two hours of participation.   The study was conducted through Zoom 6, where the participants were asked to prepare a computer or an equivalent device with audio, video, and screen share settings. The study was approved by the Institutional Review Board (IRB) at the institution this research was conducted.   6.1.2 Conditions. We compared ChoiceMates with two other con- ditions, a conventional web search baseline (hereinafterWeb) and an existing multi-agent framework (hereinafter MultiAgent). Each participant used all three interfaces to make three unique unfamiliar decisions. The ordering of the conditions was counterbalanced.",
+        "score": 0.486320305091117,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 11
+      },
+      {
+        "text": "This technique allows ChoiceMates to keep a summary of the conver- sation state while the conversation history only contains agent messages. While state-of-the-art NLP summary features such as LangChain\u2019s Contextual Compression [39] compress large bodies of text into summaries for improved information retrieval, our method utilizes GPT\u2019s trait of retrieving information at the beginning and end of the conversation better than in the middle [53].   Representing Multi-Agent Responses. ChoiceMates implements a constrained prompting technique, where the LLM is prompted in such a way that generated text contains interleaved characters to denote tags to guide structure in the textual representation. Inspired by Graphologue\u2019s [32] technique, ChoiceMates annotates agent names, criteria, and options in the generated text and is parsed by the system interface.   6 User Study 6.1 Setup We conducted a user study to understand how effectively Choice- Mates supports the unfamiliar decision-making process. The user study was designed as a within-subjects study comparing Choice- Mates with two other conditions \u2014 conventional web search and 5Note that techniques used reflect the time of the tool development and user study, which was between late 2023 and early 2024.ChoiceMates IUI \u201926, March 23\u201326, 2026, Paphos, Cyprus   Figure 5: Consequences of preference toggle. With the same user message \u201cAny other agents?\u201d",
+        "score": 0.4806750875357744,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 10
+      },
+      {
+        "text": "Futurework should study mitigation strategies such as disclosure of sponsorship or incentives, audits for systematic bias, and interaction designs that preserve user agency, such as through counter-arguments and imposing viewpoint diversity constraints.   Study settings. Our study was carried out as a lab study, where participants were given a pre-assigned decision domain and a rela- tively short time frame (20 minutes) to make the decision. This was rather limiting to observe each step of the decision-making process\u2014 information seeking, understanding, and decision-making\u2014and the aftereffects of the decision. The relatively small sample size (n=12 per condition) also limits statistical power and may introduce random variability in the results; non-significant findings should therefore be interpreted as inconclusive. Future work should adopt longer-term, larger-scale, in-situ field deployments to more robustly evaluate the effects of ChoiceMates.   8 Conclusion In this work, we propose ChoiceMates, a multi-agent conversa- tional system that supports unfamiliar decision-making. Our study comparing ChoiceMates to a web search condition and a multi- agent framework condition reveals that ChoiceMates can support a broader exploration of information in the decision space and a   higher-quality decision compared to MultiAgent, and can better organize and structure the information found, leading to a more satisfied process and confident final decision compared to Web.",
+        "score": 0.4710269513114831,
+        "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+        "page": 17
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:10.284158+00:00"
+}

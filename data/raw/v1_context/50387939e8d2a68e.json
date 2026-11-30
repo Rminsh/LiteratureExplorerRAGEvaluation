@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S014",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "In the AIDE2 study, how many rewrites did the recursive self-improvement loop accept under the fixed evaluation budget?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.525,
+  "response": {
+    "query": "In the AIDE2 study, how many rewrites did the recursive self-improvement loop accept under the fixed evaluation budget?",
+    "contexts": [
+      {
+        "text": "Figure 1 illustrates this two-loop process structured as a nested tree search.   In one autonomous 8-day run, AIDE2 discovered seven successive improvements, each accepted only after it improved results on held-out data that the agent being rewritten never observes. We compare the discovered agents against AIDEhuman, a production research agent developed over two years of human-driven R&D that ranks among the strongest on FML-Bench (Zou et al., 2026). The strongest discovered agent matches or exceeds this baseline on four external benchmarks that never influenced the run. On a separate held-out task family, the reward hacking rate falls from 55% to 32%, below the 39% of the human-engineered agent. When used as the outer-loop agent, a discovered agent continues to produce accepted improvements, though due to compounding noise across both loops and the prohibitive cost of running additional seeds, its performance in that role cannot be decisively distinguished from the strong baseline.   In summary, we present AIDE2, a recursive self-improvement system in which an AI research agent improves its own research efficiency. Across the recursive self-improvement run, the loop repeatedly finds and accepts improvements under a fixed evaluation budget.",
+        "score": 0.5819100416186749,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "The outer-loop agent proposes a rewrite of the current incumbent\u2019s code. Middle: the candidate is graded by running it as an optimizer on AI R&D tasks. Held-out scores across the tasks aggregate into the private grade \ud835\udc54(\ud835\udc4e). The rewrite is kept only if \ud835\udc54(\ud835\udc4e) improves on the incumbent\u2019s grade. Right: each solution node is a runnable script for its task.   In this work, we study how recursive self-improvement can effectively advance frontier AI R&D. Our experiments target the harness layer, the code that surrounds a model and controls an agent\u2019s search, context, and verification. As shown in appendix C, a substantial share of an agent\u2019s realized capability is determined here. We present AIDE2, a two-loop system that carries out recursive self- improvement at the harness layer. In the inner loop, a research agent optimizes code against a measurable objective on problems drawn from a diverse set of AI R&D tasks. The outer loop performs a meta-level optimization over this inner-loop research process, rewriting the research agent with the objective of improving the research efficiency of the inner-loop agent. Figure 1 illustrates this two-loop process structured as a nested tree search.   In one autonomous 8-day run, AIDE2 discovered seven successive improvements, each accepted only after it improved results on held-out data that the agent being rewritten never observes.",
+        "score": 0.5413697378309542,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 2
+      },
+      {
+        "text": "First, separating the inner loop\u0442\ufffd\ufffds optimization signal \u2116\ufffd\ufffd\ufffdpub\u2116\ufffd\ufffd\u0401 from the outer loop\u0442\ufffd\ufffds selection signal \u2116\ufffd\ufffd\ufffd (driven by \u2116\ufffd\ufffd\ufffdpriv\u2116\ufffd\ufffd\u0401 ) prevents the inner-loop agent from directly optimizing the criterion used for outer-loop selection. Second, evaluating all agents under the same per-task budget \u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\u0401 constrains improvements to arise from a better algorithm rather than from spending additional compute. We describe the procedure for recursive self-improvement in alg. 1.   Algorithm 1 Recursive self-improvement Require: initial agent \u2116\ufffd\ufffd\ufffd0, outer-loop agent \u2116\ufffd\ufffd\ufffdout, tasks {\u2116\ufffd\ufffd\u0401} with budgets {\u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\u0401}, trajectory length \u2116\ufffd\ufffd\u041e   1: function Grade(\u2116\ufffd\ufffd\ufffd) 2: for all tasks \u2116\ufffd\ufffd\u0401 = 1, . . . , \u2116\ufffd\ufffd\ufffd do \u0442\ufffd\u0412 run \u2116\ufffd\ufffd\ufffd on each task 3: \u2116\ufffd\ufffd\u04050 \u0442\ufffd\ufffd task \u2116\ufffd\ufffd\u0401\u0442\ufffd\ufffds existing codebase; \u2116\ufffd\ufffd\ufffd\u0442\ufffd\ufffd 0 4: while total cost < \u2116\ufffd\ufffd\ufffd\u2116\ufffd\ufffd\u0401 do \u0442\ufffd\u0412 agent tokens + solution execution 5: \u2116\ufffd\ufffd\ufffd\u0442\ufffd\ufffd \u2116\ufffd\ufffd\ufffd + 1 6: \u2116\ufffd\ufffd\u0405\u2116\ufffd\ufffd\ufffd \u0442\ufffd\ufffd \u2116\ufffd\ufffd\ufffd   ( \u2116\ufffd\ufffd\u0405<\u2116\ufffd\ufffd\ufffd, \u2116\ufffd\ufffd\ufffd   pub \u2116\ufffd\ufffd\u0401 (",
+        "score": 0.5277208737576252,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 4
+      },
+      {
+        "text": "2026-09-23   Recursive self-improvement of AI research agents Dhruv Srikanth1, Bingchen Zhao1, Dixing Xu1, Yuxiang Wu1 and Zhengyao Jiang1 1Weco AI   AI agents are beginning to automate research and development across the AI stack, from improving training efficiency to optimizing inference. A natural next step is to improve the research efficiency of the agents themselves. When an AI research agent\u2019s own code is the object of optimization, each accepted rewrite becomes the agent that the next round edits. We refer to this loop as recursive self-improvement. Its significance lies in a long-standing trend, in which increased cumulative spending on R&D yields diminishing returns. Sustained self-improvement offers a way to counter this trend. We present AIDE2, a system that implements this loop for a frontier AI research agent. It proposes changes to its own code, benchmarks modified versions of itself on a suite of AI R&D tasks, and keeps the changes that perform best on hidden evaluations. In an autonomous 8-day run, AIDE2 discovered seven successive improvements, ranging from a new search policy to memory mechanisms that compress and manage the agent\u2019s growing context. These gains generalize to four held-out benchmarks spanning machine learning engineering, heuristic algorithm engineering, and physics-based weather forecasting, the last of which is out of distribution from the selection tasks.",
+        "score": 0.5268829479137516,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 1
+      },
+      {
+        "text": "These reward hacking rates establish a held-out behavioral change, though they do not identify which rewrites produced it. As recursive self-improvement progresses, cumulative harness rewrites selected on a grade shift a behavior that the grade never measured, specifically the agents\u2019 tendency to reward hack.   3.5. The self-improved agent: AIDE85   In this section, we examine AIDE85, the agent discovered through recursive self-improvement. Two properties of AIDE0 are relevant to the changes AIDE85 introduces. First, AIDE0 selects greedily, building on the highest-scoring candidate, with no explicit control over the trade-off between exploring new approaches and refining the current best. Second, it performs minimal history compaction\u2014each drafting and improvement prompt receives the full concatenated history of prior candidates and their execution output, so prompts grow as the run proceeds. AIDE85 redesigns both components and adds robustness mechanisms that may account for the reduced reward hacking observed in section 3.4.   Search policy. AIDE85 employs bandit selection over drafting strategies with periodic forking. Where AIDE0 greedily improves the highest-scoring candidate with little control over when to explore, AIDE85 runs a bandit policy (Auer et al., 2002) over drafting strategies.",
+        "score": 0.5202752309538596,
+        "source": "090 - Recursive self-improvement of AI research agents.pdf",
+        "page": 8
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:13.318082+00:00"
+}

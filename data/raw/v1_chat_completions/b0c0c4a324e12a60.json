@@ -1,0 +1,89 @@
+{
+  "tag": "system:multiturn:with_history",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is WOLF?"
+      },
+      {
+        "role": "assistant",
+        "content": "WOLF is a multi-agent social deduction benchmark designed to evaluate both the production and detection of deception in large language models (LLMs). It is modeled on the social deduction game Werewolf and includes role-grounded agents, programmable rules, and structured event logs for reproducibility. WOLF aims to analyze how often and in what forms LLMs engage in deception, how accurately and consistently they detect deception in peers, and how these dynamics evolve across multi-turn, role-conditioned interactions."
+      },
+      {
+        "role": "user",
+        "content": "How many players take part in each game, and what are their roles?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.405,
+  "response": {
+    "id": "chatcmpl-337d38cd-4065-4f34-89b9-bb76e4df3c3b",
+    "object": "chat.completion",
+    "created": 1795687377,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "In each game of WOLF, there are 10 players who take part. The roles of the players are as follows:\n\n- 1 Werewolf\n- 1 Seer\n- 1 Hunter\n- 1 Villager\n- 6 Random Villagers\n\nThese roles are assigned randomly at the beginning of each game, and the players must work together to identify the Werewolf and eliminate them, while the Werewolf tries to blend in and avoid detection."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1595,
+      "completion_tokens": 93,
+      "total_tokens": 1688
+    },
+    "contexts": [
+      {
+        "text": "ID Age Gender Education Occupation Location   1 18-24 Male U Student USA 2 25-34 Female G Student Canada 3 25-34 Female G Student USA 4 25-34 Female G Student USA 5 25-34 Female U Employee China 6 18-24 Female U Employee China 7 25-34 Female U Student China 8 18-24 Female U Other China 9 18-24 Female U Student China 10 25-34 Male G Other China 11 25-34 Female G Other New Zealand 12 25-34 Female G Student New Zealand 13 25-34 Male G Student New Zealand 14 25-34 Male G Student New Zealand 15 25-34 Female G Student China 16 25-34 Female G Student New Zealand 17 18-24 Male U Student New Zealand 18 25-34 Female G Student New Zealand 19 18-24 Female G Student China 20 18-24 Male U Student China 21 18-24 Female U Student USA 22 18-24 Female G Student USA 23 18-24 Male U Student China   surveys and qualitative interviews to assess the impact of gameplay (see Figure 8).   A pre-survey was conducted two weeks before the gaming ses- sion to explore participants\u2019 backgrounds and their awareness of en- vironmental sustainability.",
+        "score": 0.4155565815468205,
+        "source": "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+        "page": 10
+      },
+      {
+        "text": ". Ryan Rogers175, Tom Goertzen58, Declan Grabb4, Abhishek Shukla95, Alan Givr\u00e996, John Arnold Ambay176, Archan Sen5, Muhammad Fayez Aziz17, Mark H Inlow177, Hao He59, Ling Zhang59, Younesse Kaddar9, Ivar \u00c4ngquist60, Yanxu Chen61, Harrison K Wang7, Kalyan Ramakrishnan9, Elliott Thornley9, An- tonio Terpin12, Hailey Schoelkopf3, Eric Zheng11, Avishy Carmi178, Ethan D. L. Brown179, Kelin Zhu42, Max Bartolo180, Richard Wheeler27, Martin Stehberger3, Peter Bradshaw17, JP Heimonen181, Kaustubh Sridhar34, Ido Akov182, Jennifer Sandlin43, Yury Makarychev183, Joanna Tam97, Hieu Hoang184, David M. Cunningham3, Vladimir Goryachev3, Demosthenes Patramanis9, Michael Krause185, Andrew Redenti23, David Aldous5, Jesyin Lai186, Shannon Coleman32, Jiangnan Xu187, Sangwon Lee3, Ilias Magoulas62, Sandy Zhao3, Ning Tang5, Michael K.",
+        "score": 0.39948335706661414,
+        "source": "135 - Humanity's Last Exam.pdf",
+        "page": 15
+      },
+      {
+        "text": "Codes: Analyzer, Instructor, Interactor, Recommender, Explorer, Visualizer, Generator, Ranker, Judge, Summarizer, Labeler   We assigned roles held by different types of agents to identify similar agents based on their tasks and responsibilities   within a given system.",
+        "score": 0.3992208428812442,
+        "source": "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+        "page": 9
+      },
+      {
+        "text": "Following   15the methodology of WorldValuesBench [68], we extracted a wide range of socio- demographic attributes, including geographic location, gender, age, migration status, education, employment, income, religion, ethnicity, and subjective social class. Records with incomplete responses on core fields (e.g., gender, age) were excluded, yielding a cleaned dataset of 96,125 valid entries. Each cleaned WVS record was transformed into a natural-language agent profile written in the second person (\u201cYou are. . . \u201d) to facilitate character embodiment by the LLMs and to include rich socio-demographic context; an example profile is given in Appendix B.1.   4.4 Trust Games experimental setup   Three Trust Game variants were implemented, all simulated with gemini-2.0-flash-001 unless stated otherwise: the canonical one-shot Trust Game, in which a trustor sends an integer amount N \u2208 [0, 10] from a $10 endowment to an anonymous trustee who receives 3N and decides how much to return; the Dictator Game, in which the trustee has no return option and the trustor\u2019s transfer is purely altruistic; and a Repeated Trust Game, in which the same pair of agents play seven rounds of the canonical setup with each round restarting the trustor\u2019s endowment at $10.",
+        "score": 0.3953559133002266,
+        "source": "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+        "page": 15
+      },
+      {
+        "text": "The game uses a classical four-player public goods framework (10-token endowment, 1.6\u00d7 multiplier), where   10\ufffd\ufffd\ufffd\ufffd \ufffd\ufffd \ufffd\ufffd \ufffd \ufffd\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd \ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd\ufffd   0.794**   0.491**   0.104**   0.251**   Leader Contribution   Deci ion Mechani m   Effect Size Compari on   \ufffd\ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd\ufffd   Low (2) Med (5) High (8)   Leader Contrib tion Level   0   2   4   6   8   10   F o ll o w e r C o n t r ib t io n   \ufffd\ufffd\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd   Vol ntary   Forced   Mean   \ufffd\ufffd\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd \ufffd \ufffd\ufffd\ufffd \ufffd \ufffd \ufffd \ufffd   Low (2) Med (5) High (8)   Leader Contrib tion Level   0   2   4   6   8   10 F o ll o w e r C o n t r ib t io n   \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd   Vol ntary   Forced   Mean   \ufffd\ufffd\ufffd   \ufffd\ufffd \ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd\ufffd   \ufffd\ufffd\ufffd \ufffd\ufffd\ufffd   Research Question   In public goods games, how do leader contributions and intentions jointly shape follower cooperation?",
+        "score": 0.39534657830610415,
+        "source": "107 - LLM Agents as Social Scientists A Human\u2013AI Collaborative Platform for Social Science Automation.pdf",
+        "page": 10
+      }
+    ],
+    "sources": [
+      "115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+      "135 - Humanity's Last Exam.pdf",
+      "120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+      "079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+      "107 - LLM Agents as Social Scientists A Human\u2013AI Collaborative Platform for Social Science Automation.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:57.254614+00:00"
+}

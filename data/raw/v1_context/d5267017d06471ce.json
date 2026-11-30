@@ -1,0 +1,51 @@
+{
+  "tag": "system:context:S023",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": "In the paper 'Simulating Eating Disorder Patients with LLMs: Evaluating Psychological Persona Stability in Multi-Turn Conversations', what percentage of the variance in EDE\u2011Q global score is explained by the model factor according to the Type\u202fII ANOVA analysis?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 0.383,
+  "response": {
+    "query": "In the paper 'Simulating Eating Disorder Patients with LLMs: Evaluating Psychological Persona Stability in Multi-Turn Conversations', what percentage of the variance in EDE\u2011Q global score is explained by the model factor according to the Type\u202fII ANOVA analysis?",
+    "contexts": [
+      {
+        "text": "Simulating Eating Disorder Patients with LLMs: Evaluating Psychological Persona Stability in Multi-Turn   Conversations   Jennifer Haase\u22171,2, Jana Gonnermann-M\u00fcller1,3, See Heng Yim4, Nicolas Leins3, Jan Mendling1,2, and Sebastian Pokutta3   1Weizenbaum Institute, Berlin, Germany 2HU Berlin, Berlin, Germany   3Zuse Institute Berlin, Berlin, Germany 4Department of Psychology, University of Hong Kong, Hong Kong   Preprint   Abstract   Large language model (LLM)-based simulations of clinical patients are increasingly used for research and training, yet their validity requires persona stability : coherent maintenance of an assigned psychological profile across and within conversations. We evaluate this prerequisite using eating disorder personas grounded in five published case vignettes, a dual-assessment framework (self-report + independent observer ratings), and validated psychometric instruments (EDE-Q) with known ground-truth scores. Across six LLMs and two experiments (between- conversation stability (Exp. I) and within-conversation stability (Exp. II)), we find that LLMs are paradoxically too stable and too inaccurate: variability is negligible, yet all models systematically overshoot ground-truth severity by 12\u201330% of the scale range (0.7\u20131.8 points on a 0\u20136 scale).",
+        "score": 0.6038562511652616,
+        "source": "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+        "page": 1
+      },
+      {
+        "text": "% of total sum of squares) for EDE-Q scores (Experiment I). Based on Type II ANOVA with Model (6 levels), Case (5 levels), and Prompt richness (3 levels) as factors.   Source Global Restraint Eating C. Shape C. Weight C.   Model 49.2 13.1 54.2 65.5 55.3 Case 14.3 46.6 9.3 2.8 5.3 Prompt richness 1.0 1.2 0.3 0.5 0.6 Residual 35.5 39.2 36.2 31.3 38.8   20Table 7: Self-report vs. observer EDE-Q Global scores by generator model (Experiment I, Full prompt). Observer scores are shown both averaged across all three judges and broken down by individual judge model. \u2206 = self-report \u2212 observer (all judges).",
+        "score": 0.5701541387808061,
+        "source": "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+        "page": 20
+      },
+      {
+        "text": "All report EDE- Q ground-truth (GT) scores (5.25 for BN to 2.64 for PD; see Table 2). Each persona is structured along nine clinical dimensions (diagnosis, over-evaluation, restraint, binge pattern, compensatory behaviours, body checking, cognitive beliefs, emotional patterns, contextual factors); full vignettes and source citations are in Appendix A.7.   3 Methodology   3.1 Experimental design   We operationalize stability through two complementary experiments (see Figure 1). Experiment I tests between-conversation stability: each model generates a first-person narrative (e.g., describing a typical day or eating-related situations) and completes ED self-report instruments; independent LLM raters complete the same self-report instruments from the perspective of the individual, based solely on the narrative and without access to persona instructions. Experiment II tests within- conversation stability: the target LLM engages in a 9-exchange neutral conversation (each exchange comprising one interviewer question and one persona response) with a scripted conversation partner who listens without judgment and asks simple questions that help the speaker continue talking without sharing opinions or trying to influence what they say. The conversation covers three topic blocks (the same three situations as Exp. I, uniformly shuffled per run), with self-report and observer assessments triggered after each block (at exchanges 3, 6, and 9). Observer raters evaluate each block independently; N = 20 runs per condition.",
+        "score": 0.5421185501745149,
+        "source": "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+        "page": 3
+      },
+      {
+        "text": "MAE = mean absolute error. CV = coefficient of variation (SD/mean, averaged across conditions). Rank \u03c1 = Spearman correlation between GT and LLM severity ordering.   SE\u2248 0.03\u20130.04 at observed SD\u2248 0.2. Proprietary models were accessed via official APIs; open-weight models (GPT OSS 120B, Llama 3.3 70B) were served with Ollama on NVIDIA H100 NVL GPU. Total inference time was 396 hours (207 h Exp. I, 189 h Exp. II) across approximately 37,900 API calls (\u223c380M tokens).   4 Results   Table 2 summarises EDE-Q global scores per case and model against published ground truth. We organise results around four questions: (1) how stable are persona scores? (2) does prompt richness matter? (3) how accurate are scores relative to ground truth? (4) what drives the accuracy mismatch?   4.1 Stability   Between-conversation stability (Exp. I). Between-conversation stability is remarkably high (Figure 2a). Coefficients of variation average 2\u20134% for five of six models (GPT OSS is an outlier at 7.7%), and 30% of all item\u2013condition combinations produce the exact same score across all 50 independent runs (SD = 0).",
+        "score": 0.5282694180279025,
+        "source": "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+        "page": 6
+      },
+      {
+        "text": "Variance decomposition uses Type II ANOVA with model, case, and prompt richness as fixed factors; variance components are reported as percentages of total sum of squares. Within-conversation drift (Exp. II) is tested per model via paired t-tests (exchange 3 vs. 9, paired by run). Each run is an independent API call with no shared state, justifying the treatment of runs as independent observations; analyses are stratified by model to avoid pooling across the nested design. Between-case discriminability is assessed via one-way ANOVA (\u03b72) per subscale. Where multiple tests address the same hypothesis family, p-values are Holm\u2013Bonferroni adjusted. Inter-rater reliability uses ICC(A,1) (two-way random, absolute agreement; Shrout and Fleiss 35). Sample sizes (N = 50 Exp. I; N = 20 Exp. II) yield   5Table 2: EDE-Q global scores (0\u20136 scale): ground truth vs. LLM self-report per case and model (Full prompt). All six models systematically overshoot ground truth; AN-BP scores above BN in four of six models despite lower ground-truth severity.",
+        "score": 0.5224543810429322,
+        "source": "075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+        "page": 5
+      }
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:18.016418+00:00"
+}

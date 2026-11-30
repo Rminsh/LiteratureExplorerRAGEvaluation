@@ -1,0 +1,21 @@
+{
+  "tag": "system:errors:context_empty_query",
+  "method": "POST",
+  "route": "/v1/context",
+  "payload": {
+    "query": ""
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 400,
+  "latency_s": 0.142,
+  "response": {
+    "error": {
+      "message": "body must contain a query"
+    }
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:51.687220+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "tag": "system:consistency:S034r",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the survey \"Agent Design Patterns for Assistance Systems in various Domains \u2013 a Survey\", which automation levels are emphasized for assistance systems?"
+      }
+    ]
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 200,
+  "latency_s": 1.098,
+  "response": {
+    "id": "chatcmpl-26dd20a1-237f-46a4-a3f5-1f834d808a15",
+    "object": "chat.completion",
+    "created": 1795687383,
+    "model": "literatureexplorer",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The survey \"Agent Design Patterns for Assistance Systems in various Domains \u2013 a Survey\" emphasizes automation levels 2 to 5 for assistance systems. These levels range from the computer offering a complete set of decision/action alternatives (level 2) to the computer executing a suggestion if the human approves (level 5)."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1627,
+      "completion_tokens": 64,
+      "total_tokens": 1691
+    },
+    "contexts": [
+      {
+        "text": "3   Simulation   [38] \u25cf 2/3   [39] \u25d0 \u25cf,\u25d0 \u25d0 \u25cf \u25d0 4   [40] \u25cf \u25cf 2      V. FINDINGS ON PATTERNS   Based on the literature review, we identified some patterns regarding the used agent types based on the domain and the level of automation in a group discussion. The results and findings are discussed in this section.   Finding 1: The architectural design of the necessary user interface in the multi agent system differs although all   assistance systems need to get input from and provide information to the user. While some architectures include a dedicated UI-Agent, other researchers decided not to depict them specifically or to distribute the user interface over different agents each providing their own interface if necessary. A general statement if a dedicated UI-Agent should be used seems impossible and seems to depend on the use case and the preferences of the system architect.   171   Authorized licensed use limited to: Oulu University. Downloaded on October 15,2026 at 14:05:38 UTC from IEEE Xplore. Restrictions apply.Finding 2: Concerning the Level of Automation, it can be concluded that agent-based assistance systems with automation level 2 (\u201cThe computer offers a complete set of decision/action alternatives\u201d, cf.",
+        "score": 0.681176634354738,
+        "source": "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+        "page": 4
+      },
+      {
+        "text": "BASICS   Engineers are confronted with different types of tasks in their daily work. While some are repetitive, others are highly knowledge-based. Assistance systems which are aiming at providing suitable support or partly automating these tasks are in the focus of research. The following subsections will give a brief overview on assistance systems and explain the ten levels of automation.   Agent Design Patterns for Assistance Systems in various Domains \u2013   a Survey   Philipp Marks, Timo M\u00fcller, Desir\u00e9e V\u00f6geli, Tobias Jung, Nasser Jazdi, Michael Weyrich   2018 IEEE 14th International Conference on Automation Science and Engineering (CASE) Munich, Germany, August 20-24, 2018   978-1-5386-3593-3/18/$31.00 \u00a92018 IEEE 168   Authorized licensed use limited to: Oulu University. Downloaded on October 15,2026 at 14:05:38 UTC from IEEE Xplore. Restrictions apply.au to   m at   io n   as si   st an   ce   10. The computer decides everything, acts autonomously, ignoring the human   9. The computer informs the human only if it, the computer, decides to   8. The computer informs the human only if asked   7. The computer executes automatically, then necessarily informs the human   6.",
+        "score": 0.6795782302669157,
+        "source": "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+        "page": 1
+      },
+      {
+        "text": "Levels of Automation   According to Sheridan [24] automation can be defined as a device or system that accomplishes (partially or fully) a function that was previously, or conceivably could be, carried out (partially or fully) by a human operator. Automation can be usefully characterized by a continuum of levels rather than as an all-or-none concept [25]. Fig. 1 shows how [24] distinguishes 10 levels of \"Automation of Decision and Action Selection\" ranging from 10, highest degree of autonomy, to 1, lowest degree of autonomy of the computer over human action. Since this paper addresses assistance systems, we focus on the levels 2 \u2013 5:      \u2022 2: The computer offers a complete set of decision/action alternatives   \u2022 3: The computer narrows the selection down to a few   \u2022 4: The computer suggests one alternative   \u2022 5: The computer executes that suggestion if the human approves   Through this definition, it is possible to determine the level of automation of assistance systems.   III. METHODOLOGY AND COMPARISON CRITERIA   Even with the restriction of assistance systems of production automation systems, a huge number of papers regarding multi-agent systems exists. Out of the first 150 found papers 18 dealing with the previously described assistance aspects in the field of industrial automation were identified and selected for further investigation. Only one paper per research project was considered in this survey.",
+        "score": 0.6194770576189694,
+        "source": "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+        "page": 2
+      },
+      {
+        "text": "Only one paper per research project was considered in this survey. The papers were categorized into different domains according to the aim of the system and the task that the assistance system is used for. The determined domains in the field of industrial automation are engineering, test management, scheduling, monitoring and simulation. This list of domains does not claim to be complete, however it covers a wide field in industrial automation. It may be extended when further assistance systems with different aims are added to the investigation in the near future. Additionally, the assistance systems were categorized with respect to their level of automation.   After selecting the relevant literature, the papers were analyzed in depth and recurring agent roles were identified. To identify the roles of each agent in the system, the agents were analyzed and their main tasks and intended behaviors were identified. It is also possible that one agent represents the functionality of more than one role which is discussed later. Subsequently, frequently occurring agent types were derived from the identified roles.   With the identified agent types we tried to identify patterns in the investigated assistance systems. Several possible starting points exist for identifying patterns:   Firstly, as each assistance system has an interaction with the user, we researched how the interaction of the systems with the user was realized. Mainly, whether the interaction was realized with a dedicated (centralized) agent for user interaction or whether each agent interacts with the user when needed.",
+        "score": 0.6172712304978173,
+        "source": "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+        "page": 2
+      },
+      {
+        "text": "In many cases, the agent architecture used dedicated agents for the different types, however some architectures included more than one type in one agent. This observation goes hand in hand with the Gaia design methodology which allows to assign multiple roles to one agent. It seems to depend on the application and the preferences of the MAS architect whether to use dedicated agents for one type or to combine them, e.g. for performance reasons.   Based on the literature review of multi-agent assistance systems, patterns for the agent architecture in the investigated domains and the level of automation were identified. Within most domains, it could be observed that some of the agent types are typically used in assistance systems of that domain. This observation could be confirmed by deeper analysis of the assistance function that the assistance system is providing. Regarding the level of automation, no significant patterns could be identified for the levels 3 to 5. However, only low assisted processes (automation level 2) which do not require a narrowing of a complete set of decision or action alternatives, usually do not use dedicated agents for the execution of optimization algorithms since they are not required.   Since only a limited number of papers in the wide field of agent-based assistance systems could be reviewed and summarized in a conference paper, future research will investigate a greater number of approaches to verify our observations. However, the current findings in this paper seem plausible.",
+        "score": 0.6061929452218848,
+        "source": "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+        "page": 5
+      }
+    ],
+    "sources": [
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+      "035 - Agent Design Patterns for Assistance Systems in various Domains.pdf"
+    ]
+  },
+  "response_text": null,
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:03:03.662118+00:00"
+}

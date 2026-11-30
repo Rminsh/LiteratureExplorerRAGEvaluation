@@ -1,0 +1,15 @@
+{
+  "tag": "system:errors:malformed_json",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": null,
+  "raw_body": "{\"messages\": [{\"role\": \"user\", \"content\": \"What is",
+  "auth": true,
+  "status": 502,
+  "latency_s": 0.359,
+  "response": null,
+  "response_text": "Internal Server Error",
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:49.372073+00:00"
+}

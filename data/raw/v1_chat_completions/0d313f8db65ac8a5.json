@@ -1,0 +1,17 @@
+{
+  "tag": "system:errors:messages_not_a_list",
+  "method": "POST",
+  "route": "/v1/chat/completions",
+  "payload": {
+    "messages": "What is WOLF?"
+  },
+  "raw_body": null,
+  "auth": true,
+  "status": 502,
+  "latency_s": 0.363,
+  "response": null,
+  "response_text": "Internal Server Error",
+  "error": null,
+  "attempt": 1,
+  "timestamp": "2026-11-26T10:02:49.378353+00:00"
+}
