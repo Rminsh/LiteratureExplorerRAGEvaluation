@@ -1,0 +1,10 @@
+{
+ "model": "wnofibsjlomanbprgbdp",
+ "messages": [
+  {
+   "role": "user",
+   "content": "A user asks the question below to a search assistant over 183 different scientific papers about AI\n(many papers use LLaMA, GPT-4, surveys, user studies, benchmarks, agents...). The assistant cannot see which paper\nthe question was written from.\n\nIs the question specific enough that it clearly points to ONE particular paper, system, method or benchmark?\nAnswer false if it relies on unnamed references such as \"the study\", \"the paper\", \"the authors\", \"the proposed\nmethod/framework/architecture\", \"the survey\", \"the selected model\", \"the experiment\", \"the user study\", unless a\ndistinctive name (system, benchmark, method or paper title) also appears in the question.\n\nExamples:\n- \"What is the parameter size of the LLaMA model that was selected to minimize resource usage?\" -> false (which study?)\n- \"According to the study, which three dimensions were surveyed for students' views of JW?\" -> false (\"the study\"; JW alone is weak)\n- \"Which programming interface does the Voyager environment use to control the agent's movements?\" -> true (Voyager)\n- \"In the WOLF benchmark, how many players take part in each game?\" -> true\n\nQuestion: In the research on the virtual teaching assistant JW, how many valid and complete student survey responses were retained for analysis after filtering?\nReturn only JSON: {\"specific\": true/false, \"reason\": \"<one sentence>\"}"
+  }
+ ],
+ "content": "```json\n{\"specific\": false, \"reason\": \"The question relies on the unnamed reference 'the research' and does not provide a specific paper title or distinctive identifier beyond the acronym JW.\"}\n```"
+}
