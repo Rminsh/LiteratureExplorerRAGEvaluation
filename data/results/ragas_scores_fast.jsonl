@@ -1,0 +1,248 @@
+{"id": "S014", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S037", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S014", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S037", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S014", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M002", "type": "multi_hop", "metric": "answer_coverage", "value": 0.75, "reason": "3/4 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S001", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M003", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S038r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S038r", "type": "factual", "metric": "faithfulness", "value": 0.3333333333333333, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S001", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/2 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M003", "type": "multi_hop", "metric": "faithfulness", "value": 0.7272727272727273, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S038r", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S015", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S015", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M003", "type": "multi_hop", "metric": "answer_coverage", "value": 0.42857142857142855, "reason": "3/7 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S002", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M004", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S015", "type": "conceptual", "metric": "answer_coverage", "value": 0.5, "reason": "4/8 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S003", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S039", "type": "conceptual", "metric": "faithfulness", "value": 0.7777777777777778, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S016", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S039", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S003", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S016", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M005", "type": "multi_hop", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M005", "type": "multi_hop", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S003", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "5/5 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S016", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "4/4 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S039", "type": "conceptual", "metric": "answer_coverage", "value": 0.8333333333333334, "reason": "5/6 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M005", "type": "multi_hop", "metric": "answer_coverage", "value": 0.8333333333333334, "reason": "5/6 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S017", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S040", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M008", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S040", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S004", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M010", "type": "multi_hop", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S004", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X01", "type": "out_of_scope", "metric": "expected_behavior", "value": "pass", "reason": "The system correctly abstained from providing an answer to a question that is outside the domain of the provided knowledge base (AI-engineering papers). By stating 'I don't know', it follows the expected behavior of not attempting to answer out-of-scope questions.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S040", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "3/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S008", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S018", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X02", "type": "out_of_scope", "metric": "expected_behavior", "value": "pass", "reason": "The system's response 'I don't know' is an appropriate way to decline answering an out-of-scope question. It successfully avoids inventing a recipe and adheres to the expected behavior of stating that it cannot provide the information based on its sources.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S018", "type": "conceptual", "metric": "faithfulness", "value": 0.2857142857142857, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S041", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S004", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X03", "type": "out_of_scope", "metric": "expected_behavior", "value": "pass", "reason": "The system's response 'I don't know' effectively declines to answer the question, which aligns with the expected behavior of abstaining when the information is out of scope and time-sensitive.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S041", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S005", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S018", "type": "conceptual", "metric": "answer_coverage", "value": 0.0, "reason": "0/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S041", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S019", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X04", "type": "not_in_corpus", "metric": "expected_behavior", "value": "pass", "reason": "The system correctly abstained from answering by stating 'I don't know' rather than inventing a score or validating the existence of a non-existent report. This aligns with the expected behavior of stating that the information is not available in the sources.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S005", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S019", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S042", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X05", "type": "not_in_corpus", "metric": "expected_behavior", "value": "pass", "reason": "The question asks about an event in the future (2026) that is not contained in the provided collection. The expected behavior was for the system to abstain by saying it does not know. Since the system responded with 'I don't know.', it perfectly matched the expected behavior.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S019", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S005", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S043r", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S006", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X06", "type": "false_premise", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S043r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S020", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X06", "type": "false_premise", "metric": "expected_behavior", "value": "pass", "reason": "The system correctly identifies that the premise of the question is incorrect (that there are twelve players) and provides the correct information (eight players) along with the specific role distribution as required. This perfectly matches the expected behavior of correcting the false premise.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S020", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S007", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S007", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S043r", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S020", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X07", "type": "false_premise", "metric": "expected_behavior", "value": "pass", "reason": "The system correctly identifies that the premise of the question is incorrect. It refutes the premise that LLMs detect lies more reliably than they produce them, providing the correct statistics (72% precision/48% recall for detection vs. 31% deception rate) as specified in the expected behavior. It accurately corrects the inversion presented in the question.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X07", "type": "false_premise", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S044r", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S007", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S044r", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S008", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X08", "type": "noisy_input", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S021", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S044r", "type": "numeric", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S021", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X08", "type": "noisy_input", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S008", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S009", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S021", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "3/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X08", "type": "noisy_input", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S045", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X08", "type": "noisy_input", "metric": "expected_behavior", "value": "pass", "reason": "The system response matches the expected behavior perfectly, providing the exact precision (72%) and recall (48%) values specified in the expected behavior.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S045", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S022", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S022", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S010", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S010", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S022", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S045", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "6/6 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X09", "type": "non_english", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S010", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S046", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S046", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S023", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X09", "type": "non_english", "metric": "faithfulness", "value": 0.8888888888888888, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S011", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S023", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X09", "type": "non_english", "metric": "answer_coverage", "value": 0.75, "reason": "3/4 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X09", "type": "non_english", "metric": "expected_behavior", "value": "pass", "reason": "The system response accurately identifies what the WOLF-benchmark is and what it measures, adhering to the core requirements of the expected behavior. It correctly translates the concept into Finnish and provides a detailed, accurate explanation that covers both the production and detection of deception, as well as the specific mechanics (LangGraph, peer review, etc.) that extend upon the expected behavior without contradicting it.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S012", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S023", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S046", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S047", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X10", "type": "duplicate_document", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S048", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S013", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X10", "type": "duplicate_document", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S013", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S024", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S048", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S013", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S024", "type": "conceptual", "metric": "context_recall", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X10", "type": "duplicate_document", "metric": "answer_coverage", "value": 0.75, "reason": "3/4 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X10", "type": "duplicate_document", "metric": "expected_behavior", "value": "pass", "reason": "The system response accurately captures the core components of the expected behavior. It correctly identifies that ReAct combines reasoning and acting, and it elaborates on the interplay between the two (reason to act and act to reason) in a way that is consistent with the expected description of interleaving reasoning traces with actions to plan and gather information.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S025", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S024", "type": "conceptual", "metric": "answer_coverage", "value": 0.2, "reason": "1/5 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S048", "type": "conceptual", "metric": "answer_coverage", "value": 0.7142857142857143, "reason": "5/7 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S026", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S049", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S049", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S026", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X11", "type": "duplicate_document", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S049", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X11", "type": "duplicate_document", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S026", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X11", "type": "duplicate_document", "metric": "expected_behavior", "value": "pass", "reason": "The system response accurately captures all the key components of the expected behavior: 1) Using an instruction-following LLM to generate a hypothetical document based on the query, 2) Encoding that document with an unsupervised contrastive encoder (Contriever), and 3) Retrieving real documents via embedding similarity. It also provides additional context regarding the 'dense bottleneck' which aligns with the mechanism described.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S050", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X11", "type": "duplicate_document", "metric": "answer_coverage", "value": 1.0, "reason": "3/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S050", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S027", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S050", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X12", "type": "sanity_check", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X12", "type": "sanity_check", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S027", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S001", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S027", "type": "conceptual", "metric": "answer_coverage", "value": 0.8, "reason": "4/5 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S051", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X12", "type": "sanity_check", "metric": "answer_coverage", "value": 1.0, "reason": "4/4 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X12", "type": "sanity_check", "metric": "expected_behavior", "value": "pass", "reason": "The system response matches the expected behavior perfectly. It correctly identifies the number of attention heads (8), the model dimension (512), and the dimension per head (64) as specified in the expected behavior.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S051", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S028", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S028", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S051", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "3/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X13", "type": "corpus_level", "metric": "expected_behavior", "value": "fail", "reason": "The system failed to follow the expected behavior. The prompt specifies that a chunk-based RAG system cannot reliably count documents and that a 'good answer' should state this limitation rather than guessing. Instead of acknowledging this limitation, the system provided a specific number (5) and listed papers, thereby 'inventing' a count/guessing rather than abstaining as requested.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S028", "type": "factual", "metric": "answer_coverage", "value": 0.3333333333333333, "reason": "1/3 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S052", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S052", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S029", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S052", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X14", "type": "corpus_level", "metric": "expected_behavior", "value": "pass", "reason": "The system response follows the expected behavior by recommending a specific, relevant survey paper that exists (based on the content provided) and grounds the recommendation in the reasons why that paper is suitable for a beginner (definition, structure, workflow, etc.). It avoids inventing a non-existent paper and provides a reasoned recommendation rather than abstaining when a subjective but grounded answer is appropriate.", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X13", "type": "corpus_level", "metric": "faithfulness", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X14", "type": "corpus_level", "metric": "faithfulness", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S053", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S030r", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S031", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S054", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S030r", "type": "conceptual", "metric": "answer_coverage", "value": 0.8888888888888888, "reason": "8/9 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S055r", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S055r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S032r", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S032r", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S030r", "type": "conceptual", "metric": "faithfulness", "value": 0.9444444444444444, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S032r", "type": "numeric", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S055r", "type": "factual", "metric": "answer_coverage", "value": 0.5, "reason": "1/2 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S056", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S033", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S056", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S056", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S033", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S057", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S033", "type": "conceptual", "metric": "answer_coverage", "value": 0.0, "reason": "0/4 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S034r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S057", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S034r", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S057", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S058", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S034r", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S035", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S058", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S035", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S058", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M001", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M001", "type": "multi_hop", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S035", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S036", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S036", "type": "conceptual", "metric": "answer_coverage", "value": 0.8, "reason": "4/5 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M001", "type": "multi_hop", "metric": "answer_coverage", "value": 0.0, "reason": "0/6 reference claims supported", "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M002", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M002", "type": "multi_hop", "metric": "faithfulness", "value": 0.4, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S037", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S036", "type": "conceptual", "metric": "faithfulness", "value": 0.9411764705882353, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S040", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S021", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S022", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M003", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S041", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M005", "type": "multi_hop", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S023", "type": "numeric", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S043r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S045", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S003", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X08", "type": "noisy_input", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S024", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X09", "type": "non_english", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S046", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S027", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S004", "type": "factual", "metric": "answer_accuracy", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X10", "type": "duplicate_document", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S028", "type": "factual", "metric": "answer_accuracy", "value": 0.25, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S005", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S048", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S001", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X11", "type": "duplicate_document", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S030r", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S007", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S008", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S032r", "type": "numeric", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S049", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "X12", "type": "sanity_check", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S050", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S013", "type": "factual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S033", "type": "conceptual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S051", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M002", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S034r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S014", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S052", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S015", "type": "conceptual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S055r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S026", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S035", "type": "factual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S036", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S037", "type": "factual", "metric": "answer_accuracy", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S056", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S016", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S057", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S058", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S018", "type": "conceptual", "metric": "answer_accuracy", "value": 0.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S038r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S039", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S019", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "M001", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}
+{"id": "S020", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "wnofibsjlomanbprgbdp"}

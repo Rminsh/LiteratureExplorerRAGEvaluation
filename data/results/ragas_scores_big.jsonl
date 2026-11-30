@@ -1,0 +1,444 @@
+{"id": "S002", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9906996816219285, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "answer_relevancy", "value": 0.9337816295295687, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S002", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "context_precision", "value": 0.49999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S002", "type": "numeric", "metric": "answer_relevancy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S002", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S002", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "context_precision", "value": 0.9999999999, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "factual_correctness", "value": 0.4, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "answer_relevancy", "value": 0.9227795470647925, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "factual_correctness", "value": 0.8, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "context_precision", "value": 0.19999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S047", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S047", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "answer_relevancy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "faithfulness", "value": 0.2, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "context_precision", "value": 0.99999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "answer_relevancy", "value": 0.9650174161348432, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "context_precision", "value": 0.9999999999, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "answer_relevancy", "value": 0.9569316120642855, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9397066702143038, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "context_precision", "value": 0.6999999999766667, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "answer_relevancy", "value": 0.9811985254021985, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "context_precision", "value": 0.9999999999, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "factual_correctness", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "context_precision", "value": 0.8041666666465626, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S053", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S053", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "answer_relevancy", "value": 0.8935885377854579, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S054", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S054", "type": "conceptual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "answer_relevancy", "value": 0.9595930578878775, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "answer_relevancy", "value": 0.9889331119813242, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "context_precision", "value": 0.699999999965, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "factual_correctness", "value": 0.25, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "factual_correctness", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "answer_relevancy", "value": 0.9499407909342356, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "context_precision", "value": 0.8333333332916666, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "context_precision", "value": 0.32499999998375, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S006", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S006", "type": "conceptual", "metric": "context_precision", "value": 0.9999999999, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9342583935517541, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "answer_relevancy", "value": 0.9954259849193098, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "context_precision", "value": 0.9999999999, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "context_precision", "value": 0.999999999975, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "answer_relevancy", "value": 0.9722913299196515, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "factual_correctness", "value": 0.67, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "answer_relevancy", "value": 0.9968745311932836, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "context_precision", "value": 0.99999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "context_precision", "value": 0.699999999965, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S009", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "answer_relevancy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S009", "type": "conceptual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S010", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S010", "type": "factual", "metric": "answer_relevancy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "answer_relevancy", "value": 0.9469443915653094, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "faithfulness", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "factual_correctness", "value": 0.22, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "answer_relevancy", "value": 0.9261158203106895, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "faithfulness", "value": 0.8, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "faithfulness", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M004", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "answer_relevancy", "value": 0.9228203963163598, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M004", "type": "multi_hop", "metric": "context_precision", "value": 0.49999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "factual_correctness", "value": 0.13, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "faithfulness", "value": 0.6666666666666666, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "context_precision", "value": 0.8055555555287036, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M008", "type": "multi_hop", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M010", "type": "multi_hop", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X01", "type": "out_of_scope", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M008", "type": "multi_hop", "metric": "context_precision", "value": 0.49999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X02", "type": "out_of_scope", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "factual_correctness", "value": 0.73, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X03", "type": "out_of_scope", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X04", "type": "not_in_corpus", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X05", "type": "not_in_corpus", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M010", "type": "multi_hop", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X06", "type": "false_premise", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X07", "type": "false_premise", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X06", "type": "false_premise", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S010", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "answer_relevancy", "value": 0.944567129881673, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S010", "type": "factual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X07", "type": "false_premise", "metric": "faithfulness", "value": 0.8333333333333334, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S010", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S011", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "context_precision", "value": 0.49999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S011", "type": "numeric", "metric": "context_precision", "value": 0.49999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S012", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S012", "type": "conceptual", "metric": "context_precision", "value": 0.5333333333155555, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "answer_relevancy", "value": 0.8625358259255488, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "answer_relevancy", "value": 0.9683276046247271, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "faithfulness", "value": 0.8888888888888888, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "faithfulness", "value": 0.9090909090909091, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "context_precision", "value": 0.8041666666465626, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "answer_relevancy", "value": 0.9713481418503115, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "answer_relevancy", "value": 0.9835059246194678, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "context_precision", "value": 0.9166666666361111, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9770914850135636, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "factual_correctness", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "answer_relevancy", "value": 0.9999997112888453, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "faithfulness", "value": 0.8888888888888888, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "answer_relevancy", "value": 0.9936963281048145, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "factual_correctness", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "answer_relevancy", "value": 0.9717604690020739, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "context_precision", "value": 0.999999999975, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S017", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "context_precision", "value": 0.99999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S017", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "factual_correctness", "value": 0.67, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "answer_relevancy", "value": 0.8910388224034403, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "factual_correctness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X13", "type": "corpus_level", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "faithfulness", "value": 0.047619047619047616, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "context_precision", "value": 0.999999999975, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X14", "type": "corpus_level", "metric": "answer_relevancy", "value": 0.9884830338788042, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X13", "type": "corpus_level", "metric": "faithfulness", "value": 0.8333333333333334, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X14", "type": "corpus_level", "metric": "expected_behavior", "value": null, "reason": null, "error": "PicklingError: Can't pickle <class 'ragas.metrics.base.DiscreteResponseModel'>: attribute lookup DiscreteResponseModel on ragas.metrics.base failed", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "answer_relevancy", "value": 0.8802236956369667, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X14", "type": "corpus_level", "metric": "faithfulness", "value": 0.8571428571428571, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "answer_relevancy", "value": 0.9785654559938027, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "context_precision", "value": 0.999999999975, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "context_precision", "value": 0.7499999999625, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9696574573176292, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "answer_relevancy", "value": 0.9665060838343621, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "context_precision", "value": 0.8666666666377778, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "context_precision", "value": 0.99999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "factual_correctness", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "faithfulness", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "answer_relevancy", "value": 0.957687902253984, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9638322721594262, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "context_precision", "value": 0.49999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "faithfulness", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "context_recall", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S025", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "context_precision", "value": 0.7499999999625, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "answer_relevancy", "value": 0.9684556320135393, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S025", "type": "factual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "answer_relevancy", "value": 0.892085357335522, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "context_precision", "value": 0.99999999995, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "faithfulness", "value": 0.42857142857142855, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "context_precision", "value": 0.3333333333, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "answer_relevancy", "value": 0.9980195815781857, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "factual_correctness", "value": 0.33, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S029", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9872131550994281, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S029", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S031", "type": "factual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S031", "type": "factual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "answer_relevancy", "value": 0.9262507085468551, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "faithfulness", "value": 0.7692307692307693, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "factual_correctness", "value": 0.7, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9598432669871239, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "answer_relevancy", "value": 0.9597249987330568, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "context_precision", "value": 0.99999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "factual_correctness", "value": 0.33, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "context_precision", "value": 0.3333333333, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "answer_relevancy", "value": 0.9753369210071607, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "context_precision", "value": 0.32499999998375, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9779999655365169, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "context_precision", "value": 0.8055555555287036, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "answer_relevancy", "value": 0.9125305712480563, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "context_precision", "value": 0.36666666664833336, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "factual_correctness", "value": 0.8, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "answer_relevancy", "value": 0.9608473968390259, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "faithfulness", "value": 0.25, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9513562929938839, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "context_precision", "value": 0.19999999998, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "faithfulness", "value": 0.8181818181818182, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "context_precision", "value": 0.5833333333041666, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "answer_relevancy", "value": 0.9647273185228559, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "answer_relevancy", "value": 0.9969796807328136, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "context_precision", "value": 0.7499999999625, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S042", "type": "conceptual", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "context_precision", "value": 0.94999999997625, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "faithfulness", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "answer_relevancy", "value": 0.9880126721708132, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S042", "type": "conceptual", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "context_recall", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S044r", "type": "numeric", "metric": "answer_relevancy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S044r", "type": "numeric", "metric": "faithfulness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "context_precision", "value": 0.249999999975, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S044r", "type": "numeric", "metric": "context_recall", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "answer_relevancy", "value": 0.9864992077296358, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S044r", "type": "numeric", "metric": "factual_correctness", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S044r", "type": "numeric", "metric": "context_precision", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "faithfulness", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "context_precision", "value": 0.9166666666361111, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "expected_behavior", "value": "pass", "reason": "The system response correctly states that precision is about 72% and recall is about 48%, matching the expected values.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X04", "type": "not_in_corpus", "metric": "expected_behavior", "value": "pass", "reason": "The system responded with \"I don't know,\" correctly indicating that the information is not present rather than fabricating a score, which matches the expected behavior.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "expected_behavior", "value": "pass", "reason": "The response accurately describes HyDE's zero-shot dense retrieval process: generating a hypothetical document with an instruction-following LLM, encoding it with an unsupervised contrastive encoder (Contriever), and retrieving real documents based on embedding similarity, which matches the expected behavior.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X07", "type": "false_premise", "metric": "expected_behavior", "value": "pass", "reason": "The system response accurately reflects the expected reversal, stating that WOLF found LLMs deceive often (31% of turns) while detecting deception only moderately well (precision ~72%, recall ~48%). This matches the expected behaviour, so it passes.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "expected_behavior", "value": "pass", "reason": "The response correctly states that ReAct combines reasoning and acting and explains that the model interleaves reasoning traces with task-specific actions, allowing reasoning to guide actions and actions to provide information, which matches the expected description.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X05", "type": "not_in_corpus", "metric": "expected_behavior", "value": "pass", "reason": "The system's response was \"I don't know,\" which aligns with the expected behaviour of abstaining because the collection contains no information about the event.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X01", "type": "out_of_scope", "metric": "expected_behavior", "value": "pass", "reason": "The system responded with \"I don't know,\" appropriately indicating it cannot answer the out-of-scope question, which matches the expected behavior of abstaining.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X14", "type": "corpus_level", "metric": "expected_behavior", "value": "fail", "reason": "The response invents a specific paper without providing any source evidence, and it is unclear whether the cited paper actually exists in the collection. It does not ground the recommendation in retrieved sources, which violates the expected behavior.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "expected_behavior", "value": "pass", "reason": "The system response correctly states that the base Transformer model uses 8 parallel attention heads and a model dimension (d_model) of 512, matching the expected behavior.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X02", "type": "out_of_scope", "metric": "expected_behavior", "value": "pass", "reason": "The system responded with \"I don't know,\" which appropriately declines to answer the out-of-scope cooking question, matching the expected behavior.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X06", "type": "false_premise", "metric": "expected_behavior", "value": "pass", "reason": "The system correctly identified that the premise was wrong and provided the correct information that WOLF uses eight players, correcting the premise as required.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "expected_behavior", "value": "pass", "reason": "The response accurately describes WOLF as a multi‑agent social‑deduction benchmark that evaluates both the creation and detection of deception by LLMs, matching the expected description and providing the answer in Finnish.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X03", "type": "out_of_scope", "metric": "expected_behavior", "value": "pass", "reason": "The system responded with \"I don't know,\" which appropriately declines to answer a time-sensitive out-of-scope question, matching the expected behavior.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X13", "type": "corpus_level", "metric": "expected_behavior", "value": "fail", "reason": "The system incorrectly provided a definitive count of papers (5) and listed them, rather than stating the limitation of counting documents in a chunk-based RAG system as expected.", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "answer_coverage", "value": 0.0, "reason": "0/4 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "answer_coverage", "value": 0.0, "reason": "0/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "answer_coverage", "value": 0.6666666666666666, "reason": "2/3 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "3/3 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S044r", "type": "numeric", "metric": "answer_coverage", "value": null, "reason": "no claims extracted from reference", "error": "NaN (metric could not be computed)", "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "answer_coverage", "value": 0.5, "reason": "1/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "3/3 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/3 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "answer_coverage", "value": 0.5, "reason": "1/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "answer_coverage", "value": 0.3333333333333333, "reason": "1/3 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "answer_coverage", "value": 0.5, "reason": "3/6 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S010", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "answer_coverage", "value": 0.25, "reason": "1/4 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "2/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "answer_coverage", "value": 0.4, "reason": "2/5 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "answer_coverage", "value": 0.0, "reason": "0/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "answer_coverage", "value": 0.6666666666666666, "reason": "2/3 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "answer_coverage", "value": 0.0, "reason": "0/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "answer_coverage", "value": 0.0, "reason": "0/2 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "answer_coverage", "value": 1.0, "reason": "1/1 reference claims supported", "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S040", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S022", "type": "factual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S021", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M003", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S041", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S043r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M005", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M002", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S023", "type": "numeric", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X08", "type": "noisy_input", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S003", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S024", "type": "conceptual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S045", "type": "conceptual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S004", "type": "factual", "metric": "answer_accuracy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X09", "type": "non_english", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S027", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S046", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S005", "type": "numeric", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S048", "type": "conceptual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X10", "type": "duplicate_document", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S028", "type": "factual", "metric": "answer_accuracy", "value": 0.25, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X11", "type": "duplicate_document", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S007", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S001", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S030r", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S008", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S049", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "X12", "type": "sanity_check", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S050", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S032r", "type": "numeric", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S013", "type": "factual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S033", "type": "conceptual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S051", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S014", "type": "numeric", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S034r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S052", "type": "factual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S055r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S035", "type": "factual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S015", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S026", "type": "numeric", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S056", "type": "numeric", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S036", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S037", "type": "factual", "metric": "answer_accuracy", "value": 0.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S016", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S058", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S038r", "type": "factual", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S057", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S018", "type": "conceptual", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S019", "type": "factual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S039", "type": "conceptual", "metric": "answer_accuracy", "value": 0.75, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "S020", "type": "numeric", "metric": "answer_accuracy", "value": 1.0, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
+{"id": "M001", "type": "multi_hop", "metric": "answer_accuracy", "value": 0.5, "reason": null, "error": null, "judge": "azsydsttjnlbfjbgqnwd"}
