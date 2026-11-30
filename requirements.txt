@@ -1,9 +1,14 @@
-ragas
-openai
-langchain-openai
-python-dotenv
-requests
-pandas
-pymupdf
-tqdm
-matplotlib
+# Tested with Python 3.9 on macOS (arm64). Versions pinned for reproducibility:
+# the Ragas API changes between releases (this code uses ragas.metrics.collections from 0.4.x).
+ragas==0.4.4
+openai==2.48.0
+instructor==1.17.0
+diskcache==5.6.3
+langchain-openai==0.3.35
+python-dotenv==1.2.1
+requests==2.32.5
+pandas==2.3.3
+numpy==2.0.2
+pymupdf==1.26.5
+tqdm==4.70.1
+matplotlib==3.9.4

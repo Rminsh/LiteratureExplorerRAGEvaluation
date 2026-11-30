@@ -28,14 +28,14 @@ from the files in `data/`. The .docx is the course template filled by
 | `data/results/ragas_scores_fast.jsonl` | Second judge (Gemma4 26B) on a subset of metrics, for judge-agreement analysis |
 | `data/results/system_tests.json` | Results of all system tests |
 | `data/results/summary.json`, `summary.md`, `ragas_by_group.png` | Aggregated results used in the report |
-| `data/cache/llm/` | Cached prompts and outputs of test-set generation and filtering |
+| `data/cache/llm/` | Cached prompts and outputs of test-set generation and filtering (also contains a first pilot run with a weaker filter, superseded and not used) |
 
 Not included: `data/papers/` (the 1 GB source PDFs, linked in the assignment), `data/cache/ragas_*/`
 (Ragas' own judge cache, re-creatable), `.env` (secrets).
 
 ## Setup
 
-Python 3.9+ (tested with 3.9).
+Python 3.9+ (tested with Python 3.9 on macOS). Package versions are pinned in `requirements.txt`.
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
@@ -66,11 +66,15 @@ To really re-query the endpoint, delete `data/raw/` (watch the ~1000-request bud
 | 1 | `python scripts/01_check_lehmus.py` — check that judge and embedding models are reachable | 0 | yes |
 | 2 | `python scripts/02_build_testset.py [--seed 42] [--frac 0.25] [--n-multihop 12] [--workers 4]` | 0 | yes |
 | 3 | `python scripts/03_finalize_testset.py [--seed 42]` — apply manual review, replace dropped items | 0 | yes |
-| 4 | `python scripts/04_collect_responses.py [--workers 2]` — query the endpoint once per question | 79 | no |
+| 4 | `python scripts/04_collect_responses.py [--testset data/testset_final.json] [--out data/responses.jsonl] [--workers 2]` — query the endpoint once per question | 79 | no |
 | 5 | `python scripts/05_ragas_eval.py` — Ragas with GPT OSS 120B (all metrics) | 0 | yes |
 | 5b | `python scripts/05_ragas_eval.py --judge fast --metrics faithfulness,answer_accuracy,answer_coverage,context_recall,expected_behavior` — second judge | 0 | yes |
 | 6 | `python scripts/06_system_tests.py [--tests errors,robustness,multiturn,consistency,context,coverage]` | ~253 | no |
 | 7 | `python scripts/07_analyze.py` — aggregate everything into `data/results/summary.*` | 0 | no |
+
+Rebuilding the test set (steps 2–3) reproduces `data/testset_final.json` from the cache only with the same
+`pymupdf` version (text extraction determines the passages and thus the prompts); otherwise new questions are generated.
+The evaluation itself always uses the committed `data/testset_final.json`.
 
 Useful options of `05_ragas_eval.py`: `--limit 3` (smoke test), `--metrics a,b` (subset),
 `--workers 4` (concurrent evaluations), `--mode MD_JSON` (if a judge does not support JSON mode).
