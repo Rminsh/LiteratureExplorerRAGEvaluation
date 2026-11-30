@@ -4,9 +4,8 @@ Black-box evaluation of the **LiteratureExplorer** RAG endpoint (XYZ Inc.) for t
 Assignment 2. It combines a **Ragas** evaluation of the endpoint's outputs with **system tests**
 (latency, error handling, robustness, multi-turn, consistency, coverage of the document collection).
 
-The report is `report/Evaluation-report.pdf` (and `.docx`). All numbers in it are produced by `scripts/07_analyze.py`
-from the files in `data/`. The .docx is the course template filled by
-`python report/fill_template.py report/Evaluation-report-template.docx data/results/ragas_by_group.png report/Evaluation-report.docx`.
+The report is submitted separately (Moodle). All numbers in it are produced by `scripts/07_analyze.py`
+from the files in `data/`.
 
 ## What is where
 
@@ -27,7 +26,7 @@ from the files in `data/`. The .docx is the course template filled by
 | `data/results/ragas_scores_big.jsonl` | Ragas scores per question and metric, judge GPT OSS 120B (incl. judge reasons for the custom metric) |
 | `data/results/ragas_scores_fast.jsonl` | Second judge (Gemma4 26B) on a subset of metrics, for judge-agreement analysis |
 | `data/results/system_tests.json` | Results of all system tests |
-| `data/results/summary.json`, `summary.md`, `ragas_by_group.png` | Aggregated results used in the report |
+| `data/results/summary.json`, `summary.md`, `ragas_by_group.png` | Aggregated results (all numbers used in the report) |
 | `data/cache/llm/` | Cached prompts and outputs of test-set generation and filtering (also contains a first pilot run with a weaker filter, superseded and not used) |
 
 Not included: `data/papers/` (the 1 GB source PDFs, linked in the assignment), `data/cache/ragas_*/`
@@ -81,7 +80,7 @@ Useful options of `05_ragas_eval.py`: `--limit 3` (smoke test), `--metrics a,b` 
 Failed evaluations are recorded and retried on the next run.
 
 `scripts/debug_factual_correctness.py S005 S049` prints the claims and NLI verdicts behind Ragas
-FactualCorrectness for given questions; it was used to diagnose why that metric is unusable here (see report).
+FactualCorrectness for given questions; it was used to diagnose why that metric is unusable here.
 
 ## Method in brief
 
