@@ -4,8 +4,8 @@ Black-box evaluation of the **LiteratureExplorer** RAG endpoint (XYZ Inc.) for t
 Assignment 2. It combines a **Ragas** evaluation of the endpoint's outputs with **system tests**
 (latency, error handling, robustness, multi-turn, consistency, coverage of the document collection).
 
-The report is submitted separately (Moodle). All numbers in it are produced by `scripts/07_analyze.py`
-from the files in `data/`.
+The report is submitted separately (Moodle). Its numbers are produced by `scripts/07_analyze.py`
+(and `scripts/08_judge_review.py` for the manual judge check) from the files in `data/`.
 
 ## What is where
 
@@ -26,7 +26,8 @@ from the files in `data/`.
 | `data/results/ragas_scores_big.jsonl` | Ragas scores per question and metric, judge GPT OSS 120B (incl. judge reasons for the custom metric) |
 | `data/results/ragas_scores_fast.jsonl` | Second judge (Gemma4 26B) on a subset of metrics, for judge-agreement analysis |
 | `data/results/system_tests.json` | Results of all system tests |
-| `data/results/summary.json`, `summary.md`, `ragas_by_group.png` | Aggregated results (all numbers used in the report) |
+| `data/results/judge_review.md` | Manual check of the judge on 15 selected answers (not a random sample): manual verdict vs. each correctness metric |
+| `data/results/summary.json`, `summary.md`, `ragas_by_group.png` | Aggregated results (the numbers used in the report, except the manual judge check) |
 | `data/cache/llm/` | Cached prompts and outputs of test-set generation and filtering (also contains a first pilot run with a weaker filter, superseded and not used) |
 
 Not included: `data/papers/` (the 1 GB source PDFs, linked in the assignment), `data/cache/ragas_*/`
@@ -70,6 +71,7 @@ To really re-query the endpoint, delete `data/raw/` (watch the ~1000-request bud
 | 5b | `python scripts/05_ragas_eval.py --judge fast --metrics faithfulness,answer_accuracy,answer_coverage,context_recall,expected_behavior` — second judge | 0 | yes |
 | 6 | `python scripts/06_system_tests.py [--tests errors,robustness,multiturn,consistency,context,coverage]` | ~253 | no |
 | 7 | `python scripts/07_analyze.py` — aggregate everything into `data/results/summary.*` | 0 | no |
+| 8 | `python scripts/08_judge_review.py` — manual judge check table (`data/results/judge_review.md`) | 0 | no |
 
 Rebuilding the test set (steps 2–3) reproduces `data/testset_final.json` from the cache only with the same
 `pymupdf` version (text extraction determines the passages and thus the prompts); otherwise new questions are generated.
